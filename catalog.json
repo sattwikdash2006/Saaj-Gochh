@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795846711070,
+  "updatedAt": 1795869338149,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -16,9 +16,14 @@
         "./images/products/item-1795846693205-5-mx00re2j.jpg",
         "./images/products/item-1795846693205-6-mx00rgaj.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -275,7 +280,7 @@
         "./images/products/item-1795841349219-3-mwzxkqgf.jpg"
       ],
       "variantMap": null,
-      "inStock": false,
+      "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "",
