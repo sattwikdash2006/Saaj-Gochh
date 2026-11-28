@@ -31478,7 +31478,9 @@ function App() {
 	const wishlistItems = (0, import_react.useMemo)(() => wishlistIds.map((id) => products.find((p) => p.id === id)).filter((p) => Boolean(p)), [wishlistIds, products]);
 	const recentItems = (0, import_react.useMemo)(() => recentIds.map((id) => products.find((p) => p.id === id)).filter((p) => Boolean(p)), [recentIds, products]);
 	const compareItems = (0, import_react.useMemo)(() => compareIds.map((id) => products.find((p) => p.id === id)).filter((p) => Boolean(p)), [compareIds, products]);
-	const activeFilterCount = filters.categories.length + filters.materials.length + (filters.priceMin !== null || filters.priceMax !== null ? 1 : 0) + (filters.codOnly ? 1 : 0) + (filters.return7Only ? 1 : 0) + (filters.inStockOnly ? 1 : 0);
+	const activeFilterCount = (filters.search.trim() ? 1 : 0) + filters.categories.length + filters.materials.length + (filters.priceMin !== null || filters.priceMax !== null ? 1 : 0) + (filters.codOnly ? 1 : 0) + (filters.return7Only ? 1 : 0) + (filters.inStockOnly ? 1 : 0);
+	// Hide all browse-only showcases whenever any product filter is active.
+	const hasActiveFilters = Boolean(filters.search.trim() || filters.categories.length > 0 || filters.materials.length > 0 || filters.priceMin !== null || filters.priceMax !== null || filters.codOnly || filters.return7Only || filters.inStockOnly);
 	const handleOpenProduct = (product) => {
 		setSelectedProduct(product);
 		setRecentIds((prev) => [product.id, ...prev.filter((id) => id !== product.id)].slice(0, 6));
@@ -31531,7 +31533,7 @@ function App() {
 		});
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "min-h-screen flex flex-col bg-white text-zinc-900",
+		className: hasActiveFilters ? "min-h-screen flex flex-col bg-white text-zinc-900 sg-has-active-filters" : "min-h-screen flex flex-col bg-white text-zinc-900",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArchitecturalIntro, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Header, {
@@ -31578,7 +31580,7 @@ function App() {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
 				className: "flex-1",
 				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CampaignShowcase, {
+					hasActiveFilters ? null : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CampaignShowcase, {
 						products,
 						totalCategories: categories.length,
 						onFilterCategory: (cat) => setFilters((prev) => ({
@@ -31587,7 +31589,7 @@ function App() {
 						})),
 						onOpenProduct: handleOpenProduct
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CategoryFeaturedCardSections, {
+					hasActiveFilters ? null : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CategoryFeaturedCardSections, {
     products,
     categories,
     onFilterCategory: (cat) => setFilters((prev) => ({ ...prev, categories: [cat] })),
@@ -31695,7 +31697,7 @@ function App() {
 								onToggleWishlist: handleToggleWishlist, onToggleCompare: handleToggleCompare,
 								onShare: handleShareProduct, onOpenDetail: handleOpenProduct
 							}, product.id);
-							if (filters.search?.trim() || filters.categories?.length) return [productCard];
+							if (hasActiveFilters) return [productCard];
 							const movingPosterSlots = [8, 23, 38];
 							const posterPosition = movingPosterSlots.indexOf(index);
 							if (posterPosition !== -1) {
@@ -31722,7 +31724,7 @@ function App() {
 							})]
 						})]
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CompactCarousel, {
+					hasActiveFilters ? null : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CompactCarousel, {
 						title: "Recently Viewed",
 						subtitle: "Pick up where you left off",
 						items: recentItems,
@@ -32808,4 +32810,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script>
 
+
+<style id="sg-filter-focused-results">
+/* Keep product results clear of editorial and promotional panels while filtering. */
+.sg-has-active-filters #sg-pro20-trust,
+.sg-has-active-filters #sg-video-nav-strip,
+.sg-has-active-filters #sg-pro20-feature-strip,
+.sg-has-active-filters #sg-smart-finder-launcher { display: none !important; }
+</style>
 </body></html>
