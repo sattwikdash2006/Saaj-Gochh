@@ -16762,7 +16762,7 @@ var Header = ({ searchQuery, onSearchChange, products, wishlistCount, onOpenWish
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
 		className: "sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-zinc-200",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "max-w-[1380px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4 sm:gap-8",
+			className: "max-w-[1380px] mx-auto px-4 sm:px-6 min-h-16 h-auto py-2 flex flex-wrap items-center justify-between gap-2 sm:gap-4 sm:h-16 sm:py-0",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
 					href: "#explore",
@@ -16802,7 +16802,7 @@ var Header = ({ searchQuery, onSearchChange, products, wishlistCount, onOpenWish
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					ref: searchWrapRef,
-					className: "relative flex-1 max-w-xl min-w-0",
+					className: "relative flex-1 max-w-xl min-w-0 order-3 basis-full w-full sm:order-none sm:basis-auto sm:w-auto sm:flex-1 sm:max-w-xl",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "relative flex items-center",
 						children: [
@@ -31548,7 +31548,15 @@ function App() {
 				onOpenProduct: handleOpenProduct,
 				onTriggerHiddenAdmin: openAdminGate
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CategoryStrip, {
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CompactCarousel, {
+				title: "Recently Viewed",
+					subtitle: "Pick up where you left off",
+					items: recentItems,
+					onOpenProduct: handleOpenProduct,
+					actionLabel: "Clear History",
+					onAction: () => setRecentIds([])
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CategoryStrip, {
 				categories,
 				selectedCategories: filters.categories,
 				onSelectCategory: (cat) => setFilters((prev) => ({
@@ -31724,14 +31732,6 @@ function App() {
 							})]
 						})]
 					}),
-					hasActiveFilters ? null : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CompactCarousel, {
-						title: "Recently Viewed",
-						subtitle: "Pick up where you left off",
-						items: recentItems,
-						onOpenProduct: handleOpenProduct,
-						actionLabel: "Clear History",
-						onAction: () => setRecentIds([])
-					})
 				]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("footer", {
