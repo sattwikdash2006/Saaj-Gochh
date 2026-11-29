@@ -1,7 +1,55 @@
 {
-  "updatedAt": 1795929105857,
+  "updatedAt": 1795930263093,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795930250999",
+      "title": "Vokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for",
+      "price": 155,
+      "category": "Sarees",
+      "description": "Vokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for Him & Her | Fruity Floral with Woody Vanilla Base Notes\nVokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for Him & Her | Fruity Floral with Woody Vanilla Base Notes\nBrand Name: Vokka\nFlavour: Fruit\nNet Quantity (N): 1\nVOKKA Bond Luxury Long Lasting Unisex Perfume is a refined Eau de Parfum made for men and women who seek bold elegance and sophistication. This premium fragrance opens with fresh fruity accords, unfolds into a rich floral heart, and settles into a warm woody vanilla base blended with musk and sandalwood for a smooth, confident finish. Designed to last throughout the day with just a few sprays, VOKKA Bond keeps you feeling fresh and self-assured from morning to night. The compact 20ml pocket-size bottle is lightweight and travel friendly, making it easy to carry for instant freshness anytime, anywhere. Perfect for all seasons and occasions, from office wear and casual outings to parties, romantic dates, and travel, this versatile unisex perfume also makes a thoughtful gift for him and her.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795930250999-1-mx1ei3aw.jpg",
+        "./images/products/item-1795930250999-2-mx1ei5fr.jpg",
+        "./images/products/item-1795930250999-3-mx1ei7ir.jpg",
+        "./images/products/item-1795930250999-4-mx1ei9rr.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand Name",
+          "detail": "Vokka",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Flavour",
+          "detail": "Fruit",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All seasons and occasions",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "VOKKA Bond Luxury Long Lasting Unisex Perfume is a refined Eau de Parfum made for men and women who seek bold elegance and sophistication",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795929095886",
       "title": "Wildplay Chocolate 30ml perfume Spray vanilla fragrance",
@@ -13,9 +61,14 @@
         "./images/products/item-1795929095886-2-mx1dteg3.jpg",
         "./images/products/item-1795929095886-3-mx1dtgte.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Flavour",
