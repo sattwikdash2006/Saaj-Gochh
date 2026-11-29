@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795966503148,
+  "updatedAt": 1795967607940,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14,9 +14,14 @@
         "./images/products/item-1795966490783-3-mx202ylm.jpg",
         "./images/products/item-1795966490783-4-mx2030tn.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand Name",
@@ -92,20 +97,16 @@
       "id": "item-1795963684275",
       "title": "ZZZ Perfume for Men & Women 60-ML Unisex Perfume – Long Lasting Fragrance Eau De Parfum For Men & Women Premium Eau De Perfume | Long-Lastin",
       "price": 249,
-      "category": "Footwear",
+      "category": "Beauty & Personal Care",
       "description": "ZZZ Perfume for Men & Women 60-ML Unisex Perfume – Long Lasting Fragrance Eau De Parfum For Men & Women Premium Eau De Perfume | Long-Lasting Fresh Apparel Perfume for Men & Women 3Z ZZZX Zx\nZZZ Perfume for Men & Women 60-ML Unisex Perfume – Long Lasting Fragrance Eau De Parfum For Men & Women Premium Eau De Perfume | Long-Lasting Fresh Apparel Perfume for Men & Women 3Z ZZZX Zx\nFlavour: Sandalwood\nNet Quantity (N): 1\nZZZ Perfume for Men & Women 60-ML Unisex Perfume – Long Lasting Fragrance Eau De Parfum For Men & Women Premium Eau De Perfume | Long-Lasting Fresh Apparel Perfume for Men & Women 3Z ZZZX Zx\nCountry of Origin: India",
       "images": [
         "./images/products/item-1795963684275-1-mx1zys19.jpg",
         "./images/products/item-1795963684275-2-mx1zyugk.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
       "affiliateLink": "https://myntr.it/WkrjGVj",
-      "video": "",
-      "youtubeId": "YIPAjQqaeDA",
       "featureSummary": [
         {
           "feature": "Flavour",
