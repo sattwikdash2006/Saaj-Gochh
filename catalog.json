@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795939780904,
+  "updatedAt": 1795939845939,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -4874,10 +4874,14 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795153213921-3-mwojvkwq-amjrm.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795153213921-4-mwojvmj7-lkoi1.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Color",
@@ -5006,7 +5010,7 @@
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
+      "whatsappNumber": "917908741893",
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
@@ -5060,14 +5064,10 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795144546605-3-mwoeps6j-g5v2n.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795144546605-4-mwoeptrg-xdbhw.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
+      "whatsappNumber": "917908741893",
       "featureSummary": [
         {
           "feature": "Material",
