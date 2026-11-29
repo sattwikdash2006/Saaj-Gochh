@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795931394902,
+  "updatedAt": 1795931591446,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14,9 +14,14 @@
         "./images/products/item-1795931275678-2-mx1f4409.jpg",
         "./images/products/item-1795931275678-3-mx1f46cm.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand",
@@ -250,13 +255,35 @@
       "id": "item-1795926841023",
       "title": "Roadster Women Teal Blue Solid Quilted Jacket",
       "price": 1034,
-      "category": "Others",
+      "category": "Kurtis & Ethnic Wear",
       "description": "Teal blue solid quilted jacket, has a stand collar, 3 pockets ,has a zip closure, long sleeves, straight hemline, polyester lining\nSize & Fit\nThe model (height 5'8) is wearing a size S\nMaterial & Care\nShell 100% polyester\nLining 100% polyester\nDry clean\nSpecifications\nSleeve Length\nLong Sleeves\nType\nQuilted Jacket\nCollar\nStand Collar\nLength\nRegular\nClosure\nZip\nLining Fabric\nPolyester\nNumber of Pockets\n3\nHemline\nStraight",
       "images": [
         "./images/products/item-1795926841023-1-mx1cgzyt.jpg",
         "./images/products/item-1795926841023-2-mx1ch22j.jpg",
         "./images/products/item-1795926841023-3-mx1ch4jv.jpg",
         "./images/products/item-1795926841023-4-mx1ch6my.jpg"
+      ],
+      "youtubeId": "4JbS4rfw8l0",
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "affiliateLink": "https://myntr.it/DnSbGzN",
+      "featureSummary": [
+        {
+          "feature": "Available Sizes",
+          "detail": "S",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Material & Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Teal blue solid quilted jacket, has a stand collar, 3 pockets ,has a zip closure, long sleeves, straight hemline, polyester lining",
+          "group": "Highlights"
+        }
       ],
       "variantMap": {
         "colors": [
@@ -291,31 +318,7 @@
             ]
           }
         ]
-      },
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "https://myntr.it/DnSbGzN",
-      "video": "",
-      "youtubeId": "4JbS4rfw8l0",
-      "featureSummary": [
-        {
-          "feature": "Available Sizes",
-          "detail": "S",
-          "group": "Dimensions & Sizing"
-        },
-        {
-          "feature": "Care & Setup",
-          "detail": "Material & Care",
-          "group": "Care & Specs"
-        },
-        {
-          "feature": "Key Highlight",
-          "detail": "Teal blue solid quilted jacket, has a stand collar, 3 pockets ,has a zip closure, long sleeves, straight hemline, polyester lining",
-          "group": "Highlights"
-        }
-      ]
+      }
     },
     {
       "id": "item-1795926107199",
