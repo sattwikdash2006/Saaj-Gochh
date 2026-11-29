@@ -1,12 +1,12 @@
 {
-  "updatedAt": 1795926113972,
+  "updatedAt": 1795926193972,
   "whatsapp": "918670234616",
   "products": [
     {
       "id": "item-1795926107199",
       "title": "DHUNKI WOMEN'S BODYCON DRESS",
       "price": 350,
-      "category": "Sarees & Apparel",
+      "category": "Western Wear",
       "description": "Fabric: Polyester\nSleeve Length: Long Sleeves\nPattern: Colorblocked\nNet Quantity (N): 1\nS (Bust Size: 34 in)\nM (Bust Size: 36 in)\nL (Bust Size: 38 in)\nXL (Bust Size: 40 in)\nSpruce up your wardrobe with this stylish TOP from DHUNKI available on MEESHO. This Top is perfect for a day out with friends or a night of get-together with family or a party.\nCountry of Origin: India",
       "images": [
         "./images/products/item-1795926107199-1-mx1c19zq.jpg",
@@ -71,7 +71,37 @@
           "detail": "Spruce up your wardrobe with this stylish TOP from DHUNKI available on MEESHO",
           "group": "Highlights"
         }
-      ]
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795926149211",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "item-1795925080197",
