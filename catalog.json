@@ -1,7 +1,50 @@
 {
-  "updatedAt": 1795963351163,
+  "updatedAt": 1795963697168,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795963684275",
+      "title": "HESVI Ethnic Motifs Embroidered Heavy Work Saree",
+      "price": 832,
+      "category": "Sarees",
+      "description": "Cream-coloured sarees\nEthnic Motifs Embroidered saree with Embroidered Border border\nHas Embroidered detail\nThe saree comes with an unstitched blouse piece\nThe blouse worn by the model might be for modelling purpose only. Check the image of the blouse piece to understand how the actual blouse piece looks like.\nSize & Fit\nLength: 5.5 metres plus 0.8 metre blouse piece\nWidth: 1.06 metres (approx.)\nMaterial & Care\nMACHINE WASH AS PER TAG\nSpecifications\nOrnamentation\nEmbroidered\nBorder\nEmbroidered\nBlouse Fabric\nSilk Blend\nBlouse\nBlouse Piece\nSaree Fabric\nSilk Blend\nWash Care\nMachine Wash\nNet Quantity\n1",
+      "images": [
+        "./images/products/item-1795963684275-1-mx1yeoff.jpg",
+        "./images/products/item-1795963684275-2-mx1yeqs1.jpg",
+        "./images/products/item-1795963684275-3-mx1yet1x.jpg",
+        "./images/products/item-1795963684275-4-mx1yevgm.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 5.5 metres plus 0.8 metre blouse piece × Width: 1.06 metres (approx.)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Material / Craft",
+          "detail": "Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Package Details",
+          "detail": "Comes With An Unstitched Blouse Piece",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Material & Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Cream-coloured sarees",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795963341621",
       "title": "Anouk Embellished Zari Satin Heavy Work Saree",
@@ -13,9 +56,14 @@
         "./images/products/item-1795963341621-2-mx1y7el5.jpg",
         "./images/products/item-1795963341621-3-mx1y7gwj.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Dimensions (L × H × B)",
