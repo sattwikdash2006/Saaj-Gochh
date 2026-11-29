@@ -26362,7 +26362,7 @@ var motion = /* @__PURE__ */ createMotionProxy({
 	...layout
 }, createDomVisualElement);
 // src/components/storefront/ArchitecturalIntro.tsx
-var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v3";
+var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v4";
 var ArchitecturalIntro = ({ onComplete }) => {
 	const [stage, setStage] = (0, import_react.useState)(() => {
 		try {
@@ -26389,9 +26389,9 @@ var ArchitecturalIntro = ({ onComplete }) => {
 		// silently skipping the branded intro altogether.
 		const reduceMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 		const sproutDelay = reduceMotion ? 120 : 760;
-		const canopyDelay = reduceMotion ? 320 : 2050;
-		const partDelay = reduceMotion ? 1250 : 4850;
-		const finishDelay = reduceMotion ? 1900 : 5850;
+		const canopyDelay = reduceMotion ? 320 : 2250;
+		const partDelay = reduceMotion ? 1250 : 5350;
+		const finishDelay = reduceMotion ? 1900 : 6500;
 		const sproutTimer = window.setTimeout(() => setStage("sprout"), sproutDelay);
 		const canopyTimer = window.setTimeout(() => setStage("canopy"), canopyDelay);
 		const partTimer = window.setTimeout(() => setStage("parting"), partDelay);
@@ -26451,6 +26451,20 @@ var ArchitecturalIntro = ({ onComplete }) => {
 			(0, import_jsx_runtime.jsx)("div", {
 				className: "absolute inset-0 pointer-events-none",
 				style: { background: "radial-gradient(ellipse at 50% 45%, rgba(117,24,45,.28) 0%, rgba(20,12,16,0) 45%), radial-gradient(ellipse at 50% 100%, rgba(182,141,64,.16) 0%, transparent 55%), linear-gradient(135deg,#100b10 0%,#211118 48%,#100b10 100%)" }
+			}),
+			(0, import_jsx_runtime.jsx)(motion.div, {
+				className: "absolute inset-0 pointer-events-none",
+				initial: { opacity: 0, scale: 1.12, x: "-3%" },
+				animate: { opacity: stage === "parting" ? 0 : .72, scale: [1.12, 1, 1.08], x: ["-3%", "3%", "-3%"] },
+				transition: { duration: 8.5, repeat: Infinity, ease: "easeInOut" },
+				style: { background: "radial-gradient(ellipse at 18% 34%,rgba(142,38,61,.24),transparent 38%),radial-gradient(ellipse at 82% 66%,rgba(214,177,105,.18),transparent 42%)", filter: "blur(12px)" }
+			}),
+			(0, import_jsx_runtime.jsx)(motion.div, {
+				className: "absolute inset-y-0 left-0 w-1/3 pointer-events-none",
+				initial: { x: "-130%", opacity: 0 },
+				animate: { x: stage === "parting" ? "130%" : ["-130%", "160%"], opacity: stage === "parting" ? 0 : [.0, .34, .0] },
+				transition: { duration: 6.8, delay: .8, repeat: Infinity, ease: "easeInOut" },
+				style: { background: "linear-gradient(100deg,transparent,rgba(250,226,174,.12),rgba(255,248,227,.3),rgba(182,141,64,.08),transparent)", filter: "blur(10px)", transform: "skewX(-14deg)" }
 			}),
 			(0, import_jsx_runtime.jsx)(motion.div, {
 				className: "absolute inset-0 pointer-events-none",
@@ -26524,7 +26538,7 @@ var ArchitecturalIntro = ({ onComplete }) => {
 									(0, import_jsx_runtime.jsx)(motion.path, { d: "M160 286 C153 257 166 235 159 211 C152 187 165 164 160 139 C157 116 162 92 161 61", fill: "none", stroke: "url(#sg-tree-bark)", strokeWidth: "11", strokeLinecap: "round", initial: { pathLength: 0, opacity: 0 }, animate: { pathLength: trunkProgress, opacity: stage === "parting" ? 0 : 1 }, transition: { pathLength: { duration: 2.25, delay: .12, ease: [ .45, 0, .25, 1 ] }, opacity: { duration: .4 } } }),
 									(0, import_jsx_runtime.jsx)(motion.path, { d: "M159 282 C158 244 163 215 159 184 C157 156 163 118 161 76", fill: "none", stroke: "#F8E8C2", strokeWidth: "1.25", strokeOpacity: ".65", strokeLinecap: "round", initial: { pathLength: 0 }, animate: { pathLength: trunkProgress, opacity: stage === "parting" ? 0 : .85 }, transition: { pathLength: { duration: 2.1, delay: .2 }, opacity: { duration: .5 } } }),
 									...treeBranches.map((branch, idx) => (0, import_jsx_runtime.jsx)(motion.path, { d: branch.d, fill: "none", stroke: "url(#sg-tree-bark)", strokeWidth: branch.width, strokeLinecap: "round", initial: { pathLength: 0, opacity: 0 }, animate: { pathLength: branchProgress, opacity: stage === "parting" ? 0 : 1 }, transition: { pathLength: { duration: 1.55, delay: branch.delay, ease: "easeOut" }, opacity: { duration: .35, delay: branch.delay } } }, `sg-branch-${idx}`)),
-									...treeLeaves.map((leaf, idx) => (0, import_jsx_runtime.jsx)("g", { transform: `translate(${leaf[0]} ${leaf[1]}) rotate(${leaf[2]})`, children: (0, import_jsx_runtime.jsx)(motion.path, { d: "M0 0 C-5 -12 -19 -14 -22 -3 C-15 10 -5 9 0 0Z", style: { transformBox: "fill-box", transformOrigin: "center" }, fill: idx % 4 === 0 ? "#E2D79A" : "url(#sg-tree-leaf)", stroke: "#EBD8AE", strokeOpacity: ".48", strokeWidth: "1", initial: { opacity: 0, scale: .12 }, animate: { opacity: stage === "parting" ? 0 : leafProgress, scale: stage === "parting" ? .5 : leafProgress ? 1 : .12, rotate: stage === "canopy" ? [ -3, 3, -3 ] : 0 }, transition: { opacity: { duration: .55, delay: .04 * idx }, scale: { type: "spring", stiffness: 125, damping: 10, delay: .035 * idx }, rotate: { duration: 3.2, delay: .04 * idx, repeat: stage === "canopy" ? Infinity : 0, ease: "easeInOut" } } }) }, `sg-leaf-${idx}`)),
+									...treeLeaves.map((leaf, idx) => (0, import_jsx_runtime.jsx)("g", { transform: `translate(${leaf[0]} ${leaf[1]}) rotate(${leaf[2]})`, children: (0, import_jsx_runtime.jsx)(motion.path, { d: "M0 0 C-5 -12 -19 -14 -22 -3 C-15 10 -5 9 0 0Z", style: { transformBox: "fill-box", transformOrigin: "center" }, fill: idx % 4 === 0 ? "#E2D79A" : "url(#sg-tree-leaf)", stroke: "#EBD8AE", strokeOpacity: ".48", strokeWidth: "1", initial: { opacity: 0, scale: .12 }, animate: { opacity: stage === "parting" ? 0 : leafProgress, scale: stage === "parting" ? .5 : leafProgress ? 1 : .12, rotate: stage === "canopy" ? [ -5, 5, -5 ] : 0, y: stage === "canopy" ? [0, -1.5, 0] : 0 }, transition: { opacity: { duration: .55, delay: .04 * idx }, scale: { type: "spring", stiffness: 125, damping: 10, delay: .035 * idx }, rotate: { duration: 2.8, delay: .04 * idx, repeat: stage === "canopy" ? Infinity : 0, ease: "easeInOut" }, y: { duration: 3.6, delay: .03 * idx, repeat: stage === "canopy" ? Infinity : 0, ease: "easeInOut" } } }) }, `sg-leaf-${idx}`)),
 									(0, import_jsx_runtime.jsx)(motion.circle, { cx: "160", cy: "61", r: "5", fill: "#F4DEAE", initial: { scale: 0, opacity: 0 }, animate: { scale: stage === "canopy" ? [ 1, 1.35, 1 ] : stage === "parting" ? 0 : 0, opacity: stage === "parting" ? 0 : stage === "canopy" ? 1 : 0 }, transition: { duration: 2, repeat: stage === "canopy" ? Infinity : 0, ease: "easeInOut" } })
 								]
 							}),
@@ -29184,55 +29198,53 @@ var CATEGORY_REGEX_RULES = Object.fromEntries(Object.entries({
 		"kids wear"
 	]
 }).map(([cat, words]) => [cat, words.map((kw) => new RegExp(`\\b${kw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i"))]));
-async function detectCategoryFromHints(imageSrc, titleHint = "", sourceHint = "", aspectRatio = 1) {
-	const scores = Object.fromEntries(Object.keys(CATEGORY_REGEX_RULES).map((cat) => [cat, 0]));
-	const normalizedHint = `${sourceHint} ${titleHint}`.replace(/[_-]+/g, " ");
-	for (const [cat, regexList] of Object.entries(CATEGORY_REGEX_RULES)) for (const rx of regexList) if (rx.test(normalizedHint)) scores[cat] += .45;
-	if (imageSrc && imageSrc.startsWith("data:image/")) try {
-		const imgEl = await loadHtmlImage(imageSrc, false);
-		const c = document.createElement("canvas");
-		c.width = 64;
-		c.height = 64;
-		const ctx = c.getContext("2d", { willReadFrequently: true });
-		if (ctx) {
-			ctx.fillStyle = "#FFFFFF";
-			ctx.fillRect(0, 0, 64, 64);
-			ctx.drawImage(imgEl, 0, 0, 64, 64);
-			const { data } = ctx.getImageData(0, 0, 64, 64);
-			let warmTerracotta = 0;
-			let metallicGold = 0;
-			let darkSilver = 0;
-			let colorfulFabric = 0;
-			let validPixels = 0;
-			for (let i = 0; i < data.length; i += 4) {
-				const r = data[i];
-				const g = data[i + 1];
-				const b = data[i + 2];
-				if (r > 240 && g > 240 && b > 240) continue;
-				validPixels++;
-				if (r > 130 && g > 50 && g < 135 && b < 90 && r - b > 55) warmTerracotta++;
-				if (r > 165 && g > 125 && b < 95 && r - b > 65) metallicGold++;
-				if (Math.abs(r - g) < 16 && Math.abs(g - b) < 16 && r > 60 && r < 185) darkSilver++;
-				if (Math.max(r, g, b) - Math.min(r, g, b) > 55) colorfulFabric++;
-			}
-			const denom = Math.max(1, validPixels);
-			if (warmTerracotta / denom > .22) scores["Home Decor"] += .14;
-			if (metallicGold / denom > .18) scores["Festive Gifts"] += .12;
-			if (darkSilver / denom > .24) scores["Jewelry & Craft"] += .14;
-			if (colorfulFabric / denom > .48 && aspectRatio <= 1.05) scores["Sarees & Apparel"] += .1;
-		}
-	} catch {}
-	if (aspectRatio < .78) scores["Sarees & Apparel"] += .14;
-	let bestCat = "Others";
-	let bestScore = 0;
-	for (const [cat, score] of Object.entries(scores)) if (score > bestScore) {
-		bestScore = score;
-		bestCat = cat;
+function normalizeCategoryText(value) {
+	return String(value || "").normalize("NFKC").toLocaleLowerCase("en-IN").replace(/[_-]+/g, " ").replace(/[^\p{L}\p{M}\p{N}\s&]/gu, " ").replace(/\s+/g, " ").trim();
+}
+var CATEGORY_TEXT_AI_RULES = [
+	{ category: "Sarees", title: [[/\b(saree|sari|jamdani saree|tant saree|dhakai saree|tussar saree|silk saree|cotton saree)\b|শাড়ি|শাড়ি|সারি/u, 7]], description: [[/\b(saree|sari|jamdani|tant weave|dhakai weave|tussar saree)\b|শাড়ি|শাড়ি|সারি/u, 4]] },
+	{ category: "Men's Ethnic Wear", title: [[/(?=.*\b(men.?s?|male|menswear)\b)(?=.*\b(kurta|panjabi|ethnic wear|dhoti|sherwani)\b)|\b(kurta for men|panjabi for men|sherwani|dhoti)\b|পুরুষদের পাঞ্জাবি|ধুতি|শেরওয়ানি|শেরওয়ানি/u, 8]], description: [[/(?=.*\b(men.?s?|male|menswear)\b)(?=.*\b(kurta|panjabi|ethnic wear|dhoti|sherwani)\b)|\b(panjabi|kurta|sherwani|dhoti)\b.*\b(for men|men)\b|পুরুষদের পাঞ্জাবি|ধুতি/u, 4]] },
+	{ category: "Kurtis & Ethnic Wear", title: [[/\b(kurti|kurta|salwar|churidar|anarkali|ethnic suit|suit set|women.?s ethnic wear)\b|কুর্তি|কুরতা|সালোয়ার|সালওয়ার/u, 6]], description: [[/\b(kurti|kurta|salwar|churidar|anarkali|ethnic suit|dupatta)\b|কুর্তি|কুরতা|সালোয়ার|সালওয়ার/u, 3.5]] },
+	{ category: "Lehengas & Wedding Wear", title: [[/\b(lehenga|ghagra|bridal wear|bridal gown|wedding wear|bridesmaid dress)\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 7]], description: [[/\b(lehenga|ghagra|bridal|wedding wear|bridesmaid)\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 4]] },
+	{ category: "Western Wear", title: [[/\b(jeans|t\s?shirt|tee shirt|trouser|western dress|western wear|sweater|cardigan|jacket|coat|topwear)\b/, 6]], description: [[/\b(jeans|t\s?shirt|western wear|sweater|cardigan|jacket|trouser|western dress)\b/, 3]] },
+	{ category: "Sarees & Apparel", title: [[/\b(apparel|garment|clothing|dress|shirt|blouse|skirt|stole|shawl|dupatta|cotton kurta|cotton dress)\b/, 4]], description: [[/\b(apparel|garment|clothing|fabric|cotton wear|silk clothing|blouse|stole|shawl|dupatta)\b/, 2.5]] },
+	{ category: "Jewelry & Craft", title: [[/\b(necklace|chain|jhumka|earrings?|ring|bracelet|bangles?|pendant|brooch|choker|anklet|jewell?ery|jewellery|hairpin|tiara|medallion)\b|গয়না|গহনা|অলংকার|কানের দুল|চুড়ি|হার/u, 7]], description: [[/\b(necklace|jhumka|earrings?|ring|bracelet|bangles?|pendant|choker|oxidized jewellery|oxidised jewellery|jewell?ery|jewellery)\b|গয়না|গহনা|অলংকার|কানের দুল/u, 4]] },
+	{ category: "Bags & Wallets", title: [[/\b(handbag|sling bag|tote bag|backpack|wallet|purse|clutch|bag)\b|ব্যাগ|মানিব্যাগ/u, 7]], description: [[/\b(handbag|sling bag|tote|backpack|wallet|purse|clutch|bag)\b|ব্যাগ|মানিব্যাগ/u, 4]] },
+	{ category: "Footwear", title: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juti|mojari|sneakers?)\b|জুতো|জুতা|স্যান্ডেল|চটি/u, 7]], description: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juti|mojari|sneakers?)\b|জুতো|জুতা|স্যান্ডেল/u, 4]] },
+	{ category: "Fashion Accessories", title: [[/\b(bow tie|necktie|belt|scarf|sunglasses|hair accessory|watch|fashion accessory|accessories)\b/, 6]], description: [[/\b(bow tie|necktie|belt|scarf|sunglasses|hair accessory|watch|fashion accessories)\b/, 3]] },
+	{ category: "Home Textiles", title: [[/\b(bedsheets?|bed sheets?|bedspread|blanket|pillow covers?|cushion covers?|table runner|tablecloth|curtains?|kantha quilt|quilt|rug|doormat|home textile)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 7]], description: [[/\b(bedsheets?|bed sheets?|bedspread|blanket|pillow covers?|cushion covers?|table runner|tablecloth|curtains?|kantha quilt|quilt|home textile)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 4]] },
+	{ category: "Kitchen & Dining", title: [[/\b(kitchenware|cookware|dinnerware|tableware|cutlery|utensils?|mugs?|cups?|glassware|serving set|tea set|coffeepot|spoon|plate set)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 7]], description: [[/\b(kitchen|dining|cookware|dinnerware|tableware|cutlery|utensils?|serving tray|tea set|coffee set)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 4]] },
+	{ category: "Wall Art & Paintings", title: [[/\b(wall art|painting|canvas art|art print|framed art|wall hanging|wall plate|poster|mural|artwork)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|দেওয়াল সাজ|দেওয়াল সাজ|পেইন্টিং/u, 7]], description: [[/\b(wall art|painting|canvas|art print|framed art|wall hanging|poster|mural|artwork)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|পেইন্টিং/u, 4]] },
+	{ category: "Festive & Puja Items", title: [[/\b(diya|dhunuchi|puja thali|puja set|idol|incense holder|oil lamp|shankha|conch|puja bell|altar|shrine|prayer item)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|দিয়া|দিয়া|ধূপ|শঙ্খ/u, 7]], description: [[/\b(diya|dhunuchi|puja|idol|incense|oil lamp|shankha|conch|altar|shrine|prayer)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|ধূপ|শঙ্খ/u, 4]] },
+	{ category: "Festive Gifts", title: [[/\b(gift set|gift box|gift hamper|hamper|return gift|present|gift pack|combo gift|trophy|ornament)\b|উপহার|গিফট/u, 5.5]], description: [[/\b(gift set|gift box|gift hamper|hamper|return gift|gift pack|gift|present)\b|উপহার|গিফট/u, 2.5]] },
+	{ category: "Beauty & Personal Care", title: [[/\b(skincare|skin care|beauty|personal care|cosmetic|makeup|perfume|fragrance|soap|lotion|moisturizer|shampoo)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 7]], description: [[/\b(skincare|skin care|beauty|personal care|cosmetic|makeup|perfume|fragrance|soap|lotion|moisturizer|shampoo)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 4]] },
+	{ category: "Kids & Baby", title: [[/\b(kids? wear|baby wear|baby clothes|children.?s? wear|toddler|infant|kids? toy|baby toy|kids? product)\b|শিশু|বাচ্চাদের/u, 7]], description: [[/\b(kids?|baby|children|toddler|infant|newborn|baby wear|kids wear)\b|শিশু|বাচ্চাদের/u, 4]] },
+	{ category: "Home Decor", title: [[/\b(home decor|wall decor|showpiece|terracotta|pottery|vase|flower ?pot|planter|jug|urn|sculpture|figurine|decorative plate|decorative bowl|lamp|lampshade|wall clock|mirror|basket|tray|mosaic)\b|ঘর সাজানো|মাটির পাত্র/u, 6]], description: [[/\b(home decor|wall decor|showpiece|terracotta|pottery|vase|planter|sculpture|figurine|decorative|lampshade|wall clock|mirror|mosaic)\b|ঘর সাজানো|মাটির পাত্র/u, 3.5]] },
+	{ category: "Handicrafts & Art", title: [[/\b(handicraft|folk art|wood craft|clay craft|bamboo craft|jute craft|wood carving|hand ?carved|dokra art|artisan craft|handmade craft)\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ/u, 6]], description: [[/\b(handicraft|folk art|wood craft|clay craft|bamboo craft|jute craft|wood carving|dokra|artisan made|handmade craft)\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ/u, 3.5]] }
+];
+function detectCategoryFromText(titleHint = "", descriptionHint = "") {
+	const title = normalizeCategoryText(titleHint);
+	const description = normalizeCategoryText(descriptionHint);
+	const scores = Object.fromEntries(CATEGORIES.map((category) => [category, 0]));
+	for (const rule of CATEGORY_TEXT_AI_RULES) {
+		let titleScore = 0;
+		let descriptionScore = 0;
+		for (const [pattern, weight] of rule.title) if (pattern.test(title)) titleScore += weight;
+		for (const [pattern, weight] of rule.description) if (pattern.test(description)) descriptionScore += weight;
+		// The product name is the strongest signal; the description provides supporting context.
+		scores[rule.category] = Math.min(16, titleScore * 1.65 + descriptionScore);
 	}
-	if (bestScore < .11) bestCat = "Others";
+	const ranked = Object.entries(scores).filter(([category]) => category !== "Others").sort((a, b) => b[1] - a[1]);
+	const best = ranked[0] || ["Others", 0];
+	const second = ranked[1] || ["Others", 0];
+	const margin = best[1] - second[1];
+	const confident = best[1] >= 4.2 && margin >= 1.5;
+	const confidence = best[1] > 0 ? Math.min(98, Math.round(best[1] / (best[1] + second[1] + 1) * 100)) : 0;
 	return {
-		category: bestCat,
-		confidence: bestScore
+		category: confident ? best[0] : "Others",
+		confidence,
+		confident,
+		suggestedCategory: best[1] > 0 ? best[0] : "Others"
 	};
 }
 // src/utils/meeshoParser.ts
@@ -29362,7 +29374,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 	const [cropMode, setCropMode] = (0, import_react.useState)("smart-full");
 	const [autoEnhance, setAutoEnhance] = (0, import_react.useState)(true);
 	const [isProcessingMedia, setIsProcessingMedia] = (0, import_react.useState)(false);
-	const [autoCatStatus, setAutoCatStatus] = (0, import_react.useState)("AI Auto-Detect Ready");
+	const [autoCatStatus, setAutoCatStatus] = (0, import_react.useState)("Smart Text Ready");
 	const [meeshoInput, setMeeshoInput] = (0, import_react.useState)("");
 	const [smartPasteInput, setSmartPasteInput] = (0, import_react.useState)("");
 	const [smartParseStatus, setSmartParseStatus] = (0, import_react.useState)("");
@@ -29417,7 +29429,17 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		setVideoFile(null);
 		setVideoPreviewUrl("");
 		setImageUrlInput("");
-		setAutoCatStatus("AI Auto-Detect Ready");
+		setAutoCatStatus("Smart Text Ready");
+	};
+	const applyTextCategory = (titleValue = title, descriptionValue = description) => {
+		const detected = detectCategoryFromText(titleValue, descriptionValue);
+		if (detected.confident) {
+			setCategory(detected.category);
+			setAutoCatStatus(`Text match: ${detected.category} · ${detected.confidence}%`);
+		} else {
+			setAutoCatStatus(detected.suggestedCategory !== "Others" ? `Review: ${detected.suggestedCategory}` : "Need a clearer title & description");
+		}
+		return detected;
 	};
 	(0, import_react.useEffect)(() => {
 		if (!pendingMeeshoPayload) return;
@@ -29435,6 +29457,9 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 			setDescription(nextDesc);
 			setFeatureRows(generateLocalFeatureSummary(nextDesc, nextTitle).rows);
 		}
+		const detectedCategory = applyTextCategory(nextTitle, nextDesc);
+		const importedCategory = detectedCategory.confident ? detectedCategory.category : "Others";
+		if (!detectedCategory.confident) setCategory("Others");
 		const imgUrls = Array.isArray(payload.images) ? payload.images.slice(0, 10) : [];
 		if (imgUrls.length === 0) {
 			setMeeshoStatus(nextTitle ? "Details filled! Add or upload product photos below." : "Could not extract product details from that link.");
@@ -29456,20 +29481,14 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		}
 		setPhotos(processed);
 		setIsProcessingMedia(false);
-		if (processed[0]) {
-			const detected = await detectCategoryFromHints(processed[0], nextTitle, imgUrls[0], firstAspect);
-			if (detected.category && detected.category !== "Others") {
-				setCategory(detected.category);
-				setAutoCatStatus(`Auto: ${detected.category}`);
-			}
-		}
+
 		const ghReady = Boolean(getStoredGitHubConfig().token);
 		if (autoPublish && nextTitle && Number(nextPrice) > 0 && processed.length > 0 && ghReady) {
 			const saved = await onSaveProduct({
 				id: "item-" + Date.now(),
 				title: nextTitle,
 				price: Number(nextPrice),
-				category,
+				category: importedCategory,
 				description: nextDesc,
 				images: processed,
 				inStock: true,
@@ -29546,13 +29565,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		setPhotos(nextPhotos);
 		setIsProcessingMedia(false);
 		e.target.value = "";
-		if (added[0] && !editingProduct) {
-			const detected = await detectCategoryFromHints(added[0], title, files[0]?.name || "", firstAspect);
-			if (detected.category) {
-				setCategory(detected.category);
-				setAutoCatStatus(`Auto: ${detected.category}`);
-			}
-		}
+		if (added[0] && !editingProduct) applyTextCategory(title, description);
 	};
 	const handleVideoFileSelect = (e) => {
 		const file = e.target.files && e.target.files[0];
@@ -29592,13 +29605,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 			});
 			setPhotos((prev) => [...prev, res.dataUrl]);
 			setImageUrlInput("");
-			if (!editingProduct) {
-				const detected = await detectCategoryFromHints(res.dataUrl, title, url, res.aspectRatio);
-				if (detected.category) {
-					setCategory(detected.category);
-					setAutoCatStatus(`Auto: ${detected.category}`);
-				}
-			}
+			if (!editingProduct) applyTextCategory(title, description);
 		} catch (err) {
 			if (err instanceof Error && err.message === "CORS_ONLY") {
 				setPhotos((prev) => [...prev, url]);
@@ -29707,35 +29714,17 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		if (nextPrice > 0 && Number.isFinite(nextPrice)) { setPrice(String(nextPrice)); fields.push("Price"); }
 		const categoryText = readLabel(/^(?:category|product\s*category|ক্যাটাগরি|বিভাগ)\s*[:：=\-–]\s*(.+)$/i);
 		let matchedCategory = categoryText ? CATEGORIES.find((item) => item.toLowerCase() === categoryText.toLowerCase() || categoryText.toLowerCase().includes(item.toLowerCase())) : null;
-		const searchable = (nextTitle + " " + raw).toLowerCase();
-		if (!matchedCategory) {
-			const categoryRules = [
-				[/saree|sari|jamdani|dhakai|tant|শাড়ি|সারি/i, "Sarees"],
-				[/men.?s wear|menswear|dhoti|panjabi|punjabi|পাঞ্জাবি/i, "Men's Ethnic Wear"],
-				[/kurti|kurta|salwar|ethnic suit/i, "Kurtis & Ethnic Wear"],
-				[/lehenga|bridal wear|বিয়ের পোশাক/i, "Lehengas & Wedding Wear"],
-				[/dress|t-?shirt|jeans|western wear|gown|topwear/i, "Western Wear"],
-				[/jewel|necklace|earring|bangle|bracelet|গয়না|অলংকার/i, "Jewelry & Craft"],
-				[/bag|wallet|purse|ব্যাগ/i, "Bags & Wallets"],
-				[/shoe|footwear|sandal|জুতো|জুতা/i, "Footwear"],
-				[/home decor|wall decor|showpiece|terracotta|ঘর সাজানো/i, "Home Decor"],
-				[/bedsheet|cushion|curtain|table runner|home textile/i, "Home Textiles"],
-				[/kitchen|dining|cookware|মসলা|বাসন/i, "Kitchen & Dining"],
-				[/painting|wall art|handicraft|craft|কাঁথা|হস্তশিল্প/i, "Handicrafts & Art"],
-				[/puja|festive|দুর্গা|পূজা/i, "Festive & Puja Items"],
-				[/beauty|skincare|personal care|cosmetic|সৌন্দর্য/i, "Beauty & Personal Care"],
-				[/kids|baby|children|শিশু/i, "Kids & Baby"],
-				[/gift|উপহার/i, "Festive Gifts"]
-			];
-			const rule = categoryRules.find(([regex]) => regex.test(searchable));
-			if (rule) matchedCategory = rule[1];
-		}
-		if (matchedCategory && CATEGORIES.includes(matchedCategory)) { setCategory(matchedCategory); setAutoCatStatus("Auto: " + matchedCategory); fields.push("Category"); }
 		const descriptionLabel = readLabel(/^(?:product\s*)?(?:description|details|বিবরণ|বিস্তারিত)\s*[:：=\-–]\s*(.+)$/i);
 		const metaLine = /^(?:product\s*name|item\s*name|name|title|price|mrp|selling\s*price|offer\s*price|special\s*price|category|product\s*category|description|product\s*description|details|whatsapp|mobile|phone|contact|affiliate\s*link|partner\s*link|stock|availability|status|cod|cash\s*on\s*delivery|return(?:\s*policy)?|returnable|colors?|colours?|sizes?|video\s*url|youtube|পণ্যের\s*নাম|নাম|দাম|মূল্য|ক্যাটাগরি|বিভাগ|বিবরণ|বিস্তারিত|মোবাইল|যোগাযোগ|স্টক)\s*[:：=\-–]/i;
 		const specLines = lines.filter((line) => !metaLine.test(line) && !/^https?:\/\//i.test(line) && line !== nextTitle && !/(?:₹|৳|rs\.?|inr|tk\.?|টাকা)\s*[0-9]/i.test(line));
 		const nextDescription = [descriptionLabel, ...specLines].filter(Boolean).join("\n").trim() || (fallback.description && fallback.description !== nextTitle ? fallback.description : "");
 		if (nextDescription) { setDescription(nextDescription); setFeatureRows(generateLocalFeatureSummary(nextDescription, nextTitle).rows); fields.push("Description & specs"); }
+		if (!matchedCategory) {
+			const detected = detectCategoryFromText(nextTitle, nextDescription);
+			if (detected.confident) matchedCategory = detected.category;
+			else setAutoCatStatus(detected.suggestedCategory !== "Others" ? `Review: ${detected.suggestedCategory}` : "Need a clearer title & description");
+		}
+		if (matchedCategory && CATEGORIES.includes(matchedCategory)) { setCategory(matchedCategory); setAutoCatStatus("Auto: " + matchedCategory); fields.push("Category"); }
 		const waText = readLabel(/^(?:whatsapp|wa|mobile|phone|contact|মোবাইল|যোগাযোগ)\s*[:：=\-–]\s*(.+)$/i);
 		if (waText) {
 			const normalized = normalizeWhatsAppNumber(asciiDigits(waText));
@@ -29979,15 +29968,11 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 									value: c,
 									children: c
 								}, c))
-							}), photos[0] && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
-								onClick: async () => {
-									const d = await detectCategoryFromHints(photos[0], title);
-									setCategory(d.category);
-									setAutoCatStatus(`Auto: ${d.category}`);
-								},
-								className: "h-9 px-2.5 rounded-[4px] border border-zinc-200 bg-[#F8F8F7] hover:border-[#B68D40] text-xs font-medium text-zinc-800 cursor-pointer",
-								children: "Auto"
+								onClick: () => applyTextCategory(title, description),
+								className: "h-9 px-2.5 rounded-[4px] border border-[#B68D40]/50 bg-[#FAF5EB] hover:border-[#B68D40] text-xs font-semibold text-[#6C5129] cursor-pointer",
+								children: "Smart"
 							})]
 						})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
 							className: "block text-xs font-semibold text-zinc-700 mb-1",
