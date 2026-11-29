@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795940111269,
+  "updatedAt": 1795940202284,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -5860,10 +5860,14 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795100553001-7-mwnoj250-e7fe8.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795100553001-8-mwnoj3vk-ih3ye.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -5919,14 +5923,10 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795099195523-3-mwnnprow-oi976.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795099195523-4-mwnnptfl-e21o2.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
+      "whatsappNumber": "917908741893",
       "featureSummary": [
         {
           "feature": "Material",
