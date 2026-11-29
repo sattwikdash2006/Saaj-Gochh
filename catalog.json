@@ -1,7 +1,45 @@
 {
-  "updatedAt": 1795963697168,
+  "updatedAt": 1795964094417,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795964081891",
+      "title": "all about you Satin Designer Saree",
+      "price": 1644,
+      "category": "Sarees",
+      "description": "Maroon saree\nSolid saree with embellished border border\nThe saree comes with an unstitched blouse piece\nThe blouse worn by the model might be for modelling purpose only. Check the image of the blouse piece to understand how the actual blouse piece looks like.\nSize & Fit\nLength: 5.5 metres plus 0.8 metre blouse piece\nWidth: 1.06 metres (approx.)\nMaterial & Care\nSatin\nHand Wash\nSpecifications\nBorder\nEmbellished\nBlouse Fabric\nSatin\nBlouse\nBlouse Piece\nSaree Fabric\nSatin\nWash Care\nHand Wash",
+      "images": [
+        "./images/products/item-1795964081891-1-mx1yn7g1.jpg",
+        "./images/products/item-1795964081891-2-mx1yn9o2.jpg",
+        "./images/products/item-1795964081891-3-mx1ync2b.jpg",
+        "./images/products/item-1795964081891-4-mx1ynec4.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 5.5 metres plus 0.8 metre blouse piece × Width: 1.06 metres (approx.)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Package Details",
+          "detail": "Comes With An Unstitched Blouse Piece",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Material & Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Maroon saree",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795963684275",
       "title": "HESVI Ethnic Motifs Embroidered Heavy Work Saree",
@@ -14,9 +52,14 @@
         "./images/products/item-1795963684275-3-mx1yet1x.jpg",
         "./images/products/item-1795963684275-4-mx1yevgm.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Dimensions (L × H × B)",
