@@ -1,7 +1,44 @@
 {
-  "updatedAt": 1795928941190,
+  "updatedAt": 1795929105857,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795929095886",
+      "title": "Wildplay Chocolate 30ml perfume Spray vanilla fragrance",
+      "price": 160,
+      "category": "Beauty & Personal Care",
+      "description": "Flavour: Apricot\nNet Quantity (N): 80\nWildplay Pocket Long lasting perfumes with powerful blending fragrance\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795929095886-1-mx1dtc1a.jpg",
+        "./images/products/item-1795929095886-2-mx1dteg3.jpg",
+        "./images/products/item-1795929095886-3-mx1dtgte.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Flavour",
+          "detail": "Apricot",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "80",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Wildplay Pocket Long lasting perfumes with powerful blending fragrance",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795928539422",
       "title": "FORMLESS 30ml Carb Black perfumes/ Fragrance for Men Women Scent parfum for Gift Boys Girls Strong Cobra Type deo Body spray",
@@ -14,9 +51,14 @@
         "./images/products/item-1795928539422-3-mx1dm93a.jpg",
         "./images/products/item-1795928539422-4-mx1dmbbm.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Flavour",
