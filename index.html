@@ -16352,8 +16352,20 @@ function resolveOrderWhatsAppNumber(product, defaultWa) {
 }
 function buildWhatsAppLink(product, defaultWa, selection = {}) {
 	const variantParts = [selection.color ? `Color: ${selection.color}` : "", selection.size ? `Size: ${selection.size}` : ""].filter(Boolean);
-	const variantText = variantParts.length ? ` Selected variant: ${variantParts.join(", ")}.` : "";
-	return `https://wa.me/${resolveOrderWhatsAppNumber(product, defaultWa)}?text=${encodeURIComponent(`Hello! I would like to order "${product.title}" (₹${product.price}) from Saaj Gochh.${variantText} Is it available?`)}`;
+	const variantText = variantParts.length ? `\nSelected variant: ${variantParts.join(", ")}` : "";
+	const productUrl = buildProductDeepLink(product.id);
+	const orderSummary = [
+		"Hello Saaj Gochh! I would like to place an order.",
+		"",
+		"Order summary:",
+		`Item: ${product.title}`,
+		`Price: ₹${Number(product.price || 0).toLocaleString("en-IN")}`,
+		variantText ? variantText.trim() : "",
+		`Product link: ${productUrl}`,
+		"",
+		"Please confirm availability and the next steps."
+	].filter(Boolean).join("\n");
+	return `https://wa.me/${resolveOrderWhatsAppNumber(product, defaultWa)}?text=${encodeURIComponent(orderSummary)}`;
 }
 function isRasterDataUrl(src) {
 	return typeof src === "string" && /^data:image\/(?!svg\+xml)/i.test(src);
@@ -26350,12 +26362,11 @@ var motion = /* @__PURE__ */ createMotionProxy({
 	...layout
 }, createDomVisualElement);
 // src/components/storefront/ArchitecturalIntro.tsx
-var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v2";
+var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v3";
 var ArchitecturalIntro = ({ onComplete }) => {
 	const [stage, setStage] = (0, import_react.useState)(() => {
 		try {
 			if (typeof window === "undefined") return "done";
-			if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return "done";
 			if (window.sessionStorage.getItem(INTRO_SESSION_KEY) === "1") return "done";
 			if (new URLSearchParams(window.location.search).get("item") || window.location.hash.startsWith("#saaj-import=")) return "done";
 			return "seed";
@@ -26373,10 +26384,18 @@ var ArchitecturalIntro = ({ onComplete }) => {
 		try {
 			window.sessionStorage.setItem(INTRO_SESSION_KEY, "1");
 		} catch {}
-		const sproutTimer = window.setTimeout(() => setStage("sprout"), 760);
-		const canopyTimer = window.setTimeout(() => setStage("canopy"), 2050);
-		const partTimer = window.setTimeout(() => setStage("parting"), 4850);
-		const finishTimer = window.setTimeout(() => setStage("done"), 5850);
+		// Keep the opening reveal available on mobile as well. For users who
+		// request reduced motion, show a shorter, calmer version instead of
+		// silently skipping the branded intro altogether.
+		const reduceMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+		const sproutDelay = reduceMotion ? 120 : 760;
+		const canopyDelay = reduceMotion ? 320 : 2050;
+		const partDelay = reduceMotion ? 1250 : 4850;
+		const finishDelay = reduceMotion ? 1900 : 5850;
+		const sproutTimer = window.setTimeout(() => setStage("sprout"), sproutDelay);
+		const canopyTimer = window.setTimeout(() => setStage("canopy"), canopyDelay);
+		const partTimer = window.setTimeout(() => setStage("parting"), partDelay);
+		const finishTimer = window.setTimeout(() => setStage("done"), finishDelay);
 		return () => {
 			window.clearTimeout(sproutTimer);
 			window.clearTimeout(canopyTimer);
@@ -32956,6 +32975,118 @@ body { overflow-x: hidden; }
   [role="dialog"][aria-modal="true"] button,
   [role="dialog"][aria-modal="true"] a {
     touch-action: manipulation;
+  }
+}
+</style>
+
+
+<style id="sg-mobile-header-search-intro-fix">
+/* Mobile header: use two explicit rows so the search field cannot collapse
+   into the tiny space between the brand and saved-items button. */
+@media (max-width: 640px) {
+  header.sticky {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 40 !important;
+    overflow: visible !important;
+  }
+  header.sticky > div {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto !important;
+    align-items: center !important;
+    justify-content: initial !important;
+    gap: 10px 12px !important;
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 10px 12px 11px !important;
+    box-sizing: border-box !important;
+  }
+  header.sticky > div > a {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    gap: 8px !important;
+  }
+  header.sticky > div > a img {
+    width: 40px !important;
+    height: 40px !important;
+    flex: 0 0 40px !important;
+  }
+  header.sticky > div > div:nth-of-type(1) {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    flex: none !important;
+    justify-self: stretch !important;
+  }
+  header.sticky > div > div:nth-of-type(1) > div:first-child {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  header.sticky input[aria-label="Search products"] {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 44px !important;
+    box-sizing: border-box !important;
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+    border-radius: 8px !important;
+  }
+  header.sticky > div > div:nth-of-type(2) {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: auto !important;
+    max-width: 100% !important;
+    justify-self: end !important;
+  }
+  header.sticky [role="listbox"] {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    max-height: min(62vh, 420px) !important;
+    box-sizing: border-box !important;
+    z-index: 10000 !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+  header.sticky [role="listbox"] button {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 58px !important;
+    white-space: normal !important;
+    box-sizing: border-box !important;
+  }
+  header.sticky [role="listbox"] button > div {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  header.sticky [role="listbox"] img {
+    width: 36px !important;
+    height: 36px !important;
+    flex: 0 0 36px !important;
+  }
+  /* Give the mobile opening reveal the full visual viewport, including
+     Android Chrome's dynamic browser-bar sizing. */
+  [aria-label="Saaj Gochh Opening Reveal"] {
+    width: 100vw !important;
+    min-height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
   }
 }
 </style>
