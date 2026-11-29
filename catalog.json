@@ -1,12 +1,65 @@
 {
-  "updatedAt": 1795930263093,
+  "updatedAt": 1795930527019,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795930513656",
+      "title": "Brit Accent |Chocolate Eau De Toilette Perfume for Men and Women, 50 ml – Warm Sweet Chocolate Fragrance, Long-Lasting Unisex Scent for Dail",
+      "price": 199,
+      "category": "Western Wear",
+      "description": "Brit Accent |Chocolate Eau De Toilette Perfume for Men and Women, 50 ml – Warm Sweet Chocolate Fragrance, Long-Lasting Unisex Scent for Daily Wear, Parties, Dates, Office, Travel and Gifting|\nBrit Accent |Chocolate Eau De Toilette Perfume for Men and Women, 50 ml – Warm Sweet Chocolate Fragrance, Long-Lasting Unisex Scent for Daily Wear, Parties, Dates, Office, Travel and Gifting|\nBrand Name: Brit Accent\nFlavour: Apricot\nNet Quantity (N): 1\nBrit Accent Chocolate is a rich, inviting fragrance created for men and women who enjoy warm, sweet, and comforting aromas. Presented in an elegant 50 ml bottle, this perfume combines the delicious character of chocolate with the sophistication of a modern everyday fragrance. Its smooth appearance, stylish black cap, and transparent glass bottle give it a premium look that fits beautifully on a dressing table, office shelf, handbag, or travel kit. The fragrance is inspired by the irresistible appeal of chocolate—deep, creamy, indulgent, and memorable. From the first spray, Brit Accent Chocolate creates a warm and pleasant impression that feels both luxurious and comforting. It is designed for fragrance lovers who want something different from ordinary floral, citrus, or sharply woody perfumes. Instead, it offers a distinctive gourmand-style experience, making it suitable for those who appreciate sweet, edible-inspired scents with a confident and stylish character. Brit Accent Chocolate opens with a soft, attractive sweetness that immediately draws attention. The initial aroma is smooth rather than overwhelming, making it pleasant to wear in different settings. The chocolate-inspired character gives the fragrance a delicious richness, while the balanced composition helps it remain wearable and elegant. Whether applied before heading to work, meeting friends, going on a date.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795930513656-1-mx1enque.jpg",
+        "./images/products/item-1795930513656-2-mx1ensyx.jpg",
+        "./images/products/item-1795930513656-3-mx1env6j.jpg",
+        "./images/products/item-1795930513656-4-mx1enxat.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand Name",
+          "detail": "Brit Accent",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Flavour",
+          "detail": "Apricot",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Material / Craft",
+          "detail": "Glass",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Those who appreciate sweet",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Brit Accent Chocolate is a rich, inviting fragrance created for men and women who enjoy warm, sweet, and comforting aromas",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795930250999",
       "title": "Vokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for",
       "price": 155,
-      "category": "Sarees",
+      "category": "Beauty & Personal Care",
       "description": "Vokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for Him & Her | Fruity Floral with Woody Vanilla Base Notes\nVokka Bond Luxury Long Lasting Unisex Perfume 20ml | Eau de Parfum | Perfume for Man & Woman | Premium Fragrance Pocket Perfumes | Gifts for Him & Her | Fruity Floral with Woody Vanilla Base Notes\nBrand Name: Vokka\nFlavour: Fruit\nNet Quantity (N): 1\nVOKKA Bond Luxury Long Lasting Unisex Perfume is a refined Eau de Parfum made for men and women who seek bold elegance and sophistication. This premium fragrance opens with fresh fruity accords, unfolds into a rich floral heart, and settles into a warm woody vanilla base blended with musk and sandalwood for a smooth, confident finish. Designed to last throughout the day with just a few sprays, VOKKA Bond keeps you feeling fresh and self-assured from morning to night. The compact 20ml pocket-size bottle is lightweight and travel friendly, making it easy to carry for instant freshness anytime, anywhere. Perfect for all seasons and occasions, from office wear and casual outings to parties, romantic dates, and travel, this versatile unisex perfume also makes a thoughtful gift for him and her.\nCountry of Origin: India",
       "images": [
         "./images/products/item-1795930250999-1-mx1ei3aw.jpg",
@@ -14,9 +67,14 @@
         "./images/products/item-1795930250999-3-mx1ei7ir.jpg",
         "./images/products/item-1795930250999-4-mx1ei9rr.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand Name",
