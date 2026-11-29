@@ -1,7 +1,108 @@
 {
-  "updatedAt": 1795922636695,
+  "updatedAt": 1795923127390,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795923115892",
+      "title": "Classic Ravishing Women Dresses",
+      "price": 500,
+      "category": "Western Wear",
+      "description": "Fabric: Cotton Blend\nSleeve Length: Three-Quarter Sleeves\nPattern: Solid\nNet Quantity (N): 1\nS (Bust Size: 36 in, Length Size: 56 in)\nM (Bust Size: 38 in, Length Size: 56 in)\nL (Bust Size: 40 in, Length Size: 56 in)\nXL (Bust Size: 42 in, Length Size: 56 in)\nXXL, XXXL\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795923115892-1-mx1a95lu.jpg",
+        "./images/products/item-1795923115892-2-mx1a97s2.jpg",
+        "./images/products/item-1795923115892-3-mx1a99sz.jpg",
+        "./images/products/item-1795923115892-4-mx1a9c00.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Cotton Blend",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Three-Quarter Sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "36 in, Length Size: 56 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "38 in, Length Size: 56 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "40 in, Length Size: 56 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "42 in, Length Size: 56 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795923070250",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              },
+              {
+                "label": "XXL",
+                "inStock": true
+              },
+              {
+                "label": "XXXL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "item-1795922623478",
       "title": "Stylish Graceful Women Dresses",
@@ -14,9 +115,51 @@
         "./images/products/item-1795922623478-3-mx19yqnp.jpg",
         "./images/products/item-1795922623478-4-mx19ysx1.jpg"
       ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795922012353",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              },
+              {
+                "label": "XXL",
+                "inStock": true
+              },
+              {
+                "label": "XXXL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -73,45 +216,7 @@
           "detail": "India",
           "group": "Package & Origin"
         }
-      ],
-      "variantMap": {
-        "colors": [
-          {
-            "id": "color-1795922012353",
-            "name": "Color 1",
-            "swatch": "#B68D40",
-            "image": "",
-            "images": [],
-            "imageIndex": 0,
-            "sizes": [
-              {
-                "label": "S",
-                "inStock": true
-              },
-              {
-                "label": "M",
-                "inStock": true
-              },
-              {
-                "label": "L",
-                "inStock": true
-              },
-              {
-                "label": "XL",
-                "inStock": true
-              },
-              {
-                "label": "XXL",
-                "inStock": true
-              },
-              {
-                "label": "XXXL",
-                "inStock": true
-              }
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "item-1795846693205",
