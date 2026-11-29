@@ -1,7 +1,74 @@
 {
-  "updatedAt": 1795926193972,
+  "updatedAt": 1795926853220,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795926841023",
+      "title": "Roadster Women Teal Blue Solid Quilted Jacket",
+      "price": 1034,
+      "category": "Others",
+      "description": "Teal blue solid quilted jacket, has a stand collar, 3 pockets ,has a zip closure, long sleeves, straight hemline, polyester lining\nSize & Fit\nThe model (height 5'8) is wearing a size S\nMaterial & Care\nShell 100% polyester\nLining 100% polyester\nDry clean\nSpecifications\nSleeve Length\nLong Sleeves\nType\nQuilted Jacket\nCollar\nStand Collar\nLength\nRegular\nClosure\nZip\nLining Fabric\nPolyester\nNumber of Pockets\n3\nHemline\nStraight",
+      "images": [
+        "./images/products/item-1795926841023-1-mx1cgzyt.jpg",
+        "./images/products/item-1795926841023-2-mx1ch22j.jpg",
+        "./images/products/item-1795926841023-3-mx1ch4jv.jpg",
+        "./images/products/item-1795926841023-4-mx1ch6my.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Available Sizes",
+          "detail": "S",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Material & Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Teal blue solid quilted jacket, has a stand collar, 3 pockets ,has a zip closure, long sleeves, straight hemline, polyester lining",
+          "group": "Highlights"
+        }
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795926793227",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XS",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "item-1795926107199",
       "title": "DHUNKI WOMEN'S BODYCON DRESS",
@@ -12,9 +79,43 @@
         "./images/products/item-1795926107199-1-mx1c19zq.jpg",
         "./images/products/item-1795926107199-2-mx1c1c3a.jpg"
       ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795926149211",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -71,37 +172,7 @@
           "detail": "Spruce up your wardrobe with this stylish TOP from DHUNKI available on MEESHO",
           "group": "Highlights"
         }
-      ],
-      "variantMap": {
-        "colors": [
-          {
-            "id": "color-1795926149211",
-            "name": "Color 1",
-            "swatch": "#B68D40",
-            "image": "",
-            "images": [],
-            "imageIndex": 0,
-            "sizes": [
-              {
-                "label": "S",
-                "inStock": true
-              },
-              {
-                "label": "M",
-                "inStock": true
-              },
-              {
-                "label": "L",
-                "inStock": true
-              },
-              {
-                "label": "XL",
-                "inStock": true
-              }
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "item-1795925080197",
