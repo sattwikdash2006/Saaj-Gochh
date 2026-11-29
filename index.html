@@ -27152,17 +27152,22 @@ var ProductCard = ({ product, defaultWhatsapp, isWishlisted, isCompared, onToggl
 	if (product.codAvailable) metaParts.push("COD");
 	if (product.return7Days) metaParts.push("7d Return");
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
-		className: `group bg-white border border-zinc-200 hover:border-[#B68D40] rounded-[6px] overflow-hidden flex flex-col transition-all duration-150 hover:-translate-y-0.5 hover:shadow-sm ${!product.inStock ? "opacity-80" : ""}`,
+		onClick: (e) => {
+			if (e.target.closest("button, a, video")) return;
+			onOpenDetail(product);
+		},
+		role: "group",
+		tabIndex: 0,
+		"aria-label": `View details for ${product.title} (press Enter or Space to open)`,
+		onKeyDown: (e) => {
+			if (e.target.closest("button, a, video")) return;
+			if (e.key === "Enter" || e.key === " ") {
+				e.preventDefault();
+				onOpenDetail(product);
+			}
+		},
+		className: `group bg-white border border-zinc-200 hover:border-[#B68D40] rounded-[6px] overflow-hidden flex flex-col transition-all duration-150 hover:-translate-y-0.5 hover:shadow-sm cursor-pointer ${!product.inStock ? "opacity-80" : ""}`,
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			onClick: () => onOpenDetail(product),
-			role: "button",
-			tabIndex: 0,
-			onKeyDown: (e) => {
-				if (e.key === "Enter" || e.key === " ") {
-					e.preventDefault();
-					onOpenDetail(product);
-				}
-			},
 			className: "relative aspect-[4/3] bg-[#F8F8F7] overflow-hidden cursor-pointer border-b border-zinc-100",
 			children: [
 				product.video ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("video", {
@@ -27211,7 +27216,6 @@ var ProductCard = ({ product, defaultWhatsapp, isWishlisted, isCompared, onToggl
 					children: metaParts.join(" · ")
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
-					onClick: () => onOpenDetail(product),
 					className: "text-[13px] font-semibold text-zinc-900 leading-snug line-clamp-2 min-h-[2.25rem] cursor-pointer hover:text-[#9A742E] transition-colors",
 					children: product.title
 				}),
