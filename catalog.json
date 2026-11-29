@@ -1,7 +1,50 @@
 {
-  "updatedAt": 1795966308915,
+  "updatedAt": 1795966503148,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795966490783",
+      "title": "OG LUXURY Black Boss | Luxury Fragrance | Long lasting, Premium Perfume | Eau de Parfum  -  100 ml",
+      "price": 280,
+      "category": "Beauty & Personal Care",
+      "description": "OG LUXURY Black Boss | Luxury Fragrance | Long lasting, Premium Perfume | Eau de Parfum - 100 ml\nBrand Name: OG Beauty\nFlavour: Lemon\nNet Quantity (N): 1\nOG Luxury Black Eau De Parfum is crafted for the one who leads with control and dominance. A striking blend of Pear, Lavender, and Bergamot gives way to a spicy heart of Cinnamon and Sage, finishing in a deep, masculine base of Black Vanilla Husk and Amber for a powerful, lasting impact.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795966490783-1-mx202u1a.jpg",
+        "./images/products/item-1795966490783-2-mx202wdp.jpg",
+        "./images/products/item-1795966490783-3-mx202ylm.jpg",
+        "./images/products/item-1795966490783-4-mx2030tn.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand Name",
+          "detail": "OG Beauty",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Flavour",
+          "detail": "Lemon",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "OG Luxury Black Eau De Parfum is crafted for the one who leads with control and dominance",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795964081891",
       "title": "all about you Satin Designer Saree",
@@ -55,11 +98,14 @@
         "./images/products/item-1795963684275-1-mx1zys19.jpg",
         "./images/products/item-1795963684275-2-mx1zyugk.jpg"
       ],
-      "youtubeId": "YIPAjQqaeDA",
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
       "affiliateLink": "https://myntr.it/WkrjGVj",
+      "video": "",
+      "youtubeId": "YIPAjQqaeDA",
       "featureSummary": [
         {
           "feature": "Flavour",
