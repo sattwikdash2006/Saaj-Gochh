@@ -1,7 +1,44 @@
 {
-  "updatedAt": 1795940594110,
+  "updatedAt": 1795963351163,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795963341621",
+      "title": "Anouk Embellished Zari Satin Heavy Work Saree",
+      "price": 1430,
+      "category": "Sarees",
+      "description": "Off White sarees\nEmbellished Embroidered saree with Zari Border border\nHas Zari detail\nThe saree comes with an unstitched blouse piece\nThe blouse worn by the model might be for modelling purpose only. Check the image of the blouse piece to understand how the actual blouse piece looks like.\nSize & Fit\nLength: 5.5 metres plus 0.8 metre blouse piece\nWidth: 1.06 metres (approx.)\nMaterial & Care\nDry Clean\nSpecifications\nOrnamentation\nZari\nBorder\nZari\nBlouse Fabric\nSatin\nBlouse\nBlouse Piece\nSaree Fabric\nSatin\nWash Care\nDry Clean\nNet Quantity\n1",
+      "images": [
+        "./images/products/item-1795963341621-1-mx1y7ce3.jpg",
+        "./images/products/item-1795963341621-2-mx1y7el5.jpg",
+        "./images/products/item-1795963341621-3-mx1y7gwj.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 5.5 metres plus 0.8 metre blouse piece × Width: 1.06 metres (approx.)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Package Details",
+          "detail": "Comes With An Unstitched Blouse Piece",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Material & Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Off White sarees",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795931275678",
       "title": "Nivea Deo Pearl and Beauty Roll On, 50ml",
@@ -4020,10 +4057,14 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795274516570-3-mwqk3i26-nwi1h.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795274516570-4-mwqk3jss-hovw6.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Net Quantity",
