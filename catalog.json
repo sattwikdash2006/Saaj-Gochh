@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795939845939,
+  "updatedAt": 1795939948417,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -5064,10 +5064,14 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795144546605-3-mwoeps6j-g5v2n.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795144546605-4-mwoeptrg-xdbhw.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -5469,7 +5473,7 @@
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
+      "whatsappNumber": "917908741893",
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
@@ -5581,14 +5585,10 @@
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795103679145-3-mwnqdve2-bc5kd.jpg",
         "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1795103679145-4-mwnqdx4k-54wp1.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
+      "whatsappNumber": "917908741893",
       "featureSummary": [
         {
           "feature": "Natural Comfort",
