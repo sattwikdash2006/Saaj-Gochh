@@ -1,7 +1,118 @@
 {
-  "updatedAt": 1795869494316,
+  "updatedAt": 1795922636695,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1795922623478",
+      "title": "Stylish Graceful Women Dresses",
+      "price": 499,
+      "category": "Western Wear",
+      "description": "Fabric: Cotton Blend\nSleeve Length: Long Sleeves\nPattern: Printed\nNet Quantity (N): 1\nS (Bust Size: 36 in, Length Size: 54 in)\nM (Bust Size: 38 in, Length Size: 54 in)\nL (Bust Size: 40 in, Length Size: 54 in)\nXL (Bust Size: 42 in, Length Size: 54 in)\nXXL (Bust Size: 44 in, Length Size: 54 in)\nXXXL (Bust Size: 46 in, Length Size: 54 in)\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1795922623478-1-mx19ylyv.jpg",
+        "./images/products/item-1795922623478-2-mx19yobi.jpg",
+        "./images/products/item-1795922623478-3-mx19yqnp.jpg",
+        "./images/products/item-1795922623478-4-mx19ysx1.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Cotton Blend",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Long Sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Printed",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "36 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "38 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "40 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "42 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXL (Bust Size",
+          "detail": "44 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXXL (Bust Size",
+          "detail": "46 in, Length Size: 54 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1795922012353",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": 0,
+            "sizes": [
+              {
+                "label": "S",
+                "inStock": true
+              },
+              {
+                "label": "M",
+                "inStock": true
+              },
+              {
+                "label": "L",
+                "inStock": true
+              },
+              {
+                "label": "XL",
+                "inStock": true
+              },
+              {
+                "label": "XXL",
+                "inStock": true
+              },
+              {
+                "label": "XXXL",
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "item-1795846693205",
       "title": "COFFEE NEW TREDY DRESS",
@@ -279,9 +390,14 @@
         "./images/products/item-1795841349219-2-mwzxkok6.jpg",
         "./images/products/item-1795841349219-3-mwzxkqgf.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Category",
