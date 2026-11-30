@@ -1,12 +1,63 @@
 {
-  "updatedAt": 1796015103190,
+  "updatedAt": 1796015294372,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796015286144",
+      "title": "Decorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, Wed",
+      "price": 140,
+      "category": "Home Decor",
+      "description": "Decorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, Weddings Set of 2\nDecorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, Weddings Set of 2\nMaterial: Metal\nType: Candlestick Holders\nProduct Breadth: 7 cm\nProduct Height: 5 cm\nProduct Length: 7 cm\nNet Quantity (N): 1\nBrass Gallery Decorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, Weddings Set of 2\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796015286144-1-mx2t4oz0.jpg",
+        "./images/products/item-1796015286144-2-mx2t4s4t.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Candlestick Holders",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 7 cm × Height: 5 cm × Length: 7 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Home",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Decorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, …",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796015088159",
       "title": "Fancy Candle Holders",
       "price": 270,
-      "category": "Sarees & Apparel",
+      "category": "Home Decor",
       "description": "Material: Metal\nType: Tealight Candle Holders\nProduct Breadth: 5 cm\nProduct Height: 10 cm\nProduct Length: 10 cm\nNet Quantity (N): 2\nThis modern Golden tealight holder has stylishly shaped arms each with a glass votive holder and is completely free-standing. A strong robust and versatile candle holder for today's modern homes. Table or window centrepiece: This superbly crafted candle holder is specificaly designed as a dining table centrepiece as a focal point these versatile candle holders can also be used as a window decoration or on a sideboard. Ideal gift for Diwali Christmas new year and home decoration Use it to soften the lighting in any room or brighten up a dark corner. The set of t-light holder sparkles and glow when the tea light is added, giving a warm and romantic light. A great addition to any decor all year round from lining the outdoor patio, gallery or dining table during summer months to making your house feel extra cozy during the chilling winter nights.\nCountry of Origin: India",
       "images": [
         "./images/products/item-1796015088159-1-mx2t0gji.jpg",
@@ -14,9 +65,14 @@
         "./images/products/item-1796015088159-3-mx2t0l3g.jpg",
         "./images/products/item-1796015088159-4-mx2t0olm.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
