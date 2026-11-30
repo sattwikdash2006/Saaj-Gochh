@@ -16633,35 +16633,54 @@ async function pushCatalogToGitHub(products, whatsapp, repo, token, onProgress) 
 	if (!repo || !token) throw new Error("Connect a GitHub repository and token in Admin → Settings first.");
 	const migration = await migrateAllBase64ImagesToGitHub(products, repo, token, onProgress);
 	const uploadedProducts = migration.updatedProducts;
-	const branch = await resolveGitHubBranch(repo, token, false);
+	const branch = await resolveGitHubBranch(repo, token, true);
 	const apiUrl = `https://api.github.com/repos/${repo}/contents/catalog.json`;
 	const payload = {
 		updatedAt: Date.now(),
 		whatsapp,
 		products: uploadedProducts
 	};
-	let existingSha = null;
-	const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers: buildGitHubHeaders(token) });
-	if (getRes.ok) existingSha = (await getRes.json()).sha || null;
-	else if (getRes.status !== 404) {
-		const errData = await getRes.json().catch(() => ({}));
-		throw new Error(errData.message || `Could not read GitHub catalog.json (${getRes.status})`);
-	}
-	const putRes = await fetch(apiUrl, {
-		method: "PUT",
-		headers: buildGitHubHeaders(token),
-		body: JSON.stringify({
-			message: `Update Saaj Gochh catalog (${uploadedProducts.length} items)`,
-			content: utf8ToBase64(JSON.stringify(payload, null, 2)),
-			branch,
-			...existingSha ? { sha: existingSha } : {}
-		})
-	});
-	if (!putRes.ok) {
+	const encodedCatalog = utf8ToBase64(JSON.stringify(payload, null, 2));
+	const maxAttempts = 3;
+	for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+		// Always read the latest blob SHA immediately before updating the file.
+		const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, {
+			headers: buildGitHubHeaders(token),
+			cache: "no-store"
+		});
+		let existingSha = null;
+		if (getRes.ok) {
+			const currentFile = await getRes.json().catch(() => ({}));
+			existingSha = currentFile.sha || null;
+		} else if (getRes.status !== 404) {
+			const errData = await getRes.json().catch(() => ({}));
+			throw new Error(errData.message || `Could not read GitHub catalog.json (${getRes.status})`);
+		}
+		const putRes = await fetch(apiUrl, {
+			method: "PUT",
+			headers: buildGitHubHeaders(token),
+			body: JSON.stringify({
+				message: `Update Saaj Gochh catalog (${uploadedProducts.length} items)`,
+				content: encodedCatalog,
+				branch,
+				...(existingSha ? { sha: existingSha } : {})
+			})
+		});
+		if (putRes.ok) {
+			return { updatedProducts: uploadedProducts, uploadedCount: migration.uploadedCount };
+		}
 		const errData = await putRes.json().catch(() => ({}));
-		throw new Error(errData.message || `GitHub catalog publish failed (${putRes.status})`);
+		const message = errData.message || `GitHub catalog publish failed (${putRes.status})`;
+		const isShaConflict = putRes.status === 409 || /does not match|doesn't match|not match|sha.{0,40}(?:invalid|missing|wasn't supplied|not found)|conflict|stale/i.test(message);
+		if (!isShaConflict || attempt === maxAttempts) {
+			throw new Error(isShaConflict
+				? `GitHub catalog changed during sync. Please press Sync again. (${message})`
+				: message);
+		}
+		onProgress?.(`Catalog changed on GitHub; refreshing version (${attempt + 1}/${maxAttempts})...`);
+		await new Promise((resolve) => setTimeout(resolve, 300 * attempt));
 	}
-	return { updatedProducts: uploadedProducts, uploadedCount: migration.uploadedCount };
+	throw new Error("GitHub catalog could not be synced. Please try again.");
 }
 // node_modules/react/cjs/react-jsx-runtime.production.js
 /**
