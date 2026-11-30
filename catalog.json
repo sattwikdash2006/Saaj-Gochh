@@ -1,26 +1,21 @@
 {
-  "updatedAt": 1796046861263,
+  "updatedAt": 1796047042869,
   "whatsapp": "918670234616",
   "products": [
     {
-      "id": "item-1796046681728",
+      "id": "item-1796047032197",
       "title": "Women's Mauve Purple Double-Breasted Ruffle Dress",
       "price": 600,
       "category": "Western Wear",
       "description": "Women's Mauve Purple Solid Double-Breasted Blazer Dress with Bow Belt and Tiered Ruffle Skirt | Knee-Length Party Wear\nWomen's Mauve Purple Solid Double-Breasted Blazer Dress with Bow Belt and Tiered Ruffle Skirt\nFabric: Polyester\nPattern: Solid\nNeck: Notched lapel collar\nSleeve Length: Full sleeves\nClosure: Double-breasted black buttons\nWaist: Self-fabric bow belt\nLength: Knee length\nFit: Fit and flare\nNet Quantity (N): 1\nS (Bust Size: 34 in, Length Size: 38 in)\nM (Bust Size: 36 in, Length Size: 38 in)\nL (Bust Size: 38 in, Length Size: 39 in)\nXL (Bust Size: 40 in, Length Size: 39 in)\nXXL (Bust Size: 42 in, Length Size: 40 in)\nMauve blazer-style dress with a notched collar, four black buttons, and a tie belt. The skirt falls in three ruffle tiers to the knee. Suitable for parties, outings, and office-to-evening wear.\nCountry of Origin: India",
       "images": [
-        "./images/products/item-1796046681728-1-mx3btlrd.jpg",
-        "./images/products/item-1796046681728-2-mx3btnw1.jpg",
-        "./images/products/item-1796046681728-3-mx3btq6u.jpg"
+        "./images/products/item-1796047032197-1-mx3c145d.jpg",
+        "./images/products/item-1796047032197-2-mx3c16p2.jpg",
+        "./images/products/item-1796047032197-3-mx3c18y9.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
