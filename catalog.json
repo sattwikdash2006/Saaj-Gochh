@@ -1,7 +1,30 @@
 {
-  "updatedAt": 1796043887540,
+  "updatedAt": 1796044068643,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796044056150",
+      "title": "Portronics Black Wireless Over-Ear Bluetooth Headphones with Mic",
+      "price": 1299,
+      "category": "Fashion Accessories",
+      "description": "Sleek matte-black Portronics over-ear wireless headphones designed for everyday comfort and clear sound. Soft padded ear cups, adjustable headband, and on-ear controls make them easy to wear for long hours. Bluetooth connectivity with built-in mic for hands-free calls, powerful bass, and reliable battery life for music, calls, and travel. Lightweight and foldable style that pairs effortlessly with any casual or ethnic look.",
+      "images": [
+        "./images/products/item-1796044056150-1-mx3a9bm2.jpg",
+        "./images/products/item-1796044056150-2-mx3a9dri.jpg",
+        "./images/products/item-1796044056150-3-mx3a9fqw.jpg",
+        "./images/products/item-1796044056150-4-mx3a9ici.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Key Highlight",
+          "detail": "Sleek matte-black Portronics over-ear wireless headphones designed for everyday comfort and clear sound",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796042850621",
       "title": "FH Wearza Men’s Fashionable Beige Slim Fit Formal Blazer",
