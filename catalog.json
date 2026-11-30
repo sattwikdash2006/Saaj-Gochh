@@ -1,7 +1,75 @@
 {
-  "updatedAt": 1796044737831,
+  "updatedAt": 1796045259869,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796045245601",
+      "title": "CreamOoz Chocolate Dressing",
+      "price": 156,
+      "category": "Others",
+      "description": "CreamOoz Chocolate Dressing 360 g | Rich Chocolate Sauce in Squeeze Bottle | Topping for Ice Cream, Milkshakes, Cakes & Desserts\nCreamOoz Chocolate Dressing 360 g\nBrand: CreamOoz\nFlavour: Chocolate\nForm: Chocolate dressing / sauce\nContainer: Plastic squeeze bottle\nNet Weight: 360 g\nPack of: 1\nFood preference: Vegetarian\nShelf life: 6 months\nThick chocolate dressing for drizzling over ice cream, milkshakes, waffles, pancakes, cakes, and desserts. Ready to use straight from the bottle.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796045245601-1-mx3aytmg.jpg",
+        "./images/products/item-1796045245601-2-mx3aywiw.jpg",
+        "./images/products/item-1796045245601-3-mx3ayyte.jpg",
+        "./images/products/item-1796045245601-4-mx3az1f4.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand",
+          "detail": "CreamOoz",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Flavour",
+          "detail": "Chocolate",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Form",
+          "detail": "Chocolate dressing / sauce",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Container",
+          "detail": "Plastic squeeze bottle",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Weight",
+          "detail": "360 g",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pack Of",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Food Preference",
+          "detail": "Vegetarian",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Shelf Life",
+          "detail": "6 months",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "CreamOoz Chocolate Dressing 360 g",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796044726391",
       "title": "FELICCI Heart Chocolate Gift Box (T8)",
@@ -13,9 +81,14 @@
         "./images/products/item-1796044726391-2-mx3ans8s.jpg",
         "./images/products/item-1796044726391-3-mx3anun6.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand",
