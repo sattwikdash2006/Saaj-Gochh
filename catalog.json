@@ -1,7 +1,49 @@
 {
-  "updatedAt": 1796017752594,
+  "updatedAt": 1796017959630,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796017949528",
+      "title": "66. Ancient Temple Sculpture Art A4 Natural Oak Framed Wall Art 25x34cm Khajuraho Temple Stone Carving Print for Heritage Home Decor",
+      "price": 299,
+      "category": "Wall Art & Paintings",
+      "description": "Material: Wooden\nProduct Breadth: 0.5 Inch\nProduct Height: 13 Inch\nProduct Length: 10 Inch\nNet Quantity (N): 1\nA4 Natural Oak Framed Wall Art - 25x34cm Premium Art Print\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796017949528-1-mx2uprtx.jpg",
+        "./images/products/item-1796017949528-2-mx2upu6e.jpg",
+        "./images/products/item-1796017949528-3-mx2upw9v.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 0.5 Inch × Height: 13 Inch × Length: 10 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "A4 Natural Oak Framed Wall Art - 25x34cm Premium Art Print",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796017745343",
       "title": "Premium Marble Dust Khajuraho Apsara Monument Showpiece - 6 Inch Black",
@@ -12,9 +54,14 @@
         "./images/products/item-1796017745343-1-mx2ulefn.jpg",
         "./images/products/item-1796017745343-2-mx2ulgzh.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
