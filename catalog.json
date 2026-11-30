@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796047042869,
+  "updatedAt": 1796052587075,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13,9 +13,14 @@
         "./images/products/item-1796047032197-2-mx3c16p2.jpg",
         "./images/products/item-1796047032197-3-mx3c18y9.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -8906,31 +8911,6 @@
         {
           "feature": "Key Highlight",
           "detail": "Elevate your ethnic look with this elegant traditional jewellery set featuring beautifully detailed gold-look designs and classic black-b…",
-          "group": "Highlights"
-        }
-      ]
-    },
-    {
-      "id": "prod-1794909098130",
-      "title": "Handmade Shanti Niketan Necklace",
-      "price": 230,
-      "category": "Handicrafts & Art",
-      "description": "Artist: Srijani Tripathy",
-      "images": [
-        "https://raw.githubusercontent.com/sattwikdash2006/Saaj-Gochh/main/images/products/prod-1794909098130-1-mwlnnpgk-l9zd5.jpg"
-      ],
-      "variantMap": null,
-      "inStock": false,
-      "codAvailable": true,
-      "return7Days": false,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": [
-        {
-          "feature": "Artist",
-          "detail": "Srijani Tripathy",
           "group": "Highlights"
         }
       ]
