@@ -1,7 +1,33 @@
 {
-  "updatedAt": 1796041514980,
+  "updatedAt": 1796042157340,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796042149284",
+      "title": "Men’s Slim Fit Checkered Spread Collar Casual Shirt",
+      "price": 699,
+      "category": "Men's Ethnic Wear",
+      "description": "Upgrade your everyday style with this stylish Men’s Checkered Casual Shirt. Featuring an elegant greyish-taupe base with a classic black and white check pattern, this shirt offers a smart and sophisticated look. Designed with a stylish spread collar, full sleeves, and a comfortable slim-fit silhouette, it is perfector casual outings, college wear, office wear, and everyday fashion.\n\nPair it with jeans or trousers for a clean and fashionable look.\n\nProduct highlights:\n\n* Classic checkered pattern\n\n* Stylish spread collar\n\n* Slim-fit design\n\n* Full sleeves\n\n* Elegant greyish-taupe colour\n\n* Suitable for casual and semi-formal occasions",
+      "images": [
+        "./images/products/item-1796042149284-1-mx394ghy.jpg",
+        "./images/products/item-1796042149284-2-mx394iy3.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Casual and semi-formal occasions",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Upgrade your everyday style with this stylish Men’s Checkered Casual Shirt",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796041503197",
       "title": "Men’s Traditional Embroidered Kurta & Dhoti Set",
@@ -14,9 +40,14 @@
         "./images/products/item-1796041503197-3-mx38qq78.jpg",
         "./images/products/item-1796041503197-4-mx38qscw.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
