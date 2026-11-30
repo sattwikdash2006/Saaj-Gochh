@@ -1,7 +1,57 @@
 {
-  "updatedAt": 1796017239019,
+  "updatedAt": 1796017456927,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796017452433",
+      "title": "Orange & Green planter",
+      "price": 1818,
+      "category": "Home Decor",
+      "description": "Material: Wood\nType: Indoor\nShape: Circular\nProduct Breadth: 10 Inch\nProduct Height: 10 Inch\nProduct Length: 10 Inch\nNet Quantity (N): Pack Of 1\nWillow Wicker Craft is a skilled craft from Kashmir region specialising in weaving using the wicker grass which grows abundantly in the area.\nWillow Wicker planter comes with a pop of color to add dimension to your plants.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796017452433-1-mx2uf49s.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wood",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Indoor",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Shape",
+          "detail": "Circular",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Pack Of 1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 10 Inch × Height: 10 Inch × Length: 10 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Willow Wicker Craft is a skilled craft from Kashmir region specialising in weaving using the wicker grass which grows abundantly in the area",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796017229353",
       "title": "Everything Handicrafts- Premium Golden Metal Plant Stand Set of 3 | Decorative Flower Pot Stand for Home & Balcony",
@@ -13,9 +63,14 @@
         "./images/products/item-1796017229353-2-mx2uaeix.jpg",
         "./images/products/item-1796017229353-3-mx2uagqb.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
