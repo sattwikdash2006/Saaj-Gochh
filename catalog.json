@@ -1,7 +1,35 @@
 {
-  "updatedAt": 1796042157340,
+  "updatedAt": 1796042863699,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796042850621",
+      "title": "FH Wearza Men’s Fashionable Beige Slim Fit Formal Blazer",
+      "price": 1799,
+      "category": "Fashion Accessories",
+      "description": "Make a sophisticated style statement with this elegant Men’s Beige Formal Blazer. Designed with a classic notch lapel collar, stylish two-button front closure, and neatly tailored full sleeves, this blazer delivers a smart and premium look. Featuring a sleek chest pocket with a stylish pocket square and two front flap pockets, it is perfect for weddings, office meetings, formal events, parties, and special occasions.\nPair it with formal trousers and a crisp shirt for a classy and confident appearance.",
+      "images": [
+        "./images/products/item-1796042850621-1-mx39jifk.jpg",
+        "./images/products/item-1796042850621-2-mx39jkt7.jpg",
+        "./images/products/item-1796042850621-3-mx39jmsb.jpg",
+        "./images/products/item-1796042850621-4-mx39joru.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Weddings",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Make a sophisticated style statement with this elegant Men’s Beige Formal Blazer",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796042149284",
       "title": "Men’s Slim Fit Checkered Spread Collar Casual Shirt",
@@ -12,9 +40,14 @@
         "./images/products/item-1796042149284-1-mx394ghy.jpg",
         "./images/products/item-1796042149284-2-mx394iy3.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
