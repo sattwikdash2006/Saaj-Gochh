@@ -1,7 +1,50 @@
 {
-  "updatedAt": 1796040356218,
+  "updatedAt": 1796040866998,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796040853961",
+      "title": "Dagaliz Trendy Embroidered Women & Girls Straight Kurta with Pant and Dupatta",
+      "price": 899,
+      "category": "Kurtis & Ethnic Wear",
+      "description": "Upgrade your ethnic wardrobe with this beautiful Dagaliz Trendy Kurta Set. Featuring an elegant mustard-yellow base with attractive maroon and cream geometric patterns, this outfit offers a perfect blend of traditional charm and modern style.\n\nThe set includes:\n\n- Kurta: Stylish straight-cut kurta with an attractive V-neckline and beautiful ethnic patterns.\n- Bottom: Matching printed pants for a coordinated look.\n- Dupatta: Complementary printed dupatta that completes the traditional ensemble.\n\nHighlights:\n\n- Elegant ethnic-inspired design\n- Beautiful geometric patterns\n- Comfortable and stylish silhouette\n- Perfect for festive occasions, family gatherings and casual outings\n- Complete 3-piece ethnic wear set\n\nAdd a touch of traditional elegance to your collection with Saaj Gochh!",
+      "images": [
+        "./images/products/item-1796040853961-1-mx38cozi.jpg",
+        "./images/products/item-1796040853961-2-mx38cr71.jpg",
+        "./images/products/item-1796040853961-3-mx38ctnc.jpg",
+        "./images/products/item-1796040853961-4-mx38cvux.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Kurta",
+          "detail": "Stylish straight-cut kurta with an attractive V-neckline and beautiful ethnic patterns.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Bottom",
+          "detail": "Matching printed pants for a coordinated look.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Dupatta",
+          "detail": "Complementary printed dupatta that completes the traditional ensemble.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Festive occasions",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Upgrade your ethnic wardrobe with this beautiful Dagaliz Trendy Kurta Set",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796031026370",
       "title": "Elegant Kanooda Prints Traditional Festive Wear Ivory White & Red Mysore Silk Foil Print Saree",
