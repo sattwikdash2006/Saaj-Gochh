@@ -1,136 +1,20 @@
 {
-  "updatedAt": 1796040866998,
+  "updatedAt": 1796041216535,
   "whatsapp": "918670234616",
   "products": [
-    {
-      "id": "item-1796040853961",
-      "title": "Dagaliz Trendy Embroidered Women & Girls Straight Kurta with Pant and Dupatta",
-      "price": 899,
-      "category": "Kurtis & Ethnic Wear",
-      "description": "Upgrade your ethnic wardrobe with this beautiful Dagaliz Trendy Kurta Set. Featuring an elegant mustard-yellow base with attractive maroon and cream geometric patterns, this outfit offers a perfect blend of traditional charm and modern style.\n\nThe set includes:\n\n- Kurta: Stylish straight-cut kurta with an attractive V-neckline and beautiful ethnic patterns.\n- Bottom: Matching printed pants for a coordinated look.\n- Dupatta: Complementary printed dupatta that completes the traditional ensemble.\n\nHighlights:\n\n- Elegant ethnic-inspired design\n- Beautiful geometric patterns\n- Comfortable and stylish silhouette\n- Perfect for festive occasions, family gatherings and casual outings\n- Complete 3-piece ethnic wear set\n\nAdd a touch of traditional elegance to your collection with Saaj Gochh!",
-      "images": [
-        "./images/products/item-1796040853961-1-mx38cozi.jpg",
-        "./images/products/item-1796040853961-2-mx38cr71.jpg",
-        "./images/products/item-1796040853961-3-mx38ctnc.jpg",
-        "./images/products/item-1796040853961-4-mx38cvux.jpg"
-      ],
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "featureSummary": [
-        {
-          "feature": "Kurta",
-          "detail": "Stylish straight-cut kurta with an attractive V-neckline and beautiful ethnic patterns.",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Bottom",
-          "detail": "Matching printed pants for a coordinated look.",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Dupatta",
-          "detail": "Complementary printed dupatta that completes the traditional ensemble.",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Ideal For",
-          "detail": "Festive occasions",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Key Highlight",
-          "detail": "Upgrade your ethnic wardrobe with this beautiful Dagaliz Trendy Kurta Set",
-          "group": "Highlights"
-        }
-      ]
-    },
-    {
-      "id": "item-1796031026370",
-      "title": "Elegant Kanooda Prints Traditional Festive Wear Ivory White & Red Mysore Silk Foil Print Saree",
-      "price": 1499,
-      "category": "Sarees",
-      "description": "Add timeless elegance to your ethnic wardrobe with this beautiful Kanooda Prints Traditional Festive Wear Saree.\n\nCrafted in an elegant ivory-white shade, this saree features delicate golden foil-style motifs throughout, complemented by a rich royal-red border with intricate traditional golden floral and peacock-inspired patterns.\n\nThe contrasting red blouse piece enhances its festive charm, making it a perfect choice for weddings, festivals, celebrations and special occasions.\n\nProduct Details:\n\n- Brand/Style: Kanooda Prints\n- Fabric: Mysore Silk (as specified in the product title; confirm before listing)\n- Colour: Ivory White & Royal Red\n- Work: Golden Foil Print\n- Border: Traditional Golden Floral Design\n- Blouse: Matching Red Blouse Piece\n- Occasion: Festive, Wedding & Traditional Wear\n- Saree Type: Traditional Ethnic Saree",
-      "images": [
-        "./images/products/item-1796031026370-1-mx32i6ov.jpg",
-        "./images/products/item-1796031026370-2-mx32i8yo.jpg",
-        "./images/products/item-1796031026370-3-mx32ib6i.jpg",
-        "./images/products/item-1796031026370-4-mx32idjw.jpg"
-      ],
-      "variantMap": null,
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": [
-        {
-          "feature": "Brand/Style",
-          "detail": "Kanooda Prints",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Fabric",
-          "detail": "Mysore Silk (as specified in the product title; confirm before listing)",
-          "group": "Material & Craft"
-        },
-        {
-          "feature": "Color",
-          "detail": "Ivory White & Royal Red",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Work",
-          "detail": "Golden Foil Print",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Border",
-          "detail": "Traditional Golden Floral Design",
-          "group": "Material & Craft"
-        },
-        {
-          "feature": "Blouse",
-          "detail": "Matching Red Blouse Piece",
-          "group": "Package & Origin"
-        },
-        {
-          "feature": "Occasion",
-          "detail": "Festive, Wedding & Traditional Wear",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Saree Type",
-          "detail": "Traditional Ethnic Saree",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Key Highlight",
-          "detail": "Add timeless elegance to your ethnic wardrobe with this beautiful Kanooda Prints Traditional Festive Wear Saree",
-          "group": "Highlights"
-        }
-      ]
-    },
     {
       "id": "item-1796028219429",
       "title": "Aaputri Black and Gold Resin duckShowpiece for Home Décor, Living Room, Good Luck | Perfect for Gifting",
       "price": 699,
-      "category": "Sarees & Apparel",
+      "category": "Home Decor",
       "description": "Material: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 14.5 cm\nProduct Height: 36 cm\nProduct Breadth: 8.5 cm\nThis premium decorative masterpiece features two graceful cranes captured in a moment of artistic harmony, designed specifically to elevate the aesthetic of a Indian home. Crafted from high-quality resin, the figurine boasts a sleek white high-gloss finish that provides a sharp, modern contrast against rich, hand-textured gold detailing on the wings and beaks.\nSymbolizing togetherness, peace, and lifelong partnership, this figurine serves as a sophisticated focal point for your living room, foyer, or office desk. Its elongated, abstract design allows it to blend seamlessly into both traditional interiors—complementing ornate mirrors and patterned wallpapers—and contemporary ones. minimalists spaces.\nCountry of Origin: India",
       "images": [
         "./images/products/item-1796028219429-1-mx30twdf.jpg",
         "./images/products/item-1796028219429-2-mx30typh.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
