@@ -1,7 +1,64 @@
 {
-  "updatedAt": 1796044068643,
+  "updatedAt": 1796044737831,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796044726391",
+      "title": "FELICCI Heart Chocolate Gift Box (T8)",
+      "price": 249,
+      "category": "Festive Gifts",
+      "description": "FELICCI Heart Chocolate Gift Box (T8) | A Moment of Celebration | 8 Gold-Foil Chocolates, 96 g | Birthday, Anniversary & Festive Gift Pack\n\n\nFELICCI Heart Chocolate Gift Box (T8) | A Moment of Celebration | 8 Gold-Foil Chocolates, 96 g\nBrand: FELICCI\nType: Fruit and nuts chocolate truffles\nPackaging: Clear heart-shaped gift box\nNet Quantity: 96 g (8 pieces)\nPack of: 1\nFood preference: Vegetarian\nEight gold-foil chocolates in a heart-shaped box, each with a hazelnut centre. The lid badge reads “A Moment of Celebration.” Ready to gift for birthdays, anniversaries, proposals, return gifts, and festive occasions.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796044726391-1-mx3anp0i.jpg",
+        "./images/products/item-1796044726391-2-mx3ans8s.jpg",
+        "./images/products/item-1796044726391-3-mx3anun6.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand",
+          "detail": "FELICCI",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Type",
+          "detail": "Fruit and nuts chocolate truffles",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Packaging",
+          "detail": "Clear heart-shaped gift box",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "96 g (8 pieces)",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Pack Of",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Food Preference",
+          "detail": "Vegetarian",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Festive Gifts",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796044056150",
       "title": "Portronics Black Wireless Over-Ear Bluetooth Headphones with Mic",
@@ -14,9 +71,14 @@
         "./images/products/item-1796044056150-3-mx3a9fqw.jpg",
         "./images/products/item-1796044056150-4-mx3a9ici.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Key Highlight",
