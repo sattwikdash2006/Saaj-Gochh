@@ -1,7 +1,53 @@
 {
-  "updatedAt": 1796017959630,
+  "updatedAt": 1796028226765,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796028219429",
+      "title": "Aaputri Black and Gold Resin duckShowpiece for Home Décor, Living Room, Good Luck | Perfect for Gifting",
+      "price": 699,
+      "category": "Sarees & Apparel",
+      "description": "Material: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 14.5 cm\nProduct Height: 36 cm\nProduct Breadth: 8.5 cm\nThis premium decorative masterpiece features two graceful cranes captured in a moment of artistic harmony, designed specifically to elevate the aesthetic of a Indian home. Crafted from high-quality resin, the figurine boasts a sleek white high-gloss finish that provides a sharp, modern contrast against rich, hand-textured gold detailing on the wings and beaks.\nSymbolizing togetherness, peace, and lifelong partnership, this figurine serves as a sophisticated focal point for your living room, foyer, or office desk. Its elongated, abstract design allows it to blend seamlessly into both traditional interiors—complementing ornate mirrors and patterned wallpapers—and contemporary ones. minimalists spaces.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796028219429-1-mx30twdf.jpg",
+        "./images/products/item-1796028219429-2-mx30typh.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 14.5 cm × Height: 36 cm × Breadth: 8.5 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "This premium decorative masterpiece features two graceful cranes captured in a moment of artistic harmony, designed specifically to eleva…",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796017949528",
       "title": "66. Ancient Temple Sculpture Art A4 Natural Oak Framed Wall Art 25x34cm Khajuraho Temple Stone Carving Print for Heritage Home Decor",
@@ -13,9 +59,14 @@
         "./images/products/item-1796017949528-2-mx2upu6e.jpg",
         "./images/products/item-1796017949528-3-mx2upw9v.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
