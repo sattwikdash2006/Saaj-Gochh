@@ -1,7 +1,64 @@
 {
-  "updatedAt": 1796016327301,
+  "updatedAt": 1796017239019,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796017229353",
+      "title": "Everything Handicrafts- Premium Golden Metal Plant Stand Set of 3 | Decorative Flower Pot Stand for Home & Balcony",
+      "price": 1100,
+      "category": "Home Decor",
+      "description": "Material: Metal\nShape: Circular\nType: Decorative\nProduct Breadth: 9 Inch\nProduct Height: 21.5 Inch\nProduct Length: 9 Inch\nNet Quantity (N): Pack Of 3\nBring a touch of elegance and greenery into your home with this beautiful set of 3 golden plant stands. Designed in three different heights, these stands create a stylish layered look that makes your plants and flowers stand out beautifully. The elegant golden finish adds a premium decorative touch and blends easily with modern, contemporary and traditional interiors. Perfect for displaying your favourite indoor plants, artificial flowers and decorative planters.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796017229353-1-mx2uac24.jpg",
+        "./images/products/item-1796017229353-2-mx2uaeix.jpg",
+        "./images/products/item-1796017229353-3-mx2uagqb.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Shape",
+          "detail": "Circular",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Type",
+          "detail": "Decorative",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Pack Of 3",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 9 Inch × Height: 21.5 Inch × Length: 9 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Displaying your favourite indoor plants",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Bring a touch of elegance and greenery into your home with this beautiful set of 3 golden plant stands",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796015286144",
       "title": "Decorative Handcrafted Golden Metal Tea Light Candle Holder Stand - Elegant Home Decor, and Thoughtful Gift - Perfect for Home, Parties, Wed",
@@ -13,7 +70,7 @@
         "./images/products/item-1796015286144-2-mx2t4s4t.jpg"
       ],
       "variantMap": null,
-      "inStock": false,
+      "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "",
