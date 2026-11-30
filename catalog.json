@@ -1,7 +1,70 @@
 {
-  "updatedAt": 1796028226765,
+  "updatedAt": 1796031045403,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796031026370",
+      "title": "Elegant Kanooda Prints Traditional Festive Wear Ivory White & Red Mysore Silk Foil Print Saree",
+      "price": 1499,
+      "category": "Sarees",
+      "description": "Add timeless elegance to your ethnic wardrobe with this beautiful Kanooda Prints Traditional Festive Wear Saree.\n\nCrafted in an elegant ivory-white shade, this saree features delicate golden foil-style motifs throughout, complemented by a rich royal-red border with intricate traditional golden floral and peacock-inspired patterns.\n\nThe contrasting red blouse piece enhances its festive charm, making it a perfect choice for weddings, festivals, celebrations and special occasions.\n\nProduct Details:\n\n- Brand/Style: Kanooda Prints\n- Fabric: Mysore Silk (as specified in the product title; confirm before listing)\n- Colour: Ivory White & Royal Red\n- Work: Golden Foil Print\n- Border: Traditional Golden Floral Design\n- Blouse: Matching Red Blouse Piece\n- Occasion: Festive, Wedding & Traditional Wear\n- Saree Type: Traditional Ethnic Saree",
+      "images": [
+        "./images/products/item-1796031026370-1-mx32i6ov.jpg",
+        "./images/products/item-1796031026370-2-mx32i8yo.jpg",
+        "./images/products/item-1796031026370-3-mx32ib6i.jpg",
+        "./images/products/item-1796031026370-4-mx32idjw.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Brand/Style",
+          "detail": "Kanooda Prints",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Fabric",
+          "detail": "Mysore Silk (as specified in the product title; confirm before listing)",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Color",
+          "detail": "Ivory White & Royal Red",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Work",
+          "detail": "Golden Foil Print",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Border",
+          "detail": "Traditional Golden Floral Design",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Matching Red Blouse Piece",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Occasion",
+          "detail": "Festive, Wedding & Traditional Wear",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Saree Type",
+          "detail": "Traditional Ethnic Saree",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Add timeless elegance to your ethnic wardrobe with this beautiful Kanooda Prints Traditional Festive Wear Saree",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796028219429",
       "title": "Aaputri Black and Gold Resin duckShowpiece for Home Décor, Living Room, Good Luck | Perfect for Gifting",
@@ -12,9 +75,14 @@
         "./images/products/item-1796028219429-1-mx30twdf.jpg",
         "./images/products/item-1796028219429-2-mx30typh.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
