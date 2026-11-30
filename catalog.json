@@ -1,7 +1,103 @@
 {
-  "updatedAt": 1796045259869,
+  "updatedAt": 1796046052747,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796046045713",
+      "title": "Women's Olive Green Solid Crepe Flutter-Sleeve Maxi Dress",
+      "price": 499,
+      "category": "Western Wear",
+      "description": "Women's Olive Green Solid Crepe Flutter-Sleeve Square-Neck Backless A-Line Maxi Dress with Waist Tie | Party Wear Gown\nWestern Wear\nWomen's Olive Green Solid Crepe Flutter-Sleeve Square-Neck Backless A-Line Maxi Dress with Waist Tie\nFabric: Crepe\nPattern: Solid\nNeck: Square neck\nBack: Deep V back with waist tie\nSleeve Length: Short flutter sleeves\nLength: Ankle length\nFit: A-line\nNet Quantity (N): 1\nS (Bust Size: 34 in, Length Size: 50 in)\nM (Bust Size: 36 in, Length Size: 50 in)\nL (Bust Size: 38 in, Length Size: 51 in)\nXL (Bust Size: 40 in, Length Size: 51 in)\nXXL (Bust Size: 42 in, Length Size: 52 in)\nOlive green crepe maxi with a pintucked bodice, cape-style flutter sleeves, and a flared skirt. The open back closes with a tie at the waist. Suitable for parties, evenings, and festive outings.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796046045713-1-mx3bfz09.jpg",
+        "./images/products/item-1796046045713-2-mx3bg1b4.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Crepe",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Neck",
+          "detail": "Square neck",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Back",
+          "detail": "Deep V back with waist tie",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Short flutter sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Fit",
+          "detail": "A-line",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "34 in, Length Size: 50 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "36 in, Length Size: 50 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "38 in, Length Size: 51 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "40 in, Length Size: 51 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXL (Bust Size",
+          "detail": "42 in, Length Size: 52 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: Ankle length",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Parties",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Women's Olive Green Solid Crepe Flutter-Sleeve Square-Neck Backless A-Line Maxi Dress with Waist Tie | Party Wear Gown",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796045245601",
       "title": "CreamOoz Chocolate Dressing",
@@ -14,9 +110,14 @@
         "./images/products/item-1796045245601-3-mx3ayyte.jpg",
         "./images/products/item-1796045245601-4-mx3az1f4.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand",
