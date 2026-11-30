@@ -1,7 +1,60 @@
 {
-  "updatedAt": 1795967607940,
+  "updatedAt": 1796015103190,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796015088159",
+      "title": "Fancy Candle Holders",
+      "price": 270,
+      "category": "Sarees & Apparel",
+      "description": "Material: Metal\nType: Tealight Candle Holders\nProduct Breadth: 5 cm\nProduct Height: 10 cm\nProduct Length: 10 cm\nNet Quantity (N): 2\nThis modern Golden tealight holder has stylishly shaped arms each with a glass votive holder and is completely free-standing. A strong robust and versatile candle holder for today's modern homes. Table or window centrepiece: This superbly crafted candle holder is specificaly designed as a dining table centrepiece as a focal point these versatile candle holders can also be used as a window decoration or on a sideboard. Ideal gift for Diwali Christmas new year and home decoration Use it to soften the lighting in any room or brighten up a dark corner. The set of t-light holder sparkles and glow when the tea light is added, giving a warm and romantic light. A great addition to any decor all year round from lining the outdoor patio, gallery or dining table during summer months to making your house feel extra cozy during the chilling winter nights.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796015088159-1-mx2t0gji.jpg",
+        "./images/products/item-1796015088159-2-mx2t0isr.jpg",
+        "./images/products/item-1796015088159-3-mx2t0l3g.jpg",
+        "./images/products/item-1796015088159-4-mx2t0olm.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Tealight Candle Holders",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "2",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Table Or Window Centrepiece",
+          "detail": "This superbly crafted candle holder is specificaly designed as a dining table centrepiece as a focal point these versatile candle holders can also be used as a window decoration or on a sideboard",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 5 cm × Height: 10 cm × Length: 10 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "This modern Golden tealight holder has stylishly shaped arms each with a glass votive holder and is completely free-standing",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1795966490783",
       "title": "OG LUXURY Black Boss | Luxury Fragrance | Long lasting, Premium Perfume | Eau de Parfum  -  100 ml",
@@ -103,10 +156,14 @@
         "./images/products/item-1795963684275-1-mx1zys19.jpg",
         "./images/products/item-1795963684275-2-mx1zyugk.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
       "affiliateLink": "https://myntr.it/WkrjGVj",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Flavour",
