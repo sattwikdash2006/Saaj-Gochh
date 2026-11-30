@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796031045403,
+  "updatedAt": 1796040356218,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14,9 +14,14 @@
         "./images/products/item-1796031026370-3-mx32ib6i.jpg",
         "./images/products/item-1796031026370-4-mx32idjw.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Brand/Style",
