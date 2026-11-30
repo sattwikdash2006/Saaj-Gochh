@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796046691521,
+  "updatedAt": 1796046861263,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13,9 +13,14 @@
         "./images/products/item-1796046681728-2-mx3btnw1.jpg",
         "./images/products/item-1796046681728-3-mx3btq6u.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
