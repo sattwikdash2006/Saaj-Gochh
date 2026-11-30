@@ -1,7 +1,58 @@
 {
-  "updatedAt": 1796017456927,
+  "updatedAt": 1796017752594,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796017745343",
+      "title": "Premium Marble Dust Khajuraho Apsara Monument Showpiece - 6 Inch Black",
+      "price": 1399,
+      "category": "Home Decor",
+      "description": "Material: Marble Dust\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 5 cm\nProduct Height: 15 cm\nProduct Breadth: 8.5 cm\nThis exquisitely crafted 6-inch Khajuraho Monument Showpiece is made from high-quality Marble Dust, capturing the intricate carvings and architectural brilliance of the world-famous UNESCO World Heritage site. Perfect for art lovers, history buffs, or anyone looking to add a touch of \"Royal India\" to their space.\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796017745343-1-mx2ulefn.jpg",
+        "./images/products/item-1796017745343-2-mx2ulgzh.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Marble Dust",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 5 cm × Height: 15 cm × Breadth: 8.5 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Art lovers",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "This exquisitely crafted 6-inch Khajuraho Monument Showpiece is made from high-quality Marble Dust, capturing the intricate carvings and …",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796017452433",
       "title": "Orange & Green planter",
@@ -11,9 +62,14 @@
       "images": [
         "./images/products/item-1796017452433-1-mx2uf49s.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
