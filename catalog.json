@@ -1,7 +1,86 @@
 {
-  "updatedAt": 1796129781076,
+  "updatedAt": 1796130103478,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796130091044",
+      "title": "Day Creation Home and Living Showpiece Men Sleeping Face Showpiece for Home Decor & Office...",
+      "price": 389,
+      "category": "Home Decor",
+      "description": "Day Creation home and living showpiece Men Sleeping Face Showpiece for Home Decor & Office Decor Abstract Thinking Face Showpiece for Home Decor | Modern Art Resin Sculpture for Living Room, Office Table & Gift\nName: Day Creation home and living showpiece Men Sleeping Face Showpiece for Home Decor & Office Decor Abstract Thinking Face Showpiece for Home Decor | Modern Art Resin Sculpture for Living Room, Office Table & Gift\nMaterial: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 14 cm\nProduct Height: 21 cm\nProduct Breadth: 8 cm\nElegants Off- White Finish: Add a touch of sophistication with this premium golden face sculpture – perfect for elevating your home or office decor.\nAdvantages: Elegants and clean, adding a simples and visual enjoyment to the home,pour elegants taste, let your little home more exciting, fluent lines, unique shape, obvious quality, suitable home decoration,\nCrafts :- It is delicately handmade by professional craftsman.It has a special texture feeling after delicate surface treatment.\nPERFECT DÉCOR/GIFT ITEMS :- Perfect Additions To Wedding Gift, Festival Gifts, Occasion Decor, Birthday Gift, Anniversary, Valentine Day Gift, Mother's Day, Fathers Day, Diwali, Housewarming Gift, Christmas, Holi, Baisakhi, Eid, Onam, Karva Chauth Gift Items, Easter, Halloween etc.\nIDEAL FOR : Decoration items for home, home decor items for living room, decorative items for home, decorative items for home, artificial flowers for decoration, table decor, office, bedroom, home decoration, kitchen decor, shelf, showpiece for home decor, decorative items for home living room, figurine for house warming ceremony, sculptures home decor, decorative items for home living room, showpiece for table decoration\nPremium Quality Resin: Crafted from high-quality, durable resin, ensuring long-lasting shine and sturdiness.\nAbstract Modern Design: Unique resting face design that symbolizes peace, relaxation, and arti\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796130091044-1-mx4phcmr.jpg",
+        "./images/products/item-1796130091044-2-mx4phews.jpg",
+        "./images/products/item-1796130091044-3-mx4phgvk.jpg",
+        "./images/products/item-1796130091044-4-mx4phiyt.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Elegants Off- White Finish",
+          "detail": "Add a touch of sophistication with this premium golden face sculpture – perfect for elevating your home or office decor.",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Advantages",
+          "detail": "Elegants and clean, adding a simples and visual enjoyment to the home,pour elegants taste, let your little home more exciting, fluent lines, unique shape, obvious quality, suitable home decoration,",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Crafts",
+          "detail": "- It is delicately handmade by professional craftsman.It has a special texture feeling after delicate surface treatment.",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Decoration items for home, home decor items for living room, decorative items for home, decorative items for home, artificial flowers for decoration, table decor, office, bedroom, home decoration, kitchen decor, shelf, showpiece for home decor, decorative items for home living room, figurine for house warming ceremony, sculptures home decor, decorative items for home living room, showpiece for table decoration",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Premium Quality Resin",
+          "detail": "Crafted from high-quality, durable resin, ensuring long-lasting shine and sturdiness.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Abstract Modern Design",
+          "detail": "Unique resting face design that symbolizes peace, relaxation, and arti",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 14 cm × Height: 21 cm × Breadth: 8 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Day Creation home and living showpiece Men Sleeping Face Showpiece for Home Decor & Office Decor Abstract Thinking Face Showpiece for Hom…",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796129769244",
       "title": "Art Mandir Set of 3 Meditating Musician Figurines – Black & Gold Resin Showpieces with Traditional...",
@@ -14,10 +93,14 @@
         "./images/products/item-1796129769244-3-mx4pakgq.jpg",
         "./images/products/item-1796129769244-4-mx4pamty.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
