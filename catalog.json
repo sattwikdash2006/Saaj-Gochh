@@ -1,7 +1,61 @@
 {
-  "updatedAt": 1796128950378,
+  "updatedAt": 1796129137629,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796129124283",
+      "title": "Wooden Wall Hanging Decor Set of 3 | Rajasthani Traditional Art | Modern Indian Home Decor Wall...",
+      "price": 289,
+      "category": "Wall Art & Paintings",
+      "description": "Wooden Wall Hanging Decor Set of 3 | Rajasthani Traditional Art | Modern Indian Home Decor Wall Art for Living Room, Bedroom, Office & Entryway | Ethnic Wall Ornament H33\nName: Wooden Wall Hanging Decor Set of 3 | Rajasthani Traditional Art | Modern Indian Home Decor Wall Art for Living Room, Bedroom, Office & Entryway | Ethnic Wall Ornament H33\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 10 cm\nProduct Height: 30 cm\nProduct Breadth: 1 cm\nNet Quantity (N): 1\n•  PREMIUM MDF WOOD CONSTRUCTION: Crafted from durable MDF wood with a smooth, sturdy finish, these decorative wall hangings are lightweight, long-lasting and ideal for stylish home decoration. •  SET OF 3 WALL DECOR: Features three beautifully designed Indian traditional art panels with vibrant colors, intricate patterns and artistic detailing, creating an attractive focal point on any wall. •  RAJASTHANI TRADITIONAL ART: Inspired by Indian and Rajasthani folk art, the unique designs showcase traditional cultural  with a modern decorative touch for an elegant ethnic look. •  MODERN INDIAN HOME DECOR: Perfectly blends traditional artwork with contemporary styling, making these wooden wall ornaments suitable for modern apartments, traditional homes and stylish interiors. •  ELEGANT WALL HANGING DESIGN: The paddle-inspired shape, detailed artwork and rich teal, mustard, white and golden tones add character and visual appeal to your living space. •  VERSATILE HOME DECORATION: Ideal for living room, bedroom, dining room, hallway, entrance, office, study room, café, restaurant and other spaces requiring beautiful wall art. •  READY TO DISPLAY: Designed with a convenient hanging hole for easy wall mounting. Simply place each ornament on a suitable wall hook, nail or screw for quick and hassle-free installation. •  ETHNIC & CULTURAL WALL ART: A beautiful choice for adding Indi\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796129124283-1-mx4owmnh.jpg",
+        "./images/products/item-1796129124283-2-mx4owpex.jpg",
+        "./images/products/item-1796129124283-3-mx4ows0s.jpg",
+        "./images/products/item-1796129124283-4-mx4owu8i.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "PREMIUM MDF WOOD CONSTRUCTION",
+          "detail": "Crafted from durable MDF wood with a smooth, sturdy finish, these decorative wall hangings are lightweight, long-lasting and ideal for stylish home decoration. • SET OF 3 WALL DECOR: Features three beautifully designed Indian traditional art panels with vibrant colors, intricate patterns and artistic detailing, creating an attractive focal point on any wall. • RAJASTHANI TRADITIONAL ART: Inspired by Indian and Rajasthani folk art, the unique designs showcase traditional cultural with a modern decorative touch for an elegant ethnic look. • MODERN INDIAN HOME DECOR: Perfectly blends traditional artwork with contemporary styling, making these wooden wall ornaments suitable for modern apartments, traditional homes and stylish interiors. • ELEGANT WALL HANGING DESIGN: The paddle-inspired shape, detailed artwork and rich teal, mustard, white and golden tones add character and visual appeal to your living space. • VERSATILE HOME DECORATION: Ideal for living room, bedroom, dining room, hallway, entrance, office, study room, café, restaurant and other spaces requiring beautiful wall art. • READY TO DISPLAY: Designed with a convenient hanging hole for easy wall mounting. Simply place each ornament on a suitable wall hook, nail or screw for quick and hassle-free installation. • ETHNIC & CULTURAL WALL ART: A beautiful choice for adding Indi",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 10 cm × Height: 30 cm × Breadth: 1 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ]
+    },
     {
       "id": "item-1796128939997",
       "title": "Sanvi Premium African Art Beautiful Wooden Wall Hanging for Home Decor | Wall Decoration | Living Room...",
@@ -13,10 +67,14 @@
         "./images/products/item-1796128939997-2-mx4osr2l.jpg",
         "./images/products/item-1796128939997-3-mx4osthe.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
