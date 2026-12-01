@@ -1,17 +1,17 @@
 {
-  "updatedAt": 1796099768436,
+  "updatedAt": 1796099980921,
   "whatsapp": "918670234616",
   "products": [
     {
-      "id": "item-1796099759332",
-      "title": "Kalasagar  premium Affrican  Women Trendy  Jharokha Wooden wall Hanging  for Home Decor..",
+      "id": "item-1796099971350",
+      "title": "Kalasagar Premium African Women Trendy Jharokha Wooden Wall Hanging for Home Decor",
       "price": 199,
-      "category": "Wall Art & Paintings",
+      "category": "Home Decor",
       "description": "Kalasagar Premium Affrican Women Trendy Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\nName: Kalasagar Premium Affrican Women Trendy Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 1.5 cm\nProduct Height: 26 cm\nProduct Breadth: 20 cm\nNet Quantity (N): 1\nKalasagar Premium Toucan Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\n\nCountry of Origin: India",
       "images": [
-        "./images/products/item-1796099759332-1-mx47f8m7.jpg",
-        "./images/products/item-1796099759332-2-mx47fam1.jpg",
-        "./images/products/item-1796099759332-3-mx47fcrf.jpg"
+        "./images/products/item-1796099971350-1-mx47jryu.jpg",
+        "./images/products/item-1796099971350-2-mx47juee.jpg",
+        "./images/products/item-1796099971350-3-mx47jwgl.jpg"
       ],
       "inStock": true,
       "codAvailable": true,
@@ -48,20 +48,7 @@
           "detail": "Length: 1.5 cm × Height: 26 cm × Breadth: 20 cm",
           "group": "Dimensions & Sizing"
         }
-      ],
-      "variantMap": {
-        "colors": [
-          {
-            "id": "color-1796099734288",
-            "name": "Color 1",
-            "swatch": "#B68D40",
-            "image": "",
-            "images": [],
-            "imageIndex": null,
-            "sizes": []
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "item-1796095849812",
