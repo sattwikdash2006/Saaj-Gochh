@@ -1,7 +1,68 @@
 {
-  "updatedAt": 1796095864938,
+  "updatedAt": 1796099768436,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796099759332",
+      "title": "Kalasagar  premium Affrican  Women Trendy  Jharokha Wooden wall Hanging  for Home Decor..",
+      "price": 199,
+      "category": "Wall Art & Paintings",
+      "description": "Kalasagar Premium Affrican Women Trendy Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\nName: Kalasagar Premium Affrican Women Trendy Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 1.5 cm\nProduct Height: 26 cm\nProduct Breadth: 20 cm\nNet Quantity (N): 1\nKalasagar Premium Toucan Jharokha Wooden Wall Hanging For Home Decor | Wooden MDF Wall Art For Living Room Bedroom Office Entrance | 20 x 26 cm - Multicolor (7353)\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796099759332-1-mx47f8m7.jpg",
+        "./images/products/item-1796099759332-2-mx47fam1.jpg",
+        "./images/products/item-1796099759332-3-mx47fcrf.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 1.5 cm × Height: 26 cm × Breadth: 20 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1796099734288",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": null,
+            "sizes": []
+          }
+        ]
+      }
+    },
     {
       "id": "item-1796095849812",
       "title": "Punyatha creation embellished chanderi art silk saree with unstitched blouse",
@@ -15,9 +76,14 @@
         "./images/products/item-1796095849812-4-mx453mst.jpg",
         "./images/products/item-1796095849812-5-mx453owd.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
