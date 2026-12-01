@@ -1,7 +1,37 @@
 {
-  "updatedAt": 1796099980921,
+  "updatedAt": 1796112981360,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796112976740",
+      "title": "Handmade Red & Jute Thread Traditional Jewellery Set with Matching Earrings",
+      "price": 250,
+      "category": "Jewelry & Craft",
+      "description": "Add a touch of traditional elegance to your ethnic look with this beautiful handmade jewellery set. Featuring a stunning combination of vibrant red fabric, natural jute thread, and decorative handcrafted detailing, this set showcases a unique artistic design. The matching earrings and statement pendant create a beautiful coordinated look. Perfect for ethnic wear, festive occasions, cultural programmes, traditional celebrations, and special events.\nProduct Highlights:\n* Handmade jute-thread artwork\n* Attractive red and natural beige combination\n* Matching decorative earrings\n* Unique traditional statement pendant\n* Ideal for ethnic and festive styling",
+      "images": [
+        "./images/products/item-1796112976740-1-mx4fajcc.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material / Craft",
+          "detail": "Jute",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Ethnic wear",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Add a touch of traditional elegance to your ethnic look with this beautiful handmade jewellery set",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796099971350",
       "title": "Kalasagar Premium African Women Trendy Jharokha Wooden Wall Hanging for Home Decor",
@@ -13,10 +43,14 @@
         "./images/products/item-1796099971350-2-mx47juee.jpg",
         "./images/products/item-1796099971350-3-mx47jwgl.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
