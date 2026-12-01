@@ -1,7 +1,74 @@
 {
-  "updatedAt": 1796130103478,
+  "updatedAt": 1796130318724,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796130306466",
+      "title": "Musical Musicians Metal Wall  Art",
+      "price": 789,
+      "category": "Home Decor",
+      "description": "Musical Musicians Metal Wall Art\nName: Musical Musicians Metal Wall Art\nMaterial: Metal\nIdeal For: Drawing Room\nType: Festive Toran\nProduct Length: 2 Inch\nProduct Height: 24 Inch\nProduct Breadth: 20 Inch\nNet Quantity (N): 1\nRoyal Procession Metal Wall Art\nHandcrafted metal wall art featuring a vibrant, traditional royal procession.\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796130306466-1-mx4plyuu.jpg",
+        "./images/products/item-1796130306466-2-mx4pm13m.jpg",
+        "./images/products/item-1796130306466-3-mx4pm3bi.jpg",
+        "./images/products/item-1796130306466-4-mx4pm5hr.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Drawing Room",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 2 Inch × Height: 24 Inch × Breadth: 20 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Musical Musicians Metal Wall Art",
+          "group": "Highlights"
+        }
+      ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1796130209061",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": null,
+            "sizes": []
+          }
+        ]
+      }
+    },
     {
       "id": "item-1796130091044",
       "title": "Day Creation Home and Living Showpiece Men Sleeping Face Showpiece for Home Decor & Office...",
@@ -14,10 +81,14 @@
         "./images/products/item-1796130091044-3-mx4phgvk.jpg",
         "./images/products/item-1796130091044-4-mx4phiyt.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
