@@ -1,7 +1,32 @@
 {
-  "updatedAt": 1796128076546,
+  "updatedAt": 1796128352678,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796128348977",
+      "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
+      "price": 999,
+      "category": "Western Wear",
+      "description": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice for a sculpted fit, and a playful ruffle/flare hem. The design creates a feminine silhouette that hugs the figure while allowing movement. Ideal for parties, date nights, evenings out, or special occasions.\n(Note: The provided product image shows a sleeveless/halter version without visible sheer puff sleeves, which may be a variant or listing mismatch.)\nAvailable in standard women’s sizes (typically S, M, L, XL). Please refer to the size chart on the product page or contact the seller for exact measurements, as fit can vary. Model in the image appears to be wearing a size S/M.",
+      "images": [
+        "./images/products/item-1796128348977-1-mx4og0br.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Parties",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice fo…",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796127957601",
       "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
@@ -14,9 +39,14 @@
         "./images/products/item-1796127957601-3-mx4o7qfo.jpg",
         "./images/products/item-1796127957601-4-mx4o7sk8.jpg"
       ],
+      "variantMap": null,
       "inStock": false,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Color",
