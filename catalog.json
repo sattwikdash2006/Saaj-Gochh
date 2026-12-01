@@ -1,7 +1,37 @@
 {
-  "updatedAt": 1796114353826,
+  "updatedAt": 1796114652532,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796114648393",
+      "title": "Handmade Orange Floral Design Thread Necklace Set with Matching Earrings",
+      "price": 250,
+      "category": "Jewelry & Craft",
+      "description": "Give your ethnic look a fresh and vibrant touch with this beautiful handmade floral jewellery set. Featuring attractive orange flower embellishments with detailed petal designs, this necklace showcases a unique artistic style. The elegant black thread, colourful decorative beads, and charming shell accents add to its traditional appeal. The matching floral earrings complete the coordinated look, making it perfect for festive occasions, cultural programmes, college functions, parties, and ethnic wear.\nProduct Highlights:\n* Beautiful handcrafted orange floral design\n* Attractive black thread necklace\n* Detailed flower-shaped embellishments\n* Colourful decorative beads\n* Unique shell and drop-shaped accents\n* Matching floral earrings\n* Eye-catching traditional and artistic appearance",
+      "images": [
+        "./images/products/item-1796114648393-1-mx4gacwi.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Suggested Category",
+          "detail": "Women’s Jewellery → Handmade Necklace Sets",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Festive occasions",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Give your ethnic look a fresh and vibrant touch with this beautiful handmade floral jewellery set",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796114349686",
       "title": "Handmade Bengali Traditional Floral Pendant Necklace Set with Matching Earrings",
@@ -11,9 +41,14 @@
       "images": [
         "./images/products/item-1796114349686-1-mx4g3ydw.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
