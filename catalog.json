@@ -1,25 +1,20 @@
 {
-  "updatedAt": 1796113943203,
+  "updatedAt": 1796114053072,
   "whatsapp": "918670234616",
   "products": [
     {
-      "id": "item-1796113938854",
+      "id": "item-1796114048593",
       "title": "Handmade Jute & Shell Design Traditional Necklace Set with Matching Earrings",
       "price": 200,
       "category": "Jewelry & Craft",
       "description": "Add a touch of natural beauty and traditional charm to your jewellery collection with this elegant handmade necklace set. Beautifully crafted with natural jute thread, decorative cowrie shells, colourful fabric detailing, and attractive purple thread, this unique jewellery set showcases a creative ethnic design. The statement necklace features circular handcrafted elements with shell embellishments, complemented by matching earrings. Perfect for ethnic outfits, festive occasions, cultural events, college functions, and traditional celebrations.\nProduct Highlights:\n* Unique handmade jute-thread design\n* Beautiful natural cowrie shell embellishments\n* Attractive purple and red colour combination\n* Circular statement necklace design\n* Matching handcrafted earrings\n* Lightweight and artistic appearance\n* Perfect for ethnic and festive styling",
       "images": [
-        "./images/products/item-1796113938854-1-mx4fv5de.jpg"
+        "./images/products/item-1796114048593-1-mx4fxi3g.jpg"
       ],
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "featureSummary": [
-        {
-          "feature": "Suggested Category",
-          "detail": "Women’s Jewellery → Handmade Necklace Sets",
-          "group": "Highlights"
-        },
         {
           "feature": "Material / Craft",
           "detail": "Jute",
