@@ -1,7 +1,55 @@
 {
-  "updatedAt": 1796128684605,
+  "updatedAt": 1796128950378,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796128939997",
+      "title": "Sanvi Premium African Art Beautiful Wooden Wall Hanging for Home Decor | Wall Decoration | Living Room...",
+      "price": 199,
+      "category": "Wall Art & Paintings",
+      "description": "Sanvi Premium African Art Beautiful Wooden Wall Hanging for Home Decor | Wall Decoration | Living Room Gift Items | Wall Decor for Home - Multicolor (Pack of 1)\nName: Sanvi Premium African Art Beautiful Wooden Wall Hanging for Home Decor | Wall Decoration | Living Room Gift Items | Wall Decor for Home - Multicolor (Pack of 1)\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 1 cm\nProduct Height: 26 cm\nProduct Breadth: 20 cm\nNet Quantity (N): 1\nSanvi Premium African Art Beautiful Wooden Wall Hanging for Home Decor | Wall Decoration | Living Room Gift Items | Wall Decor for Home - Multicolor (Pack of 1)\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796128939997-1-mx4osol0.jpg",
+        "./images/products/item-1796128939997-2-mx4osr2l.jpg",
+        "./images/products/item-1796128939997-3-mx4osthe.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 1 cm × Height: 26 cm × Breadth: 20 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ]
+    },
     {
       "id": "item-1796128675397",
       "title": "Kalasagar Premium African Women Traditional Jharokha Wooden Wall Hanging for Home Decor",
@@ -13,9 +61,14 @@
         "./images/products/item-1796128675397-2-mx4on2jq.jpg",
         "./images/products/item-1796128675397-3-mx4on4it.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
