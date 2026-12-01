@@ -1,7 +1,56 @@
 {
-  "updatedAt": 1796052587075,
+  "updatedAt": 1796095864938,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796095849812",
+      "title": "Punyatha creation embellished chanderi art silk saree with unstitched blouse",
+      "price": 348,
+      "category": "Sarees",
+      "description": "General\nStyle Code\nChanderi silk Flower Saree and Blouse with Matching Mask - 1300\nPattern\nEmbellished\nPack of\n1\nSecondary Color\nRed\nOccasion\nDecorative Material\nConstruction Type\nFabric Care\nOther Details\nWedding\nBeads, Decorative Stones, Patchwork, Swarovski Crystal\nSwarovski Work Saree With Blouse\nDry Clean Only\nFabric :- This Saree have soft finished Polyester Fabric easy and Comfortable to wear.::Color :- This Amazing Saree have Soft Finished Black colour which make you look awesome and star of Party.::Occasions :- This Saree/Sari/Sadi is Specially design for wedding, Party and Festive Season of indian women's wear, Work:- Stone Work (Rhinestone )., Velvet Work, Diamond Work, Hotfixed Work::Length :- Saree/Sari/Sadi Length is 5.5 Meter and Blouse Length is is 0.80 Meter, Dry Clean Only, Fashionable Mask:: Package Included :- 1 Saree/Sari/Sadi\nWith Blouse Piece and Fashionable Mask\nArt Silk\nChanderi\nBlouse Piece\nUnstitched\nSari Style\nRegular Sari\nNet Quantity\n1\nSari Length\n5.5m\nBlouse Piece Length\n0.8 m\nWeight\n0.45 kg",
+      "images": [
+        "./images/products/item-1796095849812-1-mx453gi8.jpg",
+        "./images/products/item-1796095849812-2-mx453iq2.jpg",
+        "./images/products/item-1796095849812-3-mx453kp6.jpg",
+        "./images/products/item-1796095849812-4-mx453mst.jpg",
+        "./images/products/item-1796095849812-5-mx453owd.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "- This Saree have soft finished Polyester Fabric easy and Comfortable to wear.::",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Color",
+          "detail": "- This Amazing Saree have Soft Finished Black colour which make you look awesome and star of Party.::Occasions :- This Saree/Sari/Sadi is Specially design for wedding, Party and Festive Season of indian women's wear, Work:- Stone Work (Rhinestone )., Velvet Work, Diamond Work, Hotfixed Work::",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: - Saree/Sari/Sadi Length is 5.5 Meter and Blouse Length is is 0.80 Meter, Dry Clean Only, Fashionable Mask:: Package Included :- 1 Saree/Sari/Sadi",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Package Details",
+          "detail": "With Blouse Piece",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Care & Setup",
+          "detail": "Fabric Care",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Chanderi silk Flower Saree and Blouse with Matching Mask - 1300",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796047032197",
       "title": "Women's Mauve Purple Double-Breasted Ruffle Dress",
