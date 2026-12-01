@@ -1,7 +1,85 @@
 {
-  "updatedAt": 1796114652532,
+  "updatedAt": 1796127968889,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796127957601",
+      "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
+      "price": 899,
+      "category": "Western Wear",
+      "description": "Make a stylish statement with this elegant Women's Black Solid Ruched Bodycon Mini Dress. Designed with a flattering square neckline, beautiful sheer puff sleeves, and a front tie-up detail, this dress offers a perfect blend of elegance and modern fashion. The ruched body-hugging fit enhances your silhouette, while the delicate ruffle hem adds a charming finishing touch.\nPerfect for parties, date nights, evening outings, birthdays, and special occasions.\nKey Features:\n* Colour: Classic Black\n* Pattern: Solid\n* Neck: Square Neck\n* Sleeves: Long Sheer Puff Sleeves\n* Fit: Slim Fit / Bodycon\n* Design: Ruched with Front Tie-Up Detail\n* Length: Mini\n* Hemline: Ruffle Hem\n* Style: Party Wear / Western Wear\nAvailable Sizes: S, M, L, XL, XXL (subject to stock availability)",
+      "images": [
+        "./images/products/item-1796127957601-1-mx4o7mkg.jpg",
+        "./images/products/item-1796127957601-2-mx4o7ok1.jpg",
+        "./images/products/item-1796127957601-3-mx4o7qfo.jpg",
+        "./images/products/item-1796127957601-4-mx4o7sk8.jpg"
+      ],
+      "inStock": false,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Color",
+          "detail": "Classic Black",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Neck",
+          "detail": "Square Neck",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Sleeves",
+          "detail": "Long Sheer Puff Sleeves",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Fit",
+          "detail": "Slim Fit / Bodycon",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Design",
+          "detail": "Ruched with Front Tie-Up Detail",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Hemline",
+          "detail": "Ruffle Hem",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Style",
+          "detail": "Party Wear / Western Wear",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Available Sizes",
+          "detail": "XXL (subject to stock availability)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: Mini",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Parties",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Make a stylish statement with this elegant Women's Black Solid Ruched Bodycon Mini Dress",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796114648393",
       "title": "Handmade Orange Floral Design Thread Necklace Set with Matching Earrings",
@@ -11,9 +89,14 @@
       "images": [
         "./images/products/item-1796114648393-1-mx4gacwi.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Suggested Category",
