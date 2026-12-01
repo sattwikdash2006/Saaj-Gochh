@@ -32656,7 +32656,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     let page=$('#sg-video-page');
     if(!page){
       page=make('div');page.id='sg-video-page';
-      page.innerHTML='<div class="sgvp-topbar"></div><header class="sgvp-header"><a class="sgvp-brand" href="./index.html" aria-label="Saaj Gochh home"><span class="sgvp-monogram">SG</span><span><span class="sgvp-brand-name">Saaj Gochh</span><span class="sgvp-brand-tag">Your Style, Our Passion</span></span></a><a class="sgvp-back" href="./index.html">← Back to store</a></header><section class="sgvp-hero"><p class="sgvp-eyebrow">SAAJ GOCHH · PRODUCT STORIES</p><h1 class="sgvp-title">A closer look at the craft.</h1><p class="sgvp-subtitle">Explore the textures, details and stories behind our collections through hand-picked product videos.</p><span class="sgvp-note">WATCH · DISCOVER · EXPLORE</span></section><main class="sgvp-content"><div class="sgvp-section-head"><div><span class="sgvp-kicker">THE VIDEO EDIT</span><h2>Stories in motion</h2></div><span class="sgvp-count" id="sgvp-count">Loading stories…</span></div><section class="sgvp-grid" id="sgvp-grid" aria-live="polite"></section></main><footer class="sgvp-footer"><strong>Saaj Gochh</strong>Your Style, Our Passion</footer>';
+      page.innerHTML='<div class="sgvp-topbar"></div><header class="sgvp-header"><a class="sgvp-brand" href="./index.html" aria-label="Saaj Gochh home"><span class="sgvp-monogram">SG</span><span><span class="sgvp-brand-name">Saaj Gochh</span><span class="sgvp-brand-tag">Your Style, Our Passion</span></span></a><a class="sgvp-back" href="./index.html">← Back to store</a></header><section class="sgvp-hero"><p class="sgvp-eyebrow">SAAJ GOCHH · THE SHORTS EDIT</p><h1 class="sgvp-title">Small stories. Beautiful details.</h1><p class="sgvp-subtitle">Tap a story and take a closer look at the craft, textures and little details behind our collections.</p><span class="sgvp-note">SCROLL · TAP · DISCOVER</span></section><main class="sgvp-content"><div class="sgvp-section-head"><div><span class="sgvp-kicker">THE VERTICAL VIDEO EDIT</span><h2>Watch the stories</h2></div><span class="sgvp-count" id="sgvp-count">Loading stories…</span></div><section class="sgvp-grid" id="sgvp-grid" aria-live="polite"></section></main><footer class="sgvp-footer"><strong>Saaj Gochh</strong>Your Style, Our Passion</footer>';
       document.body.append(page);
     }
     const grid=$('#sgvp-grid',page),count=$('#sgvp-count',page);if(!grid||!count)return;
@@ -32665,24 +32665,62 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     if(!videos.length){
       const empty=make('div','sgvp-empty');empty.append(make('div','sgvp-empty-mark','✦'),make('h3','','New stories are on the way'),make('p','','Our product video collection will appear here as soon as new stories are published. In the meantime, explore the Saaj Gochh collection.'));grid.append(empty);return;
     }
+    function openShort(item){
+      const existing=$('#sgvp-player-modal');if(existing)existing.remove();
+      const modal=make('div','sgvp-player-modal');modal.id='sgvp-player-modal';modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label','Playing '+item.title);
+      const panel=make('div','sgvp-player-panel');
+      const top=make('div','sgvp-player-top');const heading=make('div','sgvp-player-heading');heading.append(make('span','sgvp-player-kicker','SAAJ GOCHH · PRODUCT STORY'),make('strong','sgvp-player-title',item.title));
+      const close=make('button','sgvp-player-close','×');close.type='button';close.setAttribute('aria-label','Close video');top.append(heading,close);
+      const stage=make('div','sgvp-player-stage');const frame=document.createElement('iframe');frame.className='sgvp-player-frame';frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(item.youtubeId)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';frame.title=item.title+' video';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';stage.append(frame);
+      panel.append(top,stage);
+      if(item.productUrl){const footer=make('div','sgvp-player-footer');const product=make('a','sgvp-player-product','DISCOVER THIS PRODUCT ↗');product.href=item.productUrl;if(/^https?:\/\//i.test(item.productUrl)){product.target='_blank';product.rel='noopener noreferrer'}footer.append(product);panel.append(footer)}
+      modal.append(panel);document.body.append(modal);
+      const closeModal=()=>{modal.remove();document.removeEventListener('keydown',onKey)};
+      const onKey=event=>{if(event.key==='Escape')closeModal()};
+      close.addEventListener('click',closeModal);modal.addEventListener('click',event=>{if(event.target===modal)closeModal()});document.addEventListener('keydown',onKey);close.focus();
+    }
     videos.forEach(item=>{
-      const card=make('article','sgvp-card');const frameWrap=make('div','sgvp-frame-wrap');
-      const frame=document.createElement('iframe');frame.className='sgvp-frame';frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(item.youtubeId)+'?rel=0';frame.title=item.title+' product video';frame.loading='lazy';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
-      frameWrap.append(frame);const copy=make('div','sgvp-card-copy');copy.append(make('h3','sgvp-card-title',item.title));const foot=make('div','sgvp-card-foot');foot.append(make('span','sgvp-story-label','PRODUCT STORY'));
-      if(item.productUrl){const link=make('a','sgvp-product-link','VIEW PRODUCT ↗');link.href=item.productUrl;if(/^https?:\/\//i.test(item.productUrl)){link.target='_blank';link.rel='noopener noreferrer'}foot.append(link)}
-      copy.append(foot);card.append(frameWrap,copy);grid.append(card);
+      const card=make('article','sgvp-short-card');
+      const preview=make('button','sgvp-short-preview');preview.type='button';preview.setAttribute('aria-label','Play story: '+item.title);
+      const image=document.createElement('img');image.className='sgvp-short-image';image.alt='';image.loading='lazy';image.src='https://i.ytimg.com/vi/'+encodeURIComponent(item.youtubeId)+'/maxresdefault.jpg';
+      image.onerror=()=>{if(!image.dataset.fallback){image.dataset.fallback='1';image.src='https://i.ytimg.com/vi/'+encodeURIComponent(item.youtubeId)+'/hqdefault.jpg'}else{image.style.display='none'}};
+      const shade=make('span','sgvp-short-shade');const badge=make('span','sgvp-short-badge','SAAJ GOCHH SHORTS');const play=make('span','sgvp-short-play','▶');
+      const overlay=make('span','sgvp-short-overlay');overlay.append(make('span','sgvp-short-meta','PRODUCT STORY'),make('span','sgvp-short-title',item.title),make('span','sgvp-short-hint','TAP TO WATCH  ↗'));
+      preview.append(image,shade,badge,play,overlay);preview.addEventListener('click',()=>openShort(item));
+      const copy=make('div','sgvp-short-copy');copy.append(make('span','sgvp-short-category','SAAJ GOCHH · VIDEO STORY'));
+      if(item.productUrl){const link=make('a','sgvp-product-link','VIEW PRODUCT ↗');link.href=item.productUrl;if(/^https?:\/\//i.test(item.productUrl)){link.target='_blank';link.rel='noopener noreferrer'}copy.append(link)}
+      card.append(preview,copy);grid.append(card);
     });
   }
-  function renderShowcase(){renderVideoPage()}
+  function renderShowcase(){renderVideoPage();installSection()}
   function installSection(){
     const root=$('#root');if(!root||isVideoPage())return;
     const hero=$('section[aria-label="Featured Campaign Showcase"]',root);const explore=$('#explore',root);if(!hero||!explore)return;
     const oldSection=$('#sg-video-showcase',root);if(oldSection)oldSection.remove();
-    if(!$('#sg-video-nav-strip',root)){
-      const nav=make('nav','sg-video-nav-strip');nav.id='sg-video-nav-strip';nav.setAttribute('aria-label','Video stories');
-      const copy=make('div','sg-video-nav-copy');copy.append(make('span','sg-video-nav-kicker','SAAJ GOCHH · PRODUCT STORIES'),make('span','sg-video-nav-text','See the craft, details and stories behind our collections'));
-      const link=make('a','sg-video-nav-link','Watch video stories ↗');link.href='./index.html?page=videos';
-      nav.append(copy,link);hero.insertAdjacentElement('afterend',nav);
+    let nav=$('#sg-video-nav-strip',root);
+    if(!nav){
+      nav=make('section','sg-video-nav-strip');nav.id='sg-video-nav-strip';nav.setAttribute('aria-label','Watch video stories');
+      const head=make('div','sg-video-nav-head');
+      const copy=make('div','sg-video-nav-copy');
+      copy.append(make('span','sg-video-nav-kicker','SAAJ GOCHH · THE SHORTS EDIT'),make('h2','sg-video-nav-title','Watch video stories'),make('p','sg-video-nav-text','Little details. Beautiful craft. Stories worth a closer look.'));
+      const link=make('a','sg-video-nav-link','VIEW ALL STORIES ↗');link.href='./index.html?page=videos';
+      head.append(copy,link);
+      const rail=make('div','sg-video-nav-rail');rail.id='sg-video-nav-rail';
+      nav.append(head,rail);hero.insertAdjacentElement('afterend',nav);
+    }
+    const rail=$('#sg-video-nav-rail',nav);if(!rail)return;
+    rail.replaceChildren();
+    if(videos.length){
+      videos.slice(0,6).forEach((item,index)=>{
+        const tile=make('a','sg-video-nav-short');tile.href='./index.html?page=videos';tile.setAttribute('aria-label','Watch story: '+item.title);
+        const image=document.createElement('img');image.className='sg-video-nav-thumb';image.alt='';image.loading='lazy';image.src='https://i.ytimg.com/vi/'+encodeURIComponent(item.youtubeId)+'/maxresdefault.jpg';
+        image.onerror=()=>{if(!image.dataset.fallback){image.dataset.fallback='1';image.src='https://i.ytimg.com/vi/'+encodeURIComponent(item.youtubeId)+'/hqdefault.jpg'}else{image.style.display='none'}};
+        const shade=make('span','sg-video-nav-short-shade');const badge=make('span','sg-video-nav-short-badge','SHORTS');const play=make('span','sg-video-nav-short-play','▶');const title=make('span','sg-video-nav-short-title',item.title);
+        tile.append(image,shade,badge,play,title);rail.append(tile);
+      });
+    }else{
+      const empty=make('div','sg-video-nav-empty');empty.append(make('span','sg-video-nav-empty-mark','✦'),make('strong','','Stories are coming soon'),make('span','','Our latest product videos will appear here.'));
+      rail.append(empty);
     }
   }
   function installAdminButton(){
@@ -32748,7 +32786,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     const chosen=embedded.updatedAt>=local.updatedAt?embedded:local;
     videos=chosen.videos;snapshotTime=chosen.updatedAt;loadStarted=true;
     if(local.updatedAt<embedded.updatedAt)saveLocalSnapshot(videos,snapshotTime);
-    renderVideoPage();
+    renderShowcase();
     const root=$('#root');
     if(root&&!isVideoPage()){
       // Retry the one-time storefront link briefly while React finishes its first mount.
@@ -33232,6 +33270,100 @@ body { overflow-x: hidden; }
     .sg-ajio-product-card { transition: none !important; }
     .sg-ajio-product-card:hover { transform: none !important; }
   }
+</style>
+
+
+<style id="sg-youtube-shorts-redesign">
+/* Homepage Shorts shelf */
+#sg-video-nav-strip.sg-video-nav-strip{max-width:1380px;margin:22px auto 28px;padding:19px 22px 17px;display:block;border:1px solid #e9dfd0;border-radius:18px;background:linear-gradient(135deg,#fffdf9 0%,#f7f0e5 100%);box-shadow:0 12px 34px rgba(51,38,22,.075);overflow:hidden}
+.sg-video-nav-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:15px}
+.sg-video-nav-copy{display:grid;gap:4px;min-width:0}
+.sg-video-nav-kicker{color:#a17a3a;font:800 8px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:.21em}
+.sg-video-nav-title{margin:1px 0 0;color:#2d241d;font:600 clamp(22px,2.5vw,30px)/1.08 'Playfair Display',Georgia,serif}
+.sg-video-nav-text{color:#776b5d;font:500 10px/1.5 'Plus Jakarta Sans',sans-serif}
+.sg-video-nav-link{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border:1px solid #b99558;border-radius:999px;background:#30251d;color:#fff;text-decoration:none;font:800 8px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;transition:transform .2s,background .2s}
+.sg-video-nav-link:hover{background:#6b502a;transform:translateY(-2px)}
+.sg-video-nav-rail{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;padding:2px 2px 9px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#c8b28e transparent}
+.sg-video-nav-short{position:relative;display:block;flex:0 0 clamp(118px,12vw,158px);aspect-ratio:9/16;overflow:hidden;isolation:isolate;border-radius:13px;background:#33251d;color:#fff;text-decoration:none;scroll-snap-align:start;box-shadow:0 7px 18px rgba(35,25,18,.13);transition:transform .28s,box-shadow .28s}
+.sg-video-nav-short:hover{transform:translateY(-4px);box-shadow:0 13px 25px rgba(35,25,18,.2)}
+.sg-video-nav-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#4c3929;transition:transform .7s}
+.sg-video-nav-short:hover .sg-video-nav-thumb{transform:scale(1.07)}
+.sg-video-nav-short-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,12,.28),transparent 32%,rgba(20,15,12,.08) 52%,rgba(20,15,12,.84) 100%)}
+.sg-video-nav-short-badge{position:absolute;top:10px;left:10px;padding:5px 7px;border:1px solid rgba(255,255,255,.36);border-radius:999px;background:rgba(25,20,16,.3);backdrop-filter:blur(8px);color:#fff;font:800 6px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em}
+.sg-video-nav-short-play{position:absolute;left:50%;top:50%;width:34px;height:34px;display:grid;place-items:center;transform:translate(-50%,-50%);padding-left:2px;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);color:#fff;font-size:11px}
+.sg-video-nav-short-title{position:absolute;left:11px;right:10px;bottom:11px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#fff;font:600 11px/1.32 'Plus Jakarta Sans',sans-serif;text-shadow:0 2px 10px rgba(0,0,0,.3)}
+.sg-video-nav-empty{min-height:120px;flex:1;display:flex;align-items:center;gap:13px;padding:18px;border:1px dashed #d7c7ad;border-radius:13px;background:rgba(255,255,255,.55);color:#655747}
+.sg-video-nav-empty-mark{width:38px;height:38px;flex:0 0 auto;display:grid;place-items:center;border:1px solid #d2b783;border-radius:50%;color:#9a7138;font-size:17px}
+.sg-video-nav-empty strong{font:600 17px 'Playfair Display',Georgia,serif}
+.sg-video-nav-empty>span:last-child{color:#857969;font-size:10px}
+
+/* Full video stories page: vertical, tap-to-play Shorts cards */
+#sg-video-page .sgvp-hero{margin-bottom:30px}
+#sg-video-page .sgvp-content{max-width:1380px;padding:0 28px 68px}
+#sg-video-page .sgvp-section-head{margin-bottom:20px}
+#sg-video-page .sgvp-section-head h2{font-size:clamp(25px,3vw,34px)}
+#sg-video-page .sgvp-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+#sg-video-page .sgvp-short-card{min-width:0;overflow:hidden;border:1px solid #e8dfd2;border-radius:17px;background:#fffdf9;box-shadow:0 8px 25px rgba(44,31,19,.07);transition:transform .28s,box-shadow .28s,border-color .28s}
+#sg-video-page .sgvp-short-card:hover{transform:translateY(-5px);border-color:#d3bd98;box-shadow:0 17px 35px rgba(44,31,19,.14)}
+#sg-video-page .sgvp-short-preview{position:relative;display:block;width:100%;aspect-ratio:9/16;overflow:hidden;border:0;border-radius:0;background:#2a201a;color:#fff;text-align:left;cursor:pointer;isolation:isolate}
+#sg-video-page .sgvp-short-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:linear-gradient(145deg,#3b2b20,#a17a3a);transition:transform .75s cubic-bezier(.2,.7,.2,1),filter .5s}
+#sg-video-page .sgvp-short-card:hover .sgvp-short-image{transform:scale(1.06);filter:saturate(1.08)}
+#sg-video-page .sgvp-short-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,10,.34) 0%,transparent 28%,rgba(18,13,10,.05) 49%,rgba(18,13,10,.88) 100%)}
+#sg-video-page .sgvp-short-badge{position:absolute;top:13px;left:13px;padding:6px 8px;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:rgba(29,22,17,.36);backdrop-filter:blur(9px);color:#fff;font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.15em}
+#sg-video-page .sgvp-short-play{position:absolute;left:50%;top:47%;width:52px;height:52px;display:grid;place-items:center;padding-left:3px;transform:translate(-50%,-50%);border:1px solid rgba(255,255,255,.85);border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(10px);box-shadow:0 5px 24px rgba(0,0,0,.18);color:#fff;font-size:17px;transition:transform .25s,background .25s}
+#sg-video-page .sgvp-short-card:hover .sgvp-short-play{transform:translate(-50%,-50%) scale(1.1);background:rgba(255,255,255,.3)}
+#sg-video-page .sgvp-short-overlay{position:absolute;left:15px;right:15px;bottom:16px;display:grid;gap:7px;pointer-events:none}
+#sg-video-page .sgvp-short-meta{color:#f0d5a4;font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.17em}
+#sg-video-page .sgvp-short-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#fff;font:600 clamp(14px,1.4vw,18px)/1.27 'Playfair Display',Georgia,serif;text-shadow:0 2px 14px rgba(0,0,0,.28);overflow-wrap:anywhere}
+#sg-video-page .sgvp-short-hint{color:rgba(255,255,255,.78);font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.13em}
+#sg-video-page .sgvp-short-copy{min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 12px}
+#sg-video-page .sgvp-short-category{min-width:0;color:#8b765a;font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;overflow-wrap:anywhere}
+#sg-video-page .sgvp-product-link{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;min-height:28px;padding:0 10px;border:1px solid #d9c7a7;border-radius:999px;background:#fffaf1;color:#72552d;text-decoration:none;font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;transition:background .2s,color .2s}
+#sg-video-page .sgvp-product-link:hover{background:#33271e;color:#fff}
+#sgvp-player-modal{position:fixed;z-index:100001;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(15,12,10,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#sgvp-player-modal .sgvp-player-panel{width:min(100%,430px);max-height:96svh;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(222,192,143,.3);border-radius:18px;background:#211a15;box-shadow:0 25px 90px rgba(0,0,0,.4)}
+#sgvp-player-modal .sgvp-player-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;color:#fff}
+#sgvp-player-modal .sgvp-player-heading{min-width:0;display:grid;gap:4px}
+#sgvp-player-modal .sgvp-player-kicker{color:#d4b47e;font:800 7px 'Plus Jakarta Sans',sans-serif;letter-spacing:.18em}
+#sgvp-player-modal .sgvp-player-title{color:#fff;font:600 14px/1.3 'Playfair Display',Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sgvp-player-modal .sgvp-player-close{width:34px;height:34px;flex:0 0 auto;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font:400 22px/1 Georgia,serif;cursor:pointer}
+#sgvp-player-modal .sgvp-player-stage{width:100%;max-height:calc(96svh - 118px);aspect-ratio:9/16;background:#080706}
+#sgvp-player-modal .sgvp-player-frame{display:block;width:100%;height:100%;border:0;background:#080706}
+#sgvp-player-modal .sgvp-player-footer{padding:10px 14px 13px;text-align:center}
+#sgvp-player-modal .sgvp-player-product{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 17px;border:1px solid #d4b47e;border-radius:999px;background:#e8d3ad;color:#352719;text-decoration:none;font:800 8px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em}
+#sgvp-player-modal button:focus-visible,#sgvp-player-modal a:focus-visible,#sg-video-page button:focus-visible{outline:2px solid #e6c98e;outline-offset:3px}
+@media(max-width:1050px){#sg-video-page .sgvp-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(max-width:700px){
+ #sg-video-nav-strip.sg-video-nav-strip{margin:17px 10px 23px;padding:15px 13px 12px;border-radius:14px}
+ .sg-video-nav-head{align-items:flex-start;gap:9px;margin-bottom:11px}
+ .sg-video-nav-title{font-size:23px}
+ .sg-video-nav-text{max-width:245px;font-size:9px}
+ .sg-video-nav-link{min-height:32px;padding:0 10px;font-size:7px}
+ .sg-video-nav-rail{gap:9px}
+ .sg-video-nav-short{flex-basis:clamp(108px,34vw,145px);border-radius:11px}
+ .sg-video-nav-short-title{left:9px;right:8px;bottom:9px;font-size:9px}
+ .sg-video-nav-short-badge{top:8px;left:8px;font-size:5px}
+ #sg-video-page .sgvp-header{padding:13px 14px}
+ #sg-video-page .sgvp-hero{margin:7px 10px 23px;padding:28px 20px;border-radius:15px}
+ #sg-video-page .sgvp-title{font-size:35px}
+ #sg-video-page .sgvp-subtitle{font-size:10px;max-width:90%}
+ #sg-video-page .sgvp-content{padding:0 13px 42px}
+ #sg-video-page .sgvp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ #sg-video-page .sgvp-short-card{border-radius:12px}
+ #sg-video-page .sgvp-short-badge{top:8px;left:8px;padding:5px 6px;font-size:5px}
+ #sg-video-page .sgvp-short-play{width:39px;height:39px;font-size:13px}
+ #sg-video-page .sgvp-short-overlay{left:9px;right:9px;bottom:10px;gap:5px}
+ #sg-video-page .sgvp-short-meta,#sg-video-page .sgvp-short-hint{font-size:5px}
+ #sg-video-page .sgvp-short-title{font-size:12px}
+ #sg-video-page .sgvp-short-copy{min-height:39px;padding:7px 8px;gap:5px}
+ #sg-video-page .sgvp-short-category{font-size:5px;letter-spacing:.04em}
+ #sg-video-page .sgvp-product-link{min-height:24px;padding:0 7px;font-size:6px}
+ #sgvp-player-modal{padding:7px}
+ #sgvp-player-modal .sgvp-player-panel{width:min(100%,390px);max-height:98svh;border-radius:13px}
+ #sgvp-player-modal .sgvp-player-stage{max-height:calc(98svh - 112px)}
+}
+@media(max-width:380px){#sg-video-page .sgvp-grid{grid-template-columns:1fr;max-width:330px;margin:0 auto}#sg-video-page .sgvp-short-copy{min-height:42px}}
+@media(prefers-reduced-motion:reduce){.sg-video-nav-short,.sg-video-nav-thumb,#sg-video-page .sgvp-short-card,#sg-video-page .sgvp-short-image,#sg-video-page .sgvp-short-play{transition:none!important}}
 </style>
 
 </body></html>
