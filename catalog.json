@@ -1,7 +1,61 @@
 {
-  "updatedAt": 1796129506769,
+  "updatedAt": 1796129781076,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796129769244",
+      "title": "Art Mandir Set of 3 Meditating Musician Figurines – Black & Gold Resin Showpieces with Traditional...",
+      "price": 739,
+      "category": "Home Decor",
+      "description": "Art Mandir Set of 3 Meditating Musician Figurines –  Black & Gold Resin Showpieces with Traditional Instrument Design, Artistic Home Decor Statues for Living Room, Office Desk & Shelf, Handcrafted Decorative Idols for Modern Interiors, Perfect Gift for Housewarming, Festivals size-12.5x12.5x20 cm\nName: Art Mandir Set of 3 Meditating Musician Figurines –  Black & Gold Resin Showpieces with Traditional Instrument Design, Artistic Home Decor Statues for Living Room, Office Desk & Shelf, Handcrafted Decorative Idols for Modern Interiors, Perfect Gift for Housewarming, Festivals size-12.5x12.5x20 cm\nMaterial: Resin\nType: Figurines\nNet Quantity (N): 3\nProduct Length: 12.5 cm\nProduct Height: 20 cm\nProduct Breadth: 12.5 cm\nEnhance your home with elegance and cultural charm with this set of 3 meditating musician figurines. Beautifully crafted in a striking black and gold finish, each statue represents a serene figure playing a traditional musical instrument, symbolizing peace, harmony, and artistic expression.\n\nMade from premium-quality resin, these showpieces feature intricate detailing—from the ornate headgear to the textured clothing and instruments—giving them a rich and luxurious appeal. The combination of matte black with antique gold accents makes them a perfect fit for both modern and traditional interiors.\n\nIdeal for decorating your living room, office desk, shelves, or coffee table, these figurines instantly elevate the ambiance with a calm and sophisticated vibe. They also make a thoughtful gift for housewarmings, festivals, weddings, or special occasions, especially for art and decor lovers.\n\nDurable, lightweight, and easy to m\n\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796129769244-1-mx4pagdk.jpg",
+        "./images/products/item-1796129769244-2-mx4paikd.jpg",
+        "./images/products/item-1796129769244-3-mx4pakgq.jpg",
+        "./images/products/item-1796129769244-4-mx4pamty.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "3",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 12.5 cm × Height: 20 cm × Breadth: 12.5 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Decorating your living room",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Art Mandir Set of 3 Meditating Musician Figurines – Black & Gold Resin Showpieces with Traditional Instrument Design, Artistic Home Decor…",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796129493608",
       "title": "Wooden Wall Hanging Decor Set of 3 | Rajasthani Traditional Art | Modern Indian Home Decor Wall...",
@@ -14,10 +68,14 @@
         "./images/products/item-1796129493608-3-mx4p4oml.jpg",
         "./images/products/item-1796129493608-4-mx4p4qx3.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
