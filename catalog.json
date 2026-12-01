@@ -1,7 +1,41 @@
 {
-  "updatedAt": 1796130318724,
+  "updatedAt": 1796130591519,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796130578934",
+      "title": "A2 Black Ghost Girl D Sitting Pose Statue 13cm Resin Veiled Lady Figurine",
+      "price": 299,
+      "category": "Home Decor",
+      "description": "A2 Black Ghost Girl D Sitting Pose Statue 13cm Resin Veiled Lady Figurine\nName: A2 Black Ghost Girl D Sitting Pose Statue 13cm Resin Veiled Lady Figurine\n\nSuitable For: Car Dashboard\nNet Quantity (N): 1\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796130578934-1-mx4prt46.jpg",
+        "./images/products/item-1796130578934-2-mx4prvcx.jpg",
+        "./images/products/item-1796130578934-3-mx4prxpa.jpg",
+        "./images/products/item-1796130578934-4-mx4przwm.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Car Dashboard",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
+    },
     {
       "id": "item-1796130306466",
       "title": "Musical Musicians Metal Wall  Art",
@@ -14,10 +48,26 @@
         "./images/products/item-1796130306466-3-mx4pm3bi.jpg",
         "./images/products/item-1796130306466-4-mx4pm5hr.jpg"
       ],
+      "variantMap": {
+        "colors": [
+          {
+            "id": "color-1796130209061",
+            "name": "Color 1",
+            "swatch": "#B68D40",
+            "image": "",
+            "images": [],
+            "imageIndex": null,
+            "sizes": []
+          }
+        ]
+      },
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
       "whatsappNumber": "917908741893",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -54,20 +104,7 @@
           "detail": "Musical Musicians Metal Wall Art",
           "group": "Highlights"
         }
-      ],
-      "variantMap": {
-        "colors": [
-          {
-            "id": "color-1796130209061",
-            "name": "Color 1",
-            "swatch": "#B68D40",
-            "image": "",
-            "images": [],
-            "imageIndex": null,
-            "sizes": []
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "item-1796130091044",
