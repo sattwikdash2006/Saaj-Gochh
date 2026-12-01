@@ -1,7 +1,32 @@
 {
-  "updatedAt": 1796112981360,
+  "updatedAt": 1796113541995,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796113537082",
+      "title": "Handmade Floral Design Pendant Necklace Set with Matching Earrings",
+      "price": 270,
+      "category": "Jewelry & Craft",
+      "description": "Enhance your traditional style with this beautiful handmade floral jewellery set. Featuring an artistic 3D flower design in attractive pink, green, and black shades, this set includes a statement rectangular pendant and matching earrings. The elegant black thread, decorative beads, and handcrafted floral detailing give it a unique and stylish appearance. Perfect for ethnic outfits, festive occasions, cultural programmes, parties, and special celebrations.\nProduct Highlights:\n* Beautiful handcrafted floral design\n* Attractive pink and green colour combination\n* Elegant rectangular statement pendant\n* Matching floral design earrings\n* Stylish black thread with decorative beads\n* Perfect for traditional and casual ethnic wear",
+      "images": [
+        "./images/products/item-1796113537082-1-mx4fmjpq.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Ethnic outfits",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Enhance your traditional style with this beautiful handmade floral jewellery set",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796112976740",
       "title": "Handmade Red & Jute Thread Traditional Jewellery Set with Matching Earrings",
@@ -11,9 +36,14 @@
       "images": [
         "./images/products/item-1796112976740-1-mx4fajcc.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material / Craft",
