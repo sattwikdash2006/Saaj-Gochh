@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796224172188,
+  "updatedAt": 1796224305654,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11461,9 +11461,14 @@
         "https://images.meesho.com/images/products/438837669/h7vpt_128.avif?width=128",
         "https://images.meesho.com/images/products/931807038/3lk9j_512.avif?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -11507,9 +11512,9 @@
       "title": "A3 BOX wall painting wooden sparkel photo frame Hanging Wall Decoration , Ready to Hang Wall Decor Wall Decoration/Home DecorWall/Living Room Trendy Wall Decor ItemsWall",
       "price": 211,
       "priceDetails": [],
-      "specialTag": "",
-      "category": "Others",
-      "description": "A3 BOX wall painting wooden sparkel photo frame Hanging Wall Decoration , Ready to Hang Wall Decor Wall Decoration/Home DecorWall/Living Room Trendy Wall Decor ItemsWall",
+      "specialTag": "New Arrival",
+      "category": "Home Decor",
+      "description": "A3 BOX wall painting wooden sparkel photo frame Hanging Wall Decoration , Ready to Hang Wall Decor Wall Decoration/Home DecorWall/Living Room Trendy Wall Decor ItemsWall\nName: A3 BOX wall painting wooden sparkel photo frame Hanging Wall Decoration , Ready to Hang Wall Decor Wall Decoration/Home DecorWall/Living Room Trendy Wall Decor ItemsWall\nMaterial: Handicraft\nIdeal For: All Purpose\nType: Religious\nProduct Length: 9 Inch\nProduct Height: 6 Inch\nProduct Breadth: 0.5 Inch\nNet Quantity (N): 1\nhome decor, wall decor, wall hangaing home decoration wall decorated item decor & hangings decorating items  under 99 149 236\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/991718226/pwvhe_512.avif?width=512",
         "https://images.meesho.com/images/products/991718226/xmjv9_512.avif?width=512",
@@ -11522,15 +11527,46 @@
         "https://images.meesho.com/images/products/989041835/exo9x_512.webp?width=360",
         "https://images.meesho.com/images/products/849556594/op8qa_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Handicraft",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Religious",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 9 Inch × Height: 6 Inch × Breadth: 0.5 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "home decor, wall decor, wall hangaing home decoration wall decorated item decor & hangings decorating items under 99 149 236",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
