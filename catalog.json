@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796220648832,
+  "updatedAt": 1796220894742,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11440,6 +11440,36 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-799tb9",
+      "title": "NEW FLATS FOR WOMEN N GIRL",
+      "price": 203,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "NEW FLATS FOR WOMEN N GIRL",
+      "images": [
+        "https://images.meesho.com/images/products/438837669/h7vpt_512.avif?width=512",
+        "https://images.meesho.com/images/products/438837669/sqqe7_512.avif?width=512",
+        "https://images.meesho.com/images/products/438837669/cu8p2_512.avif?width=512",
+        "https://images.meesho.com/images/products/438837669/h7vpt_128.avif?width=128",
+        "https://images.meesho.com/images/products/931807038/3lk9j_512.avif?width=360",
+        "https://images.meesho.com/images/products/125710857/mjrkn_512.avif?width=360",
+        "https://images.meesho.com/images/products/439350424/isys6_512.webp?width=360",
+        "https://images.meesho.com/images/products/125711551/iqbza_512.webp?width=360",
+        "https://images.meesho.com/images/products/465231361/o2nen_512.webp?width=360",
+        "https://images.meesho.com/images/products/529880758/aa1yg_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
