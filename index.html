@@ -16239,6 +16239,8 @@ function normalizeProduct(raw) {
 		id: String(r.id || "item-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6)),
 		title: String(r.title || "Handcrafted Item"),
 		price: Number(r.price) || 0,
+		priceDetails: String(r.priceDetails || "").trim(),
+		specialTag: String(r.specialTag || "").trim().slice(0, 40),
 		category: String(r.category || "Others"),
 		description: String(r.description || ""),
 		images: imgs,
@@ -27214,6 +27216,10 @@ var ProductCard = ({ product, defaultWhatsapp, isWishlisted, isCompared, onToggl
 					},
 					className: `w-full h-full object-cover transition-transform duration-200 group-hover:scale-[1.03] ${!product.inStock ? "grayscale opacity-70" : ""}`
 				}),
+				product.specialTag && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "absolute bottom-2 left-2 max-w-[80%] truncate px-2 py-1 rounded-[4px] bg-[#211E19]/95 border border-[#B68D40]/60 text-[#F3DFB9] text-[9px] font-bold tracking-wide shadow-sm",
+					children: product.specialTag
+				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 					type: "button",
 					onClick: (e) => {
@@ -27392,9 +27398,9 @@ var ProductDetailModal = ({ product, defaultWhatsapp, isWishlisted, isCompared, 
 				className: "px-4 sm:px-5 py-3 border-b border-zinc-200 bg-[#F8F8F7] flex items-center justify-between gap-4",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "min-w-0",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: "text-[11px] font-medium text-zinc-500 truncate",
-						children: product.category
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex items-center gap-2 min-w-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "text-[11px] font-medium text-zinc-500 truncate", children: product.category }), product.specialTag && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "shrink-0 px-1.5 py-0.5 rounded-[3px] bg-[#211E19] text-[#F3DFB9] text-[9px] font-bold tracking-wide", children: product.specialTag })]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 						className: "font-serif-display text-base sm:text-lg font-semibold text-zinc-900 truncate",
 						children: product.title
@@ -29348,6 +29354,8 @@ async function tryClientSideFetchMeeshoUrl(meeshoUrl) {
 var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPayload, onSaveProduct, onCancelEdit, onToast }) => {
 	const [title, setTitle] = (0, import_react.useState)("");
 	const [price, setPrice] = (0, import_react.useState)("");
+	const [priceDetails, setPriceDetails] = (0, import_react.useState)("");
+	const [specialTag, setSpecialTag] = (0, import_react.useState)("");
 	const [category, setCategory] = (0, import_react.useState)(CATEGORIES[0]);
 	const [description, setDescription] = (0, import_react.useState)("");
 	const [variantColors, setVariantColors] = (0, import_react.useState)([]);
@@ -29385,6 +29393,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		if (editingProduct) {
 			setTitle(editingProduct.title);
 			setPrice(String(editingProduct.price));
+			setPriceDetails(editingProduct.priceDetails || "");
+			setSpecialTag(editingProduct.specialTag || "");
 			setCategory(editingProduct.category || CATEGORIES[0]);
 			setDescription(editingProduct.description || "");
 			setVariantColors(editingProduct.variantMap?.colors ? editingProduct.variantMap.colors.map((color) => ({ ...color, sizes: (color.sizes || []).map((size) => ({ ...size })) })) : []);
@@ -29406,6 +29416,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 	const resetFormFields = () => {
 		setTitle("");
 		setPrice("");
+		setPriceDetails("");
+		setSpecialTag("");
 		setCategory(CATEGORIES[0]);
 		setDescription("");
 		setVariantColors([]);
@@ -29773,6 +29785,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		}
 		const cleanTitle = title.trim();
 		const numPrice = Number(price);
+		const cleanPriceDetails = priceDetails.trim();
+		const cleanSpecialTag = specialTag.trim().slice(0, 40);
 		const cleanDesc = description.trim();
 		if (!cleanTitle || Number.isNaN(numPrice) || numPrice <= 0 || !cleanDesc) {
 			onToast("Please fill in title, valid price, and description.");
@@ -29828,6 +29842,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 				id: productId,
 				title: cleanTitle,
 				price: numPrice,
+				priceDetails: cleanPriceDetails,
+				specialTag: cleanSpecialTag,
 				category,
 				description: cleanDesc,
 				images: photos.length > 0 ? photos : editingProduct?.images || [],
@@ -29935,6 +29951,34 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 							required: true,
 							className: "w-full h-9 px-3 rounded-[4px] border border-zinc-200 bg-white text-xs font-mono-num text-zinc-900 focus:border-[#B68D40] focus:outline-none"
 						})] })]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+							className: "block text-xs font-semibold text-zinc-700 mb-1",
+							children: "Price Details (Optional)"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("textarea", {
+							rows: 2,
+							value: priceDetails,
+							onChange: (e) => setPriceDetails(e.target.value),
+							placeholder: "e.g. MRP ₹1,200 · Offer price ₹850 · Packaging included",
+							className: "w-full p-3 rounded-[4px] border border-zinc-200 bg-white text-xs text-zinc-900 focus:border-[#B68D40] focus:outline-none resize-y"
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+							className: "block text-xs font-semibold text-zinc-700 mb-1",
+							children: "Special Tag (Optional)"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							type: "text",
+							value: specialTag,
+							maxLength: 40,
+							onChange: (e) => setSpecialTag(e.target.value.slice(0, 40)),
+							placeholder: "e.g. Handmade · Limited Edition · One of a Kind",
+							className: "w-full h-9 px-3 rounded-[4px] border border-zinc-200 bg-white text-xs text-zinc-900 focus:border-[#B68D40] focus:outline-none"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mt-1 text-[10px] text-zinc-500",
+							children: "Appears as a small badge on this item for customers. Leave blank to hide it."
+						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "grid grid-cols-1 sm:grid-cols-2 gap-3",
@@ -31166,6 +31210,7 @@ var CategoryFeaturedCardSections = ({ products, categories, onFilterCategory, on
 												className: "sg-ajio-card-image"
 											}),
 											(0, import_jsx_runtime.jsx)("span", { className: "sg-ajio-card-label", children: labels[slot] }),
+							product.specialTag ? (0, import_jsx_runtime.jsx)("span", { className: "absolute bottom-2 left-2 z-[2] max-w-[80%] truncate px-2 py-1 bg-[#211E19]/95 border border-[#B68D40]/60 text-[#F3DFB9] text-[8px] font-bold tracking-wide", children: product.specialTag }) : null,
 											!product.inStock ? (0, import_jsx_runtime.jsx)("span", { className: "sg-ajio-stock-label", children: "CURRENTLY UNAVAILABLE" }) : null
 										]
 									}),
