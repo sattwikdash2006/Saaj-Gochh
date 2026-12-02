@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796224399520,
+  "updatedAt": 1796224554770,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11527,9 +11527,14 @@
         "https://images.meesho.com/images/products/989041835/exo9x_512.webp?width=360",
         "https://images.meesho.com/images/products/849556594/op8qa_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -11573,9 +11578,9 @@
       "title": "Elephant Figurine for Table,Gift,Good Luck (White)",
       "price": 833,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Made in Bengal",
       "category": "Others",
-      "description": "Elephant Figurine for Table,Gift,Good Luck (White)",
+      "description": "Elephant Figurine for Table,Gift,Good Luck (White)\nName: Elephant Figurine for Table,Gift,Good Luck (White)\nMaterial: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 10 cm\nProduct Height: 19 cm\nProduct Breadth: 20 cm\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1130897530/yznck_512.avif?width=512",
         "https://images.meesho.com/images/products/1130897530/d7ked_512.avif?width=512",
@@ -11588,15 +11593,36 @@
         "https://images.meesho.com/images/products/1117920007/codj1_512.avif?width=360",
         "https://images.meesho.com/images/products/1176476966/0n9eg_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 10 cm × Height: 19 cm × Breadth: 20 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ]
     }
   ]
 }
