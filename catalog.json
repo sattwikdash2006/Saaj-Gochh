@@ -1,7 +1,46 @@
 {
-  "updatedAt": 1796187977935,
+  "updatedAt": 1796188240595,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796188231412",
+      "title": "Black Metal Botanical Wall Art Set (Leaves, Feathers & Flowers) – Set of 7 Framed Silhouettes",
+      "price": 389,
+      "priceDetails": [
+        {
+          "name": "MRP",
+          "price": "689"
+        }
+      ],
+      "specialTag": "Premium Quality",
+      "category": "Home Decor",
+      "description": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs. The set includes detailed silhouettes of feathers, various leaves (including fern-like and ornate swirling patterns), flower stems, and a single bloom. Each piece has a clean black frame and open cut-out design that creates subtle shadows on the wall. Perfect for modern, boho, Scandinavian, or nature-inspired interiors. Ideal for creating a gallery-style arrangement in living rooms, bedrooms, hallways, or above furniture. Lightweight metal construction, ready to hang.",
+      "images": [
+        "./images/products/item-1796188231412-1-mx5o3hxn.jpg",
+        "./images/products/item-1796188231412-2-mx5o3k38.jpg",
+        "./images/products/item-1796188231412-3-mx5o3mdi.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material / Craft",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Modern",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796187973391",
       "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
@@ -13,9 +52,14 @@
       "images": [
         "./images/products/item-1796187973391-1-mx5nxzmf.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
