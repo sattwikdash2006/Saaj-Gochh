@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796224305654,
+  "updatedAt": 1796224399520,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11567,6 +11567,36 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-ipb24a",
+      "title": "Elephant Figurine for Table,Gift,Good Luck (White)",
+      "price": 833,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "Elephant Figurine for Table,Gift,Good Luck (White)",
+      "images": [
+        "https://images.meesho.com/images/products/1130897530/yznck_512.avif?width=512",
+        "https://images.meesho.com/images/products/1130897530/d7ked_512.avif?width=512",
+        "https://images.meesho.com/images/products/1130897530/lrjhw_512.avif?width=512",
+        "https://images.meesho.com/images/products/1130897530/oww1v_512.avif?width=512",
+        "https://images.meesho.com/images/products/1130897530/yznck_128.avif?width=128",
+        "https://images.meesho.com/images/products/1130897529/iz1qx_128.avif?width=128",
+        "https://images.meesho.com/images/products/1130897528/abtnk_128.avif?width=128",
+        "https://images.meesho.com/images/products/1050451327/wvmzn_512.avif?width=360",
+        "https://images.meesho.com/images/products/1117920007/codj1_512.avif?width=360",
+        "https://images.meesho.com/images/products/1176476966/0n9eg_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
