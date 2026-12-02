@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796220396839,
+  "updatedAt": 1796220648832,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11371,8 +11371,8 @@
       "price": 760,
       "priceDetails": [],
       "specialTag": "",
-      "category": "Others",
-      "description": "Dragon Sword Graphic Lavender Hoodie for Men | Premium Streetwear",
+      "category": "Men's Ethnic Wear",
+      "description": "Dragon Sword Graphic Lavender Hoodie for Men | Premium Streetwear\nName: Dragon Sword Graphic Lavender Hoodie for Men | Premium Streetwear\nFabric: Cotton Blend\nSleeve Length: Long Sleeves\nPattern: Printed\nNet Quantity (N): 1\nSizes:\nS (Chest Size: 38 in, Length Size: 26 in) \nM (Chest Size: 40 in, Length Size: 27 in) \nL (Chest Size: 42 in, Length Size: 28 in) \nXL (Chest Size: 44 in, Length Size: 29 in) \nXXL (Chest Size: 46 in, Length Size: 30 in) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1154591147/2opqh_512.avif?width=512",
         "https://images.meesho.com/images/products/1154591147/oiurq_512.avif?width=512",
@@ -11385,15 +11385,61 @@
         "https://images.meesho.com/images/products/1175298503/3pwon_512.avif?width=360",
         "https://images.meesho.com/images/products/1172189978/d47m0_512.avif?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Cotton Blend",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Long Sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Printed",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Chest Size",
+          "detail": "38 in, Length Size: 26 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Chest Size",
+          "detail": "40 in, Length Size: 27 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Chest Size",
+          "detail": "42 in, Length Size: 28 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Chest Size",
+          "detail": "44 in, Length Size: 29 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXL (Chest Size",
+          "detail": "46 in, Length Size: 30 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
     }
   ]
 }
