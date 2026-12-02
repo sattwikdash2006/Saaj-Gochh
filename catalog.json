@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796219025432,
+  "updatedAt": 1796219469325,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -210,9 +210,14 @@
       "images": [
         "./images/products/item-1796187344692-1-mx5nki1d.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
@@ -11329,46 +11334,6 @@
           "group": "Highlights"
         }
       ]
-    },
-    {
-      "id": "ixyr6h",
-      "title": "Kimzen anime -2print",
-      "price": 603,
-      "priceDetails": [],
-      "specialTag": "",
-      "category": "Uncategorized",
-      "description": "Kimzen anime -2print",
-      "images": [
-        "https://images.meesho.com/images/products/1145440025/zxtkg_512.avif?width=512",
-        "https://images.meesho.com/images/products/1145440025/ipoc6_512.avif?width=512",
-        "https://images.meesho.com/images/products/1145440025/rhq5p_512.avif?width=512",
-        "https://images.meesho.com/images/products/1145440025/h6zdv_512.avif?width=512",
-        "https://images.meesho.com/images/products/623824722/0y3re_512.avif?width=360",
-        "https://images.meesho.com/images/products/1145495555/wl1ih_512.avif?width=360",
-        "https://images.meesho.com/images/products/718059481/qxnh3_512.avif?width=360",
-        "https://images.meesho.com/images/products/1154591147/2opqh_512.webp?width=360",
-        "https://images.meesho.com/images/products/1162861357/qqxiy_512.webp?width=360",
-        "https://images.meesho.com/images/products/1171639190/rrmp9_512.avif?width=360",
-        "https://images.meesho.com/images/products/1045342979/yanbi_512.webp?width=360",
-        "https://images.meesho.com/images/products/616948859/aubxc_512.avif?width=360",
-        "https://images.meesho.com/images/products/1088208213/hekhn_512.avif?width=360",
-        "https://images.meesho.com/images/products/1163124894/9rhtl_512.avif?width=360",
-        "https://images.meesho.com/images/products/1175298503/3pwon_512.avif?width=360",
-        "https://images.meesho.com/images/products/640732738/w0lgm_512.webp?width=360",
-        "https://images.meesho.com/images/products/622788450/5pvgx_512.webp?width=360",
-        "https://images.meesho.com/images/products/1142256284/ip7en_512.webp?width=360",
-        "https://images.meesho.com/images/products/1119790342/4wxpn_512.avif?width=360",
-        "https://images.meesho.com/images/products/1155074877/qetpt_512.webp?width=360"
-      ],
-      "variantMap": null,
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
     }
   ]
 }
