@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796188816011,
+  "updatedAt": 1796188924926,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -1525,9 +1525,14 @@
         "./images/products/item-1796042850621-3-mx39jmsb.jpg",
         "./images/products/item-1796042850621-4-mx39joru.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
@@ -3291,7 +3296,7 @@
       "title": "Women's Royal Plum Sleeveless V-Neck Wrap Slit Maxi Dress",
       "price": 899,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Exclusive",
       "category": "Western Wear",
       "description": "Make a stunning statement with our Royal Plum Elegant Wrap Maxi Dress!\n\nDesigned for women who love timeless elegance, this beautiful dress features a flattering V-neckline, stylish sleeveless design and a graceful wrap-style bodice. Its flowing floor-length silhouette with a daring front slit adds a touch of glamour and sophistication.\n\nThe rich royal plum colour makes it an ideal choice for parties, evening occasions, date nights and special celebrations.\n\nProduct Features:\n\n- Gorgeous royal plum colour\n- Elegant V-neckline\n- Sleeveless design\n- Stylish wrap-style front\n- Flattering fitted waist\n- Beautiful front thigh-high slit\n- Flowing maxi-length silhouette\n- Perfect for parties and evening wear\n\nStyle: Elegant Western Wear",
       "images": [
@@ -3300,14 +3305,9 @@
         "./images/products/item-1795843645587-3-mwzyxx84.jpg",
         "./images/products/item-1795843645587-4-mwzyxz5u.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Style",
