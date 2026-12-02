@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796219469325,
+  "updatedAt": 1796220314122,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11334,6 +11334,36 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-ixyr6h",
+      "title": "Kimzen anime -2print",
+      "price": 653,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "Kimzen anime -2print",
+      "images": [
+        "https://images.meesho.com/images/products/1145440025/zxtkg_512.avif?width=512",
+        "https://images.meesho.com/images/products/1145440025/ipoc6_512.avif?width=512",
+        "https://images.meesho.com/images/products/1145440025/rhq5p_512.avif?width=512",
+        "https://images.meesho.com/images/products/1145440025/h6zdv_512.avif?width=512",
+        "https://images.meesho.com/images/products/623824722/0y3re_512.avif?width=360",
+        "https://images.meesho.com/images/products/1145495555/wl1ih_512.avif?width=360",
+        "https://images.meesho.com/images/products/718059481/qxnh3_512.avif?width=360",
+        "https://images.meesho.com/images/products/1154591147/2opqh_512.webp?width=360",
+        "https://images.meesho.com/images/products/1162861357/qqxiy_512.webp?width=360",
+        "https://images.meesho.com/images/products/1171639190/rrmp9_512.avif?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
