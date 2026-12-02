@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796225911491,
+  "updatedAt": 1796226133725,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11631,12 +11631,12 @@
     },
     {
       "id": "item-ihkwlj",
-      "title": "Ramashram 7 Running Horses Statue | Premium White & Golden Glossy Horse Sculpture for Home Decor | Luxury Tabletop Showpiece for Living Room, Office & Gifting | 11 × 3.5 × 7 Inch",
+      "title": "Ramashram 7 Running Horses Statue | Premium White & Golden Glossy Horse Sculpture for Home Decor | Luxury Tabletop Showpiece for Living Room",
       "price": 1344,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Customer Favourite",
       "category": "Western Wear",
-      "description": "Ramashram 7 Running Horses Statue | Premium White & Golden Glossy Horse Sculpture for Home Decor | Luxury Tabletop Showpiece for Living Room, Office & Gifting | 11 × 3.5 × 7 Inch",
+      "description": "Ramashram 7 Running Horses Statue | Premium White & Golden Glossy Horse Sculpture for Home Decor | Luxury Tabletop Showpiece for Living Room, Office & Gifting | 11 × 3.5 × 7 Inch\nName: Ramashram 7 Running Horses Statue | Premium White & Golden Glossy Horse Sculpture for Home Decor | Luxury Tabletop Showpiece for Living Room, Office & Gifting | 11 × 3.5 × 7 Inch\nMaterial: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 11 Inch\nProduct Height: 7 Inch\nProduct Breadth: 3.5 Inch\nSeven Running Horses: Eye-catching sculpture featuring seven dynamic horses. Elegant White & Gold Finish: Sophisticated color combination for a premium décor look. Detailed Decorative Design: Intricate base and sculpted horse details create visual appeal. Versatile Display: Suitable for living rooms, bedrooms, offices, shelves, consoles, and tabletops. Premium Gift Choice: Ideal for housewarming, festive occasions, anniversaries, birthdays, and special gifting. Compact Size: Approximately 11 × 3.5 × 7 inches (27.9 × 8.9 × 17.8 cm). Brand: Ramashram Dimensions: Length 11 in × Width 3.5 in × Height 7 in Style: Luxury Decorative Showpiece\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1117920007/codj1_512.avif?width=512",
         "https://images.meesho.com/images/products/1117920007/3u8yv_512.avif?width=512",
@@ -11659,15 +11659,41 @@
         "https://images.meesho.com/images/products/1097337603/hlm5z_512.webp?width=360",
         "https://images.meesho.com/images/products/567846269/kjkba_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Seven Running Horses",
+          "detail": "Eye-catching sculpture featuring seven dynamic horses. Elegant White & Gold Finish: Sophisticated color combination for a premium décor look. Detailed Decorative Design: Intricate base and sculpted horse details create visual appeal. Versatile Display: Suitable for living rooms, bedrooms, offices, shelves, consoles, and tabletops. Premium Gift Choice: Ideal for housewarming, festive occasions, anniversaries, birthdays, and special gifting. Compact Size: Approximately 11 × 3.5 × 7 inches (27.9 × 8.9 × 17.8 cm). Brand: Ramashram Dimensions: Length 11 in × Width 3.5 in × Height 7 in Style: Luxury Decorative Showpiece",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 11 Inch × Height: 7 Inch × Breadth: 3.5 Inch",
+          "group": "Dimensions & Sizing"
+        }
+      ]
     }
   ]
 }
