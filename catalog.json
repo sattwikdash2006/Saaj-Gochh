@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796194362746,
+  "updatedAt": 1796219025432,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11332,18 +11332,12 @@
     },
     {
       "id": "ixyr6h",
-      "source": "Meesho",
-      "sourceUrl": "https://www.meesho.com/kimzen-anime-2print/p/ixyr6h",
       "title": "Kimzen anime -2print",
+      "price": 603,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Uncategorized",
       "description": "Kimzen anime -2print",
-      "currency": "INR",
-      "basePriceINR": 503,
-      "markup": {
-        "type": "fixed",
-        "value": 100,
-        "currency": "INR"
-      },
-      "sellingPriceINR": 603,
       "images": [
         "https://images.meesho.com/images/products/1145440025/zxtkg_512.avif?width=512",
         "https://images.meesho.com/images/products/1145440025/ipoc6_512.avif?width=512",
@@ -11366,7 +11360,15 @@
         "https://images.meesho.com/images/products/1119790342/4wxpn_512.avif?width=360",
         "https://images.meesho.com/images/products/1155074877/qetpt_512.webp?width=360"
       ],
-      "createdAt": "2026-12-02T13:24:04.994Z"
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
