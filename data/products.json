@@ -11,10 +11,10 @@
       "basePriceINR": 503,
       "markup": {
         "type": "fixed",
-        "value": 150,
+        "value": 100,
         "currency": "INR"
       },
-      "sellingPriceINR": 653,
+      "sellingPriceINR": 603,
       "images": [
         "https://images.meesho.com/images/products/1145440025/zxtkg_512.avif?width=512",
         "https://images.meesho.com/images/products/1145440025/ipoc6_512.avif?width=512",
@@ -37,7 +37,8 @@
         "https://images.meesho.com/images/products/1119790342/4wxpn_512.avif?width=360",
         "https://images.meesho.com/images/products/1155074877/qetpt_512.webp?width=360"
       ],
-      "createdAt": "2026-12-02T13:17:40.618Z"
+      "createdAt": "2026-12-02T13:17:40.618Z",
+      "updatedAt": "2026-12-02T13:19:53.291Z"
     }
   ]
 }
