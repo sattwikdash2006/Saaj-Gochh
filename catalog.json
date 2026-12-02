@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796193982676,
+  "updatedAt": 1796194282814,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -344,18 +344,13 @@
       ],
       "specialTag": "One of a Kind",
       "category": "Wall Art & Paintings",
-      "description": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote. Drawn entirely in graphite pencil, the artist has masterfully captured the glossy eyes, dripping tendrils, and the iconic ferocious grin.\nA must-have for comic collectors, gamers, and fans of dark fantasy art.\nSpecifications:\nMedium: Graphite Pencil on Paper\nStyle: Hyperrealism / Dark Fantasy Fan Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed",
+      "description": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote. Drawn entirely in graphite pencil, the artist has masterfully captured the glossy eyes, dripping tendrils, and the iconic ferocious grin.\nA must-have for comic collectors, gamers, and fans of dark fantasy art.\nSpecifications:\nMedium: Graphite Pencil on Paper\nStyle: Hyperrealism / Dark Fantasy Fan Art\nArtist: Soniya Das\nOriginal: Yes, 1 of 1 - Signed",
       "images": [
         "./images/products/item-1796186031646-1-mx5mscx6.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
@@ -369,7 +364,7 @@
         },
         {
           "feature": "Artist",
-          "detail": "Somya",
+          "detail": "Soniya Das",
           "group": "Highlights"
         },
         {
@@ -865,6 +860,11 @@
       "video": "",
       "youtubeId": "",
       "featureSummary": [
+        {
+          "feature": "Suggested Category",
+          "detail": "Women’s Jewellery → Handmade Necklace Sets",
+          "group": "Highlights"
+        },
         {
           "feature": "Ideal For",
           "detail": "Festive occasions",
@@ -1471,7 +1471,7 @@
         },
         {
           "feature": "Key Highlight",
-          "detail": "Eight gold-foil chocolates in a heart-shaped box, each with a hazelnut centre",
+          "detail": "Festive Gifts",
           "group": "Highlights"
         }
       ]
