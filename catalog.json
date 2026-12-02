@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796185688466,
+  "updatedAt": 1796186030572,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -20,9 +20,14 @@
         "./images/products/item-1796185680110-2-mx5mkvh3.jpg",
         "./images/products/item-1796185680110-3-mx5mkxal.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Description",
@@ -57,21 +62,16 @@
       "price": 400,
       "priceDetails": [],
       "specialTag": "Limited Edition",
-      "category": "Fashion Accessories",
+      "category": "Jewelry & Craft",
       "description": "Add a touch of traditional elegance to your look with this beautiful Gold Plated Ghughari Pan Kamarbandh. Designed with delicate golden beads, charming leaf-shaped danglers and traditional ghungroo-style detailing, this stylish waist belt enhances your ethnic and festive outfits. Its adjustable design ensures a comfortable fit, making it perfect for sarees, lehengas, bridal wear, weddings, festivals and special occasions.\nProduct Details:\n* Material: Gold-plated alloy\n* Colour: Golden\n* Design: Traditional Ghughari Pan with leaf charms\n* Style: Ethnic & Traditional\n* Closure: Adjustable chain\n* Occasion: Wedding, Bridal, Festive & Party Wear\n* Fit: Adjustable / Free Size",
       "images": [
         "./images/products/item-1796184722529-1-mx5m0an7.jpg",
         "./images/products/item-1796184722529-2-mx5m0cjy.jpg",
         "./images/products/item-1796184722529-3-mx5m0eor.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
