@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796220894742,
+  "updatedAt": 1796221083068,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11385,9 +11385,14 @@
         "https://images.meesho.com/images/products/1175298503/3pwon_512.avif?width=360",
         "https://images.meesho.com/images/products/1172189978/d47m0_512.avif?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -11448,28 +11453,54 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Others",
-      "description": "NEW FLATS FOR WOMEN N GIRL",
+      "description": "NEW FLATS FOR WOMEN N GIRL \nName: NEW FLATS FOR WOMEN N GIRL \nMaterial: Canvas\nSole Material: Pvc\nPattern: Solid\nFastening & Back Detail: Open Back\nNet Quantity (N): 1\nSizes: \nIND-3, IND-5, IND-6, IND-7, IND-8, IND-9\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/438837669/h7vpt_512.avif?width=512",
         "https://images.meesho.com/images/products/438837669/sqqe7_512.avif?width=512",
         "https://images.meesho.com/images/products/438837669/cu8p2_512.avif?width=512",
         "https://images.meesho.com/images/products/438837669/h7vpt_128.avif?width=128",
-        "https://images.meesho.com/images/products/931807038/3lk9j_512.avif?width=360",
-        "https://images.meesho.com/images/products/125710857/mjrkn_512.avif?width=360",
-        "https://images.meesho.com/images/products/439350424/isys6_512.webp?width=360",
-        "https://images.meesho.com/images/products/125711551/iqbza_512.webp?width=360",
-        "https://images.meesho.com/images/products/465231361/o2nen_512.webp?width=360",
-        "https://images.meesho.com/images/products/529880758/aa1yg_512.webp?width=360"
+        "https://images.meesho.com/images/products/931807038/3lk9j_512.avif?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Canvas",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sole Material",
+          "detail": "Pvc",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Fastening & Back Detail",
+          "detail": "Open Back",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "IND-3, IND-5, IND-6, IND-7, IND-8, IND-9",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
