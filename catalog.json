@@ -1,7 +1,34 @@
 {
-  "updatedAt": 1796187726437,
+  "updatedAt": 1796187977935,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796187973391",
+      "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
+      "price": 999,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Western Wear",
+      "description": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice for a sculpted fit, and a playful ruffle/flare hem. The design creates a feminine silhouette that hugs the figure while allowing movement. Ideal for parties, date nights, evenings out, or special occasions.\n(Note: The provided product image shows a sleeveless/halter version without visible sheer puff sleeves, which may be a variant or listing mismatch.)\nAvailable in standard women’s sizes (typically S, M, L, XL). Please refer to the size chart on the product page or contact the seller for exact measurements, as fit can vary. Model in the image appears to be wearing a size S/M.",
+      "images": [
+        "./images/products/item-1796187973391-1-mx5nxzmf.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Ideal For",
+          "detail": "Parties",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice fo…",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796187716740",
       "title": "Gold Plated Ghughari Pan Kamarbandh for Women – Traditional Adjustable Waist Belt",
@@ -15,9 +42,14 @@
         "./images/products/item-1796187716740-2-mx5nsjle.jpg",
         "./images/products/item-1796187716740-3-mx5nslnc.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -153,7 +185,7 @@
         }
       ],
       "specialTag": "One of a Kind",
-      "category": "Sarees & Apparel",
+      "category": "Wall Art & Paintings",
       "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
       "images": [
         "./images/products/item-1796186703989-1-mx5n6rkr.jpg"
