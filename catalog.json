@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796188924926,
+  "updatedAt": 1796193982676,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -866,11 +866,6 @@
       "youtubeId": "",
       "featureSummary": [
         {
-          "feature": "Suggested Category",
-          "detail": "Women’s Jewellery → Handmade Necklace Sets",
-          "group": "Highlights"
-        },
-        {
           "feature": "Ideal For",
           "detail": "Festive occasions",
           "group": "Design & Usage"
@@ -1476,7 +1471,7 @@
         },
         {
           "feature": "Key Highlight",
-          "detail": "Festive Gifts",
+          "detail": "Eight gold-foil chocolates in a heart-shaped box, each with a hazelnut centre",
           "group": "Highlights"
         }
       ]
@@ -3305,9 +3300,14 @@
         "./images/products/item-1795843645587-3-mwzyxx84.jpg",
         "./images/products/item-1795843645587-4-mwzyxz5u.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Style",
