@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796188338327,
+  "updatedAt": 1796188473974,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -30,9 +30,14 @@
       "images": [
         "./images/products/item-1796187344692-1-mx5nki1d.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
@@ -90,7 +95,7 @@
       ],
       "specialTag": "One of a Kind",
       "category": "Sarees & Apparel",
-      "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
+      "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Soniya Das\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
       "images": [
         "./images/products/item-1796186703989-1-mx5n6rkr.jpg"
       ],
@@ -115,7 +120,7 @@
         },
         {
           "feature": "Artist",
-          "detail": "Somya",
+          "detail": "Soniya Das",
           "group": "Highlights"
         },
         {
@@ -159,18 +164,13 @@
       ],
       "specialTag": "One of a Kind",
       "category": "Wall Art & Paintings",
-      "description": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote. Drawn entirely in graphite pencil, the artist has masterfully captured the glossy eyes, dripping tendrils, and the iconic ferocious grin.\nA must-have for comic collectors, gamers, and fans of dark fantasy art.\nSpecifications:\nMedium: Graphite Pencil on Paper\nStyle: Hyperrealism / Dark Fantasy Fan Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed",
+      "description": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote. Drawn entirely in graphite pencil, the artist has masterfully captured the glossy eyes, dripping tendrils, and the iconic ferocious grin.\nA must-have for comic collectors, gamers, and fans of dark fantasy art.\nSpecifications:\nMedium: Graphite Pencil on Paper\nStyle: Hyperrealism / Dark Fantasy Fan Art\nArtist: Soniya Das\nOriginal: Yes, 1 of 1 - Signed",
       "images": [
         "./images/products/item-1796186031646-1-mx5mscx6.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
@@ -184,7 +184,7 @@
         },
         {
           "feature": "Artist",
-          "detail": "Somya",
+          "detail": "Soniya Das",
           "group": "Highlights"
         },
         {
