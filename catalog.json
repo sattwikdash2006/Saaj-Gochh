@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796177704826,
+  "updatedAt": 1796177858186,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -469,9 +469,14 @@
       "images": [
         "./images/products/item-1796114648393-1-mx4gacwi.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Suggested Category",
@@ -495,20 +500,15 @@
       "title": "Handmade Bengali Traditional Floral Pendant Necklace Set with Matching Earrings",
       "price": 300,
       "priceDetails": "",
-      "specialTag": "",
+      "specialTag": "Limited Edition",
       "category": "Jewelry & Craft",
       "description": "Celebrate Bengali art and traditional craftsmanship with this beautiful handmade jewellery set. Featuring a unique round statement pendant with artistic Bengali lettering and attractive red floral decorations, this set reflects the beauty of Bengali culture and creativity. The vibrant red thread necklace, handcrafted floral elements, and matching earrings create a distinctive ethnic look. Perfect for Bengali cultural programmes, Poila Boishakh, Durga Puja, festive occasions, and traditional outfits.\nProduct Highlights:\n* Unique handmade Bengali-inspired design\n* Artistic Bengali lettering on the pendant\n* Beautiful red floral embellishments\n* Attractive red thread necklace\n* Matching handcrafted floral earrings\n* Traditional black, red, and golden colour combination\n* Perfect for cultural events and festive styling",
       "images": [
         "./images/products/item-1796114349686-1-mx4g3ydw.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Ideal For",
