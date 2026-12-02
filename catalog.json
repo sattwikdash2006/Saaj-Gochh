@@ -1,7 +1,56 @@
 {
-  "updatedAt": 1796185387517,
+  "updatedAt": 1796185688466,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796185680110",
+      "title": "Black Metal Botanical Wall Art Set (Leaves, Feathers & Flowers) – Set of 7 Framed Silhouettes",
+      "price": 389,
+      "priceDetails": [
+        {
+          "name": "MRP",
+          "price": "689"
+        }
+      ],
+      "specialTag": "Premium Quality",
+      "category": "Home Decor",
+      "description": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs. The set includes detailed silhouettes of feathers, various leaves (including fern-like and ornate swirling patterns), flower stems, and a single bloom. Each piece has a clean black frame and open cut-out design that creates subtle shadows on the wall. Perfect for modern, boho, Scandinavian, or nature-inspired interiors. Ideal for creating a gallery-style arrangement in living rooms, bedrooms, hallways, or above furniture. Lightweight metal construction, ready to hang.",
+      "images": [
+        "./images/products/item-1796185680110-1-mx5mktdq.jpg",
+        "./images/products/item-1796185680110-2-mx5mkvh3.jpg",
+        "./images/products/item-1796185680110-3-mx5mkxal.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Description",
+          "detail": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs. The set includes detailed silhouettes of feathers, various leaves (including fern-like and ornate swirling patterns), flower stems, and a single bloom. Each piece has a clean black frame and open cut-out design that creates subtle shadows on the wall. Perfect for modern, boho, Scandinavian, or nature-inspired interiors. Ideal for creating a gallery-style arrangement in living rooms, bedrooms, hallways, or above furniture. Lightweight metal construction, ready to hang.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Price",
+          "detail": "389",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Material / Craft",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Modern",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796184722529",
       "title": "Gold Plated Ghughari Pan Kamarbandh for Women – Traditional Adjustable Waist Belt",
@@ -15,9 +64,14 @@
         "./images/products/item-1796184722529-2-mx5m0cjy.jpg",
         "./images/products/item-1796184722529-3-mx5m0eor.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
