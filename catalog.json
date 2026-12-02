@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796188651937,
+  "updatedAt": 1796188725263,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -94,19 +94,14 @@
         }
       ],
       "specialTag": "One of a Kind",
-      "category": "Sarees & Apparel",
+      "category": "Wall Art & Paintings",
       "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Soniya Das\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
       "images": [
         "./images/products/item-1796186703989-1-mx5n6rkr.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
@@ -745,9 +740,14 @@
       "images": [
         "./images/products/item-1796114048593-1-mx4fxi3g.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material / Craft",
