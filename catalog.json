@@ -1,7 +1,66 @@
 {
-  "updatedAt": 1796187348813,
+  "updatedAt": 1796187726437,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796187716740",
+      "title": "Gold Plated Ghughari Pan Kamarbandh for Women – Traditional Adjustable Waist Belt",
+      "price": 400,
+      "priceDetails": [],
+      "specialTag": "Limited Edition",
+      "category": "Jewelry & Craft",
+      "description": "Add a touch of traditional elegance to your look with this beautiful Gold Plated Ghughari Pan Kamarbandh. Designed with delicate golden beads, charming leaf-shaped danglers and traditional ghungroo-style detailing, this stylish waist belt enhances your ethnic and festive outfits. Its adjustable design ensures a comfortable fit, making it perfect for sarees, lehengas, bridal wear, weddings, festivals and special occasions.\nProduct Details:\n* Material: Gold-plated alloy\n* Colour: Golden\n* Design: Traditional Ghughari Pan with leaf charms\n* Style: Ethnic & Traditional\n* Closure: Adjustable chain\n* Occasion: Wedding, Bridal, Festive & Party Wear\n* Fit: Adjustable / Free Size\nSuggested Selling Price",
+      "images": [
+        "./images/products/item-1796187716740-1-mx5nshkg.jpg",
+        "./images/products/item-1796187716740-2-mx5nsjle.jpg",
+        "./images/products/item-1796187716740-3-mx5nslnc.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Gold-plated alloy",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Color",
+          "detail": "Golden",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Design",
+          "detail": "Traditional Ghughari Pan with leaf charms",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Style",
+          "detail": "Ethnic & Traditional",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Closure",
+          "detail": "Adjustable chain",
+          "group": "Care & Specs"
+        },
+        {
+          "feature": "Occasion",
+          "detail": "Wedding, Bridal, Festive & Party Wear",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Fit",
+          "detail": "Adjustable / Free Size",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Add a touch of traditional elegance to your look with this beautiful Gold Plated Ghughari Pan Kamarbandh",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796187344692",
       "title": "Majestic Elephant - Hyperrealistic Graphite Pencil Drawing | Original Handmade Artwork by Soniya",
@@ -30,9 +89,14 @@
       "images": [
         "./images/products/item-1796187344692-1-mx5nki1d.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
