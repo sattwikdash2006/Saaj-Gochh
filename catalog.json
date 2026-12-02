@@ -1,7 +1,71 @@
 {
-  "updatedAt": 1796186036517,
+  "updatedAt": 1796186708121,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796186703989",
+      "title": "Silence Speaks - Charlie Chaplin Hyper realistic Graphite Portrait | Original Handmade Art",
+      "price": 4799,
+      "priceDetails": [
+        {
+          "name": "Artwork  & Detailing Charge",
+          "price": "2800"
+        },
+        {
+          "name": "Paper & Graphite",
+          "price": "550"
+        },
+        {
+          "name": "Frame & Glass",
+          "price": "1100"
+        },
+        {
+          "name": "Packaging  & Fixative Vanish",
+          "price": "349"
+        }
+      ],
+      "specialTag": "One of a Kind",
+      "category": "Sarees & Apparel",
+      "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
+      "images": [
+        "./images/products/item-1796186703989-1-mx5n6rkr.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": false,
+      "return7Days": false,
+      "featureSummary": [
+        {
+          "feature": "Medium",
+          "detail": "Charcoal on Paper",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Style",
+          "detail": "Hyperrealism / Portrait Art",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Artist",
+          "detail": "Somya",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Original",
+          "detail": "Yes, 1 of 1 - Signed",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Home Theatre, Cafe, Studio, Classic Cinema Decor",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796186031646",
       "title": "We Are Venom - Dark Symbiote Hyper realistic Pencil Drawing | Original Fan Art",
@@ -30,9 +94,14 @@
       "images": [
         "./images/products/item-1796186031646-1-mx5mscx6.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
