@@ -1,148 +1,62 @@
 {
-  "updatedAt": 1796186030572,
+  "updatedAt": 1796186036517,
   "whatsapp": "918670234616",
   "products": [
     {
-      "id": "item-1796185680110",
-      "title": "Black Metal Botanical Wall Art Set (Leaves, Feathers & Flowers) – Set of 7 Framed Silhouettes",
-      "price": 389,
+      "id": "item-1796186031646",
+      "title": "We Are Venom - Dark Symbiote Hyper realistic Pencil Drawing | Original Fan Art",
+      "price": 5299,
       "priceDetails": [
         {
-          "name": "MRP",
-          "price": "689"
+          "name": "Artwork & Intricate Detailing",
+          "price": "3100"
+        },
+        {
+          "name": "Heavyweights Archival Paper & Imported  Graphite",
+          "price": "650"
+        },
+        {
+          "name": "Heavy Matte Black Frame & Protective Glass",
+          "price": "1150"
+        },
+        {
+          "name": "Finishing & Safety Packaging",
+          "price": "399"
         }
       ],
-      "specialTag": "Premium Quality",
-      "category": "Home Decor",
-      "description": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs. The set includes detailed silhouettes of feathers, various leaves (including fern-like and ornate swirling patterns), flower stems, and a single bloom. Each piece has a clean black frame and open cut-out design that creates subtle shadows on the wall. Perfect for modern, boho, Scandinavian, or nature-inspired interiors. Ideal for creating a gallery-style arrangement in living rooms, bedrooms, hallways, or above furniture. Lightweight metal construction, ready to hang.",
+      "specialTag": "One of a Kind",
+      "category": "Wall Art & Paintings",
+      "description": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote. Drawn entirely in graphite pencil, the artist has masterfully captured the glossy eyes, dripping tendrils, and the iconic ferocious grin.\nA must-have for comic collectors, gamers, and fans of dark fantasy art.\nSpecifications:\nMedium: Graphite Pencil on Paper\nStyle: Hyperrealism / Dark Fantasy Fan Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed",
       "images": [
-        "./images/products/item-1796185680110-1-mx5mktdq.jpg",
-        "./images/products/item-1796185680110-2-mx5mkvh3.jpg",
-        "./images/products/item-1796185680110-3-mx5mkxal.jpg"
-      ],
-      "variantMap": null,
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": [
-        {
-          "feature": "Description",
-          "detail": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs. The set includes detailed silhouettes of feathers, various leaves (including fern-like and ornate swirling patterns), flower stems, and a single bloom. Each piece has a clean black frame and open cut-out design that creates subtle shadows on the wall. Perfect for modern, boho, Scandinavian, or nature-inspired interiors. Ideal for creating a gallery-style arrangement in living rooms, bedrooms, hallways, or above furniture. Lightweight metal construction, ready to hang.",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Price",
-          "detail": "389",
-          "group": "Highlights"
-        },
-        {
-          "feature": "Material / Craft",
-          "detail": "Metal",
-          "group": "Material & Craft"
-        },
-        {
-          "feature": "Ideal For",
-          "detail": "Modern",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Key Highlight",
-          "detail": "Elegant minimalist black metal wall art collection featuring 7 individual rectangular frames with laser-cut botanical designs",
-          "group": "Highlights"
-        }
-      ]
-    },
-    {
-      "id": "item-1796184722529",
-      "title": "Gold Plated Ghughari Pan Kamarbandh for Women – Traditional Adjustable Waist Belt",
-      "price": 400,
-      "priceDetails": [],
-      "specialTag": "Limited Edition",
-      "category": "Jewelry & Craft",
-      "description": "Add a touch of traditional elegance to your look with this beautiful Gold Plated Ghughari Pan Kamarbandh. Designed with delicate golden beads, charming leaf-shaped danglers and traditional ghungroo-style detailing, this stylish waist belt enhances your ethnic and festive outfits. Its adjustable design ensures a comfortable fit, making it perfect for sarees, lehengas, bridal wear, weddings, festivals and special occasions.\nProduct Details:\n* Material: Gold-plated alloy\n* Colour: Golden\n* Design: Traditional Ghughari Pan with leaf charms\n* Style: Ethnic & Traditional\n* Closure: Adjustable chain\n* Occasion: Wedding, Bridal, Festive & Party Wear\n* Fit: Adjustable / Free Size",
-      "images": [
-        "./images/products/item-1796184722529-1-mx5m0an7.jpg",
-        "./images/products/item-1796184722529-2-mx5m0cjy.jpg",
-        "./images/products/item-1796184722529-3-mx5m0eor.jpg"
+        "./images/products/item-1796186031646-1-mx5mscx6.jpg"
       ],
       "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
+      "codAvailable": false,
+      "return7Days": false,
       "featureSummary": [
         {
-          "feature": "Material",
-          "detail": "Gold-plated alloy",
-          "group": "Material & Craft"
-        },
-        {
-          "feature": "Color",
-          "detail": "Golden",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Design",
-          "detail": "Traditional Ghughari Pan with leaf charms",
-          "group": "Design & Usage"
+          "feature": "Medium",
+          "detail": "Graphite Pencil on Paper",
+          "group": "Highlights"
         },
         {
           "feature": "Style",
-          "detail": "Ethnic & Traditional",
+          "detail": "Hyperrealism / Dark Fantasy Fan Art",
           "group": "Design & Usage"
         },
         {
-          "feature": "Closure",
-          "detail": "Adjustable chain",
-          "group": "Care & Specs"
-        },
-        {
-          "feature": "Occasion",
-          "detail": "Wedding, Bridal, Festive & Party Wear",
-          "group": "Design & Usage"
-        },
-        {
-          "feature": "Fit",
-          "detail": "Adjustable / Free Size",
-          "group": "Dimensions & Sizing"
-        },
-        {
-          "feature": "Key Highlight",
-          "detail": "Add a touch of traditional elegance to your look with this beautiful Gold Plated Ghughari Pan Kamarbandh",
+          "feature": "Artist",
+          "detail": "Somya",
           "group": "Highlights"
-        }
-      ]
-    },
-    {
-      "id": "item-1796182597614",
-      "title": "Women Black Solid Ruched Bodycon Mini Dress with Sheer Puff Sleeves, Square Neck & Ruffle Hem",
-      "price": 999,
-      "priceDetails": [],
-      "specialTag": "",
-      "category": "Western Wear",
-      "description": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice for a sculpted fit, and a playful ruffle/flare hem. The design creates a feminine silhouette that hugs the figure while allowing movement. Ideal for parties, date nights, evenings out, or special occasions.\n(Note: The provided product image shows a sleeveless/halter version without visible sheer puff sleeves, which may be a variant or listing mismatch.)\nAvailable in standard women’s sizes (typically S, M, L, XL). Please refer to the size chart on the product page or contact the seller for exact measurements, as fit can vary. Model in the image appears to be wearing a size S/M.",
-      "images": [
-        "./images/products/item-1796182597614-1-mx5kqr2e.jpg"
-      ],
-      "variantMap": null,
-      "inStock": true,
-      "codAvailable": true,
-      "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": [
+        },
         {
-          "feature": "Ideal For",
-          "detail": "Parties",
-          "group": "Design & Usage"
+          "feature": "Original",
+          "detail": "Yes, 1 of 1 - Signed",
+          "group": "Package & Origin"
         },
         {
           "feature": "Key Highlight",
-          "detail": "Elegant black solid bodycon mini dress featuring a flattering square neckline with halter-style straps, ruched detailing on the bodice fo…",
+          "detail": "A dark, intense, and terrifyingly detailed pencil drawing of the Symbiote",
           "group": "Highlights"
         }
       ]
