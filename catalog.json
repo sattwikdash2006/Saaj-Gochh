@@ -1,7 +1,71 @@
 {
-  "updatedAt": 1796187331914,
+  "updatedAt": 1796187348813,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796187344692",
+      "title": "Majestic Elephant - Hyperrealistic Graphite Pencil Drawing | Original Handmade Artwork by Soniya",
+      "price": 4499,
+      "priceDetails": [
+        {
+          "name": "Artwork & Texture Detailing",
+          "price": "2500"
+        },
+        {
+          "name": "Archival Paper & Graphite",
+          "price": "550"
+        },
+        {
+          "name": "Premium Frame & Glass",
+          "price": "1100"
+        },
+        {
+          "name": "Finishing & Packaging",
+          "price": "349"
+        }
+      ],
+      "specialTag": "One of a Kind",
+      "category": "Wall Art & Paintings",
+      "description": "Witness the power of patience and precision in this original handmade charcoal drawing. The artist has spent hours building layers of light and shadow to bring out the raw texture of the elephant's skin, the depth in its eye, and the elegance of its tusk.\nThis is not a print - it is a one-of-a-kind original artwork, signed by the artist. Perfect as a statement piece for your living room, office, study, or as a meaningful gift for wildlife lovers.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Photorealism\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Living Room, Office, Wildlife Decor",
+      "images": [
+        "./images/products/item-1796187344692-1-mx5nki1d.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": false,
+      "return7Days": false,
+      "featureSummary": [
+        {
+          "feature": "Medium",
+          "detail": "Charcoal on Paper",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Style",
+          "detail": "Hyperrealism / Photorealism",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Artist",
+          "detail": "Somya",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Original",
+          "detail": "Yes, 1 of 1 - Signed",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Living Room, Office, Wildlife Decor",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Witness the power of patience and precision in this original handmade charcoal drawing",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796186703989",
       "title": "Silence Speaks - Charlie Chaplin Hyper realistic Graphite Portrait | Original Handmade Art",
@@ -25,14 +89,19 @@
         }
       ],
       "specialTag": "One of a Kind",
-      "category": "Wall Art & Paintings",
+      "category": "Sarees & Apparel",
       "description": "An iconic portrait of Charlie Chaplin in his timeless 'Shhh' pose. A tribute to the legend who made the world laugh without saying a word.\nFull Description:\nThis hyperrealistic charcoal masterpiece\ncaptures Charlie Chaplin at his most expressive - finger on lips, eyes full of stories. Every wrinkle, curl, and texture of his iconic bowler hat has been rendered by hand with extraordinary detail.\nA perfect collector's piece for cinema lovers, vintage art collectors, and anyone who believes that silence can be louder than words.\nThis is an original, hand-drawn artwork, signed by the artist. No prints will be made.\nSpecifications:\nMedium: Charcoal on Paper\nStyle: Hyperrealism / Portrait Art\nArtist: Somya\nOriginal: Yes, 1 of 1 - Signed\nIdeal For: Home Theatre, Cafe, Studio, Classic Cinema Decor",
       "images": [
         "./images/products/item-1796186703989-1-mx5n6rkr.jpg"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": false,
       "return7Days": false,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Medium",
