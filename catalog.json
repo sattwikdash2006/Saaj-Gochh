@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267917056,
+  "updatedAt": 1796267977693,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12170,7 +12170,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Home Decor",
-      "description": "Wall Decor Set with “Good Vibes” Wall Art & Butterfly Floating Shelves for Home Decoration",
+      "description": "Wall Decor Set with “Good Vibes” Wall Art & Butterfly Floating Shelves for Home Decoration\nName: Wall Decor Set with “Good Vibes” Wall Art & Butterfly Floating Shelves for Home Decoration\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 6 Inch\nProduct Height: 6 Inch\nProduct Breadth: 0.5 Inch\nNet Quantity (N): 2\nElegant botanical and floral wall art Stylish butterfly-shaped floating shelves ✨ Modern and premium-looking decorative design Attractive “Good Vibes” wall accent Perfect for displaying small plants, showpieces, and décor items Suitable for living rooms, bedrooms, offices, entryways, and cafés Ideal for housewarming and home décor gifting\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1110074354/9hvq8_512.avif?width=512",
         "https://images.meesho.com/images/products/1110074354/catev_512.avif?width=512",
@@ -12193,15 +12193,46 @@
         "https://images.meesho.com/images/products/1118253389/tw9mu_512.webp?width=360",
         "https://images.meesho.com/images/products/1128688766/gykj8_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": [],
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "2",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 6 Inch × Height: 6 Inch × Breadth: 0.5 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Elegant botanical and floral wall art Stylish butterfly-shaped floating shelves ✨ Modern and premium-looking decorative design Attractive…",
+          "group": "Highlights"
+        }
+      ],
       "storyCreatedAt": 0,
       "storyExpiresAt": 0
     }
