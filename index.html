@@ -16272,9 +16272,7 @@ function normalizeProduct(raw) {
 		affiliateLink,
 		video,
 		youtubeId,
-		featureSummary,
-		storyCreatedAt: Math.max(0, Number(r.storyCreatedAt) || 0),
-		storyExpiresAt: Math.max(0, Number(r.storyExpiresAt) || 0)
+		featureSummary
 	};
 }
 function normalizeProductList(arr) {
@@ -29859,9 +29857,6 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		const finalSpecs = cleanedSpecs.length > 0 ? cleanedSpecs : generateLocalFeatureSummary(cleanDesc, cleanTitle).rows;
 		const finalVariantMap = variantColors.length > 0 ? normalizeVariantMap({ colors: variantColors }) : void 0;
 		const productId = editingProduct ? editingProduct.id : "item-" + Date.now();
-		// Stamp first-time publications at the form submit point as well as in App,
-		// so the story metadata travels with the product through every save path.
-		const storyPublishedAt = editingProduct ? 0 : Date.now();
 		let finalVideoUrl = videoUrl;
 		if (videoFile) {
 			const gh = getStoredGitHubConfig();
@@ -29905,11 +29900,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 				whatsappNumber: normWa || void 0,
 				affiliateLink: cleanAff || void 0,
 				featureSummary: finalSpecs,
-				variantMap: finalVariantMap || void 0,
-				...(!editingProduct ? {
-					storyCreatedAt: storyPublishedAt,
-					storyExpiresAt: storyPublishedAt + 24 * 60 * 60 * 1000
-				} : {})
+				variantMap: finalVariantMap || void 0
 			}, Boolean(editingProduct));
 			if (saved === false) return;
 			if (!editingProduct) resetFormFields();
@@ -31362,157 +31353,6 @@ var PremiumMotionPosterCard = ({ products, onFilterCategory, position = 0 }) => 
 	});
 };
 
-// 24-hour New Arrival Stories: created only for freshly published products.
-var NewArrivalStories = ({ products, onOpenProduct }) => {
-	const [now, setNow] = (0, import_react.useState)(Date.now());
-	const [activeId, setActiveId] = (0, import_react.useState)("");
-	(0, import_react.useEffect)(() => {
-		const timer = window.setInterval(() => setNow(Date.now()), 30000);
-		return () => window.clearInterval(timer);
-	}, []);
-	(0, import_react.useEffect)(() => {
-		if (!activeId) return;
-		const onKeyDown = (event) => {
-			if (event.key === "Escape") setActiveId("");
-			if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
-				event.preventDefault();
-				const current = stories.findIndex((item) => String(item.id) === activeId);
-				if (current < 0 || stories.length < 2) return;
-				const step = event.key === "ArrowRight" ? 1 : -1;
-				setActiveId(String(stories[(current + step + stories.length) % stories.length].id));
-			}
-		};
-		window.addEventListener("keydown", onKeyDown);
-		return () => window.removeEventListener("keydown", onKeyDown);
-	}, [activeId, now]);
-	const stories = (products || [])
-		.filter((item) => {
-			const createdAt = Number(item.storyCreatedAt) || 0;
-			const expiresAt = Number(item.storyExpiresAt) || (createdAt ? createdAt + 24 * 60 * 60 * 1000 : 0);
-			return createdAt > 0 && expiresAt > now;
-		})
-		.sort((a, b) => Number(b.storyCreatedAt || 0) - Number(a.storyCreatedAt || 0));
-	const activeProduct = stories.find((item) => String(item.id) === activeId);
-	const moveStory = (step) => {
-		const current = stories.findIndex((item) => String(item.id) === activeId);
-		if (current < 0 || stories.length < 2) return;
-		setActiveId(String(stories[(current + step + stories.length) % stories.length].id));
-	};
-	if (!stories.length) return (0, import_jsx_runtime.jsxs)("div", {
-		className: "sg-new-stories-wrap",
-		children: [(0, import_jsx_runtime.jsxs)("section", {
-			id: "sg-new-arrival-stories",
-			className: "sg-new-stories",
-			"aria-label": "New arrivals, available as stories for 24 hours",
-			children: [
-				(0, import_jsx_runtime.jsxs)("div", {
-					className: "sg-new-stories-heading",
-					children: [
-						(0, import_jsx_runtime.jsxs)("div", {
-							children: [
-								(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-kicker", children: "JUST ARRIVED" }),
-								(0, import_jsx_runtime.jsx)("h2", { children: "New for 24 hours" })
-							]
-						}),
-						(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-note", children: "New products appear here automatically" })
-					]
-				}),
-				(0, import_jsx_runtime.jsxs)("div", {
-					className: "sg-new-stories-empty",
-					children: [
-						(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-empty-icon", "aria-hidden": "true", children: "+" }),
-						(0, import_jsx_runtime.jsx)("strong", { children: "Your next new arrival will appear here" }),
-						(0, import_jsx_runtime.jsx)("span", { children: "Publish a product in any category and it will become a 24-hour story." })
-					]
-				})
-			]
-		}), null]
-	});
-	const remainingMs = activeProduct ? Math.max(0, (Number(activeProduct.storyExpiresAt) || (Number(activeProduct.storyCreatedAt) + 24 * 60 * 60 * 1000)) - now) : 0;
-	const remainingLabel = `${Math.floor(remainingMs / 3600000)}h ${Math.floor((remainingMs % 3600000) / 60000)}m left`;
-	return (0, import_jsx_runtime.jsxs)("div", {
-		className: "sg-new-stories-wrap",
-		children: [
-			(0, import_jsx_runtime.jsxs)("section", {
-				id: "sg-new-arrival-stories",
-				className: "sg-new-stories",
-				"aria-label": "New arrivals, available as stories for 24 hours",
-				children: [
-					(0, import_jsx_runtime.jsxs)("div", {
-						className: "sg-new-stories-heading",
-						children: [
-							(0, import_jsx_runtime.jsxs)("div", { children: [
-								(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-kicker", children: "JUST ARRIVED" }),
-								(0, import_jsx_runtime.jsx)("h2", { children: "New for 24 hours" })
-							] }),
-							(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-note", children: "Tap a story to view the latest pieces" })
-						]
-					}),
-					(0, import_jsx_runtime.jsx)("div", {
-						className: "sg-new-stories-rail",
-						children: stories.map((item) => (0, import_jsx_runtime.jsxs)("button", {
-							type: "button",
-							className: "sg-new-story",
-							"aria-label": `View new arrival: ${item.title}`,
-							onClick: () => setActiveId(String(item.id)),
-							children: [
-								(0, import_jsx_runtime.jsxs)("span", { className: "sg-new-story-ring", children: [
-									(0, import_jsx_runtime.jsx)("img", {
-										src: getProductImages(item)[0],
-										alt: item.title,
-										loading: "lazy",
-										referrerPolicy: "no-referrer",
-										onError: (event) => { event.currentTarget.src = FALLBACK_IMG; }
-									}),
-									(0, import_jsx_runtime.jsx)("span", { className: "sg-new-story-badge", children: "NEW" })
-								] }),
-								(0, import_jsx_runtime.jsx)("span", { className: "sg-new-story-title", children: item.title }),
-								(0, import_jsx_runtime.jsx)("span", { className: "sg-new-story-category", children: item.category || "New arrival" })
-							]
-						}, String(item.id)))
-					})
-				]
-			}),
-			activeProduct ? (0, import_jsx_runtime.jsx)("div", {
-				className: "sg-new-story-backdrop",
-				role: "presentation",
-				onClick: () => setActiveId(""),
-				children: (0, import_jsx_runtime.jsxs)("section", {
-					className: "sg-new-story-viewer",
-					role: "dialog",
-					"aria-modal": "true",
-					"aria-label": `New arrival story: ${activeProduct.title}`,
-					onClick: (event) => event.stopPropagation(),
-					children: [
-						(0, import_jsx_runtime.jsxs)("div", { className: "sg-new-story-viewer-top", children: [
-							(0, import_jsx_runtime.jsx)("span", { children: "SAAJ GOCHH · NEW ARRIVAL" }),
-							(0, import_jsx_runtime.jsx)("button", { type: "button", className: "sg-new-story-close", onClick: () => setActiveId(""), "aria-label": "Close story", children: "×" })
-						] }),
-						(0, import_jsx_runtime.jsx)("img", {
-							src: getProductImages(activeProduct)[0],
-							alt: activeProduct.title,
-							className: "sg-new-story-viewer-image",
-							referrerPolicy: "no-referrer",
-							onError: (event) => { event.currentTarget.src = FALLBACK_IMG; }
-						}),
-						(0, import_jsx_runtime.jsxs)("div", { className: "sg-new-story-viewer-copy", children: [
-							(0, import_jsx_runtime.jsx)("span", { children: activeProduct.category || "New arrival" }),
-							(0, import_jsx_runtime.jsx)("h3", { children: activeProduct.title }),
-							(0, import_jsx_runtime.jsx)("strong", { children: `₹${Number(activeProduct.price || 0).toLocaleString("en-IN")}` }),
-							(0, import_jsx_runtime.jsx)("small", { children: `Story expires in ${remainingLabel}` })
-						] }),
-						(0, import_jsx_runtime.jsxs)("div", { className: "sg-new-story-viewer-actions", children: [
-							(0, import_jsx_runtime.jsx)("button", { type: "button", className: "sg-new-story-nav", disabled: stories.length < 2, onClick: () => moveStory(-1), children: "‹" }),
-							(0, import_jsx_runtime.jsx)("button", { type: "button", className: "sg-new-story-open", onClick: () => { const product = activeProduct; setActiveId(""); onOpenProduct(product); }, children: "VIEW PRODUCT DETAILS" }),
-							(0, import_jsx_runtime.jsx)("button", { type: "button", className: "sg-new-story-nav", disabled: stories.length < 2, onClick: () => moveStory(1), children: "›" })
-						] })
-					]
-				})
-			}) : null
-		]
-	});
-};
-
 // src/App.tsx
 function App() {
 	const initial = (0, import_react.useMemo)(() => loadInitialCatalog(), []);
@@ -31816,7 +31656,6 @@ function App() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: hasActiveFilters ? "min-h-screen flex flex-col bg-white text-zinc-900 sg-has-active-filters" : "min-h-screen flex flex-col bg-white text-zinc-900",
 		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(NewArrivalStories, { products, onOpenProduct: handleOpenProduct }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArchitecturalIntro, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Header, {
 				searchQuery: filters.search,
@@ -32189,26 +32028,8 @@ function App() {
 					showToast("Admin Console locked.");
 				},
 				onSaveProduct: async (product, isEdit) => {
-					// Determine whether this is a genuinely new item by its ID, not only by
-					// the editor's mode flag. This guarantees every newly published product
-					// receives a 24-hour story, including category/import publish flows.
-					const existingIndex = products.findIndex((p) => String(p.id) === String(product.id));
-					let next;
-					if (existingIndex >= 0) {
-						const existing = products[existingIndex];
-						const storyCreatedAt = Math.max(0, Number(existing.storyCreatedAt) || 0);
-						const storyExpiresAt = Math.max(0, Number(existing.storyExpiresAt) || (storyCreatedAt ? storyCreatedAt + 24 * 60 * 60 * 1000 : 0));
-						next = products.map((p) => String(p.id) === String(product.id) ? { ...product, storyCreatedAt, storyExpiresAt } : p);
-					} else {
-						const publishedAt = Date.now();
-						const storyProduct = {
-							...product,
-							storyCreatedAt: publishedAt,
-							storyExpiresAt: publishedAt + 24 * 60 * 60 * 1000
-						};
-						next = [storyProduct, ...products];
-					}
-					return await saveAndSyncProducts(next, existingIndex >= 0 ? "Product updated!" : "New product published! It is now live in New Stories for 24 hours.");
+					const next = isEdit ? products.map((p) => p.id === product.id ? product : p) : [product, ...products];
+					return await saveAndSyncProducts(next, isEdit ? "Product updated!" : "New product published!");
 				},
 				onToggleStock: (id) => {
 					const next = products.map((p) => p.id === id ? {
@@ -33664,38 +33485,5 @@ body { overflow-x: hidden; }
 .sg-price-details-value{color:#29231a;font-weight:800;text-align:right}
 @media(max-width:480px){.sg-special-tag-badge{padding:6px 9px;font-size:8px}.sg-special-tag-inline{font-size:8px;padding:4px 7px}}
 </style>
-
-
-<style id="sg-24h-new-stories-styles">
-.sg-new-stories-wrap{width:100%;max-width:1380px;margin:0 auto;padding:13px clamp(15px,3vw,30px) 14px;border-bottom:1px solid #eee8df;background:#fff}
-.sg-new-stories-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 12px}
-.sg-new-stories-heading h2{margin:3px 0 0;color:#2e261e;font:600 20px/1.15 'Playfair Display',Georgia,serif}
-.sg-new-stories-kicker{color:#9b7337;font:800 8px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.2em}
-.sg-new-stories-note{color:#8c8173;font:500 9px 'Plus Jakarta Sans',sans-serif;text-align:right}
-.sg-new-stories-rail{display:flex;align-items:flex-start;gap:15px;overflow-x:auto;padding:1px 1px 5px;scrollbar-width:thin;scrollbar-color:#d5c29f transparent}
-.sg-new-story{position:relative;display:flex;flex:0 0 78px;flex-direction:column;align-items:center;gap:5px;min-width:0;padding:0;border:0;background:transparent;text-align:center;cursor:pointer}
-.sg-new-story-ring{position:relative;display:block;width:68px;height:68px;padding:3px;border:2px solid #c49a51;border-radius:50%;background:linear-gradient(135deg,#f8e4b7,#9b6e2b);box-shadow:0 2px 8px rgba(118,81,29,.12)}
-.sg-new-story-ring img{display:block;width:100%;height:100%;border:2px solid #fff;border-radius:50%;object-fit:cover;background:#f4efe6}
-.sg-new-story-badge{position:absolute;right:-3px;bottom:-2px;padding:3px 5px;border:1px solid #fff;border-radius:999px;background:#276844;color:#fff;font:900 6px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em}
-.sg-new-story-title{display:-webkit-box;width:100%;max-width:78px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2;color:#40372d;font:650 9px/1.25 'Plus Jakarta Sans',sans-serif;overflow-wrap:anywhere}
-.sg-new-story-category{display:block;width:100%;overflow:hidden;color:#938675;font:500 7px/1.15 'Plus Jakarta Sans',sans-serif;text-overflow:ellipsis;white-space:nowrap}
-.sg-new-story:focus-visible{outline:2px solid #b68d40;outline-offset:4px;border-radius:8px}
-.sg-new-story-backdrop{position:fixed;z-index:100050;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;background:rgba(18,14,11,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.sg-new-story-viewer{width:min(100%,430px);max-height:min(94svh,850px);display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(218,187,132,.55);border-radius:18px;background:#211a14;box-shadow:0 24px 90px rgba(0,0,0,.4);color:#fff}
-.sg-new-story-viewer-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;color:#e6c992;font:800 8px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em}
-.sg-new-story-close{width:32px;height:32px;flex:0 0 auto;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font:400 22px/1 Georgia,serif;cursor:pointer}
-.sg-new-story-viewer-image{display:block;width:100%;max-height:58svh;aspect-ratio:4/3;object-fit:contain;background:#100d0a}
-.sg-new-story-viewer-copy{display:grid;gap:6px;padding:16px 18px 12px}
-.sg-new-story-viewer-copy>span{color:#d8b77d;font:800 8px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.sg-new-story-viewer-copy h3{margin:0;color:#fff;font:600 21px/1.2 'Playfair Display',Georgia,serif}
-.sg-new-story-viewer-copy strong{color:#f4dfb6;font:800 17px 'JetBrains Mono',monospace}
-.sg-new-story-viewer-copy small{color:#b8aa99;font:500 9px 'Plus Jakarta Sans',sans-serif}
-.sg-new-story-viewer-actions{display:flex;align-items:center;gap:9px;padding:0 15px 16px}
-.sg-new-story-nav{width:38px;height:38px;flex:0 0 auto;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font:400 25px/1 Georgia,serif;cursor:pointer}
-.sg-new-story-nav:disabled{opacity:.35;cursor:not-allowed}
-.sg-new-story-open{flex:1;min-height:42px;border:1px solid #e6c992;border-radius:6px;background:#e9d3aa;color:#332719;font:900 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;cursor:pointer}
-@media(max-width:640px){.sg-new-stories-wrap{padding:11px 13px 12px}.sg-new-stories-heading{margin-bottom:10px}.sg-new-stories-heading h2{font-size:18px}.sg-new-stories-note{max-width:135px;font-size:8px}.sg-new-stories-rail{gap:12px}.sg-new-story{flex-basis:70px}.sg-new-story-ring{width:62px;height:62px}.sg-new-story-title{font-size:8px}.sg-new-story-viewer{width:min(100%,390px);border-radius:13px}.sg-new-story-viewer-image{max-height:56svh}.sg-new-story-viewer-copy h3{font-size:19px}}
-@media(prefers-reduced-motion:reduce){.sg-new-story-ring{scroll-behavior:auto}}
-.sg-new-stories-empty{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 13px;border:1px dashed #ddcfb9;border-radius:9px;background:linear-gradient(110deg,#fbf7ef,#fff);color:#756b5e;font:500 10px/1.45 'Plus Jakarta Sans',sans-serif}.sg-new-stories-empty strong{display:block;color:#3b3024;font-size:11px;font-weight:800}.sg-new-stories-empty-icon{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid #d9bd89;border-radius:50%;color:#9b7337;font:300 24px/1 Georgia,serif}.sg-new-stories-empty span:last-child{display:block}@media(max-width:640px){.sg-new-stories-empty{align-items:flex-start;flex-wrap:wrap;gap:7px;padding:9px 10px}.sg-new-stories-empty-icon{flex-basis:30px;width:30px;height:30px}.sg-new-stories-empty strong{align-self:center}.sg-new-stories-empty span:last-child{width:100%;padding-left:37px}}</style>
 
 </body></html>
