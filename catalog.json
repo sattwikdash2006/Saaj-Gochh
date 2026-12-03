@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267208877,
+  "updatedAt": 1796267805094,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12162,6 +12162,46 @@
       ],
       "storyCreatedAt": 0,
       "storyExpiresAt": 0
+    },
+    {
+      "id": "item-icwquq",
+      "title": "Wall Decor Set with “Good Vibes” Wall Art & Butterfly Floating Shelves for Home Decoration",
+      "price": 248,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Home Decor",
+      "description": "Wall Decor Set with “Good Vibes” Wall Art & Butterfly Floating Shelves for Home Decoration",
+      "images": [
+        "https://images.meesho.com/images/products/1110074354/9hvq8_512.avif?width=512",
+        "https://images.meesho.com/images/products/1110074354/catev_512.avif?width=512",
+        "https://images.meesho.com/images/products/1110074354/9jawg_512.avif?width=512",
+        "https://images.meesho.com/images/products/1110074354/edwin_512.avif?width=512",
+        "https://images.meesho.com/images/products/1110074354/9hvq8_128.avif?width=128",
+        "https://images.meesho.com/images/products/1076654350/swmcy_512.avif?width=360",
+        "https://images.meesho.com/images/products/1038697271/clcz1_512.avif?width=360",
+        "https://images.meesho.com/images/products/1085175624/zlnxf_512.webp?width=360",
+        "https://images.meesho.com/images/products/1081250666/ryp0s_512.webp?width=360",
+        "https://images.meesho.com/images/products/1123239024/7z4fp_512.webp?width=360",
+        "https://images.meesho.com/images/products/1053284682/pgrlp_512.webp?width=360",
+        "https://images.meesho.com/images/products/1088994619/16jlz_512.webp?width=360",
+        "https://images.meesho.com/images/products/1014029425/wd3lz_512.webp?width=360",
+        "https://images.meesho.com/images/products/1081306420/pbtlr_512.webp?width=360",
+        "https://images.meesho.com/images/products/1154186754/fiwj0_512.webp?width=360",
+        "https://images.meesho.com/images/products/1117919480/azt90_512.webp?width=360",
+        "https://images.meesho.com/images/products/1094141938/gerst_512.webp?width=360",
+        "https://images.meesho.com/images/products/406520937/hut7a_512.webp?width=360",
+        "https://images.meesho.com/images/products/1118253389/tw9mu_512.webp?width=360",
+        "https://images.meesho.com/images/products/1128688766/gykj8_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
