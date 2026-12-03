@@ -31379,7 +31379,11 @@ var NewArrivalStories = ({ products, onOpenProduct }) => {
 		return () => window.removeEventListener("keydown", onKeyDown);
 	}, [activeId, now]);
 	const stories = (products || [])
-		.filter((item) => Number(item.storyExpiresAt) > now)
+		.filter((item) => {
+			const createdAt = Number(item.storyCreatedAt) || 0;
+			const expiresAt = Number(item.storyExpiresAt) || (createdAt ? createdAt + 24 * 60 * 60 * 1000 : 0);
+			return createdAt > 0 && expiresAt > now;
+		})
 		.sort((a, b) => Number(b.storyCreatedAt || 0) - Number(a.storyCreatedAt || 0));
 	const activeProduct = stories.find((item) => String(item.id) === activeId);
 	const moveStory = (step) => {
@@ -31387,8 +31391,37 @@ var NewArrivalStories = ({ products, onOpenProduct }) => {
 		if (current < 0 || stories.length < 2) return;
 		setActiveId(String(stories[(current + step + stories.length) % stories.length].id));
 	};
-	if (!stories.length) return null;
-	const remainingMs = activeProduct ? Math.max(0, Number(activeProduct.storyExpiresAt) - now) : 0;
+	if (!stories.length) return (0, import_jsx_runtime.jsxs)("div", {
+		className: "sg-new-stories-wrap",
+		children: [(0, import_jsx_runtime.jsxs)("section", {
+			id: "sg-new-arrival-stories",
+			className: "sg-new-stories",
+			"aria-label": "New arrivals, available as stories for 24 hours",
+			children: [
+				(0, import_jsx_runtime.jsxs)("div", {
+					className: "sg-new-stories-heading",
+					children: [
+						(0, import_jsx_runtime.jsxs)("div", {
+							children: [
+								(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-kicker", children: "JUST ARRIVED" }),
+								(0, import_jsx_runtime.jsx)("h2", { children: "New for 24 hours" })
+							]
+						}),
+						(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-note", children: "New products appear here automatically" })
+					]
+				}),
+				(0, import_jsx_runtime.jsxs)("div", {
+					className: "sg-new-stories-empty",
+					children: [
+						(0, import_jsx_runtime.jsx)("span", { className: "sg-new-stories-empty-icon", "aria-hidden": "true", children: "+" }),
+						(0, import_jsx_runtime.jsx)("strong", { children: "Your next new arrival will appear here" }),
+						(0, import_jsx_runtime.jsx)("span", { children: "Publish a product in any category and it will become a 24-hour story." })
+					]
+				})
+			]
+		}), null]
+	});
+	const remainingMs = activeProduct ? Math.max(0, (Number(activeProduct.storyExpiresAt) || (Number(activeProduct.storyCreatedAt) + 24 * 60 * 60 * 1000)) - now) : 0;
 	const remainingLabel = `${Math.floor(remainingMs / 3600000)}h ${Math.floor((remainingMs % 3600000) / 60000)}m left`;
 	return (0, import_jsx_runtime.jsxs)("div", {
 		className: "sg-new-stories-wrap",
@@ -31776,6 +31809,7 @@ function App() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: hasActiveFilters ? "min-h-screen flex flex-col bg-white text-zinc-900 sg-has-active-filters" : "min-h-screen flex flex-col bg-white text-zinc-900",
 		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(NewArrivalStories, { products, onOpenProduct: handleOpenProduct }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArchitecturalIntro, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Header, {
 				searchQuery: filters.search,
@@ -31789,7 +31823,6 @@ function App() {
 				onOpenProduct: handleOpenProduct,
 				onTriggerHiddenAdmin: openAdminGate
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(NewArrivalStories, { products, onOpenProduct: handleOpenProduct }),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CompactCarousel, {
 				title: "Recently Viewed",
 					subtitle: "Pick up where you left off",
@@ -33647,6 +33680,6 @@ body { overflow-x: hidden; }
 .sg-new-story-open{flex:1;min-height:42px;border:1px solid #e6c992;border-radius:6px;background:#e9d3aa;color:#332719;font:900 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;cursor:pointer}
 @media(max-width:640px){.sg-new-stories-wrap{padding:11px 13px 12px}.sg-new-stories-heading{margin-bottom:10px}.sg-new-stories-heading h2{font-size:18px}.sg-new-stories-note{max-width:135px;font-size:8px}.sg-new-stories-rail{gap:12px}.sg-new-story{flex-basis:70px}.sg-new-story-ring{width:62px;height:62px}.sg-new-story-title{font-size:8px}.sg-new-story-viewer{width:min(100%,390px);border-radius:13px}.sg-new-story-viewer-image{max-height:56svh}.sg-new-story-viewer-copy h3{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.sg-new-story-ring{scroll-behavior:auto}}
-</style>
+.sg-new-stories-empty{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 13px;border:1px dashed #ddcfb9;border-radius:9px;background:linear-gradient(110deg,#fbf7ef,#fff);color:#756b5e;font:500 10px/1.45 'Plus Jakarta Sans',sans-serif}.sg-new-stories-empty strong{display:block;color:#3b3024;font-size:11px;font-weight:800}.sg-new-stories-empty-icon{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border:1px solid #d9bd89;border-radius:50%;color:#9b7337;font:300 24px/1 Georgia,serif}.sg-new-stories-empty span:last-child{display:block}@media(max-width:640px){.sg-new-stories-empty{align-items:flex-start;flex-wrap:wrap;gap:7px;padding:9px 10px}.sg-new-stories-empty-icon{flex-basis:30px;width:30px;height:30px}.sg-new-stories-empty strong{align-self:center}.sg-new-stories-empty span:last-child{width:100%;padding-left:37px}}</style>
 
 </body></html>
