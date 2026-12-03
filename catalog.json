@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267805094,
+  "updatedAt": 1796267917056,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -894,11 +894,6 @@
       "youtubeId": "",
       "featureSummary": [
         {
-          "feature": "Suggested Category",
-          "detail": "Women’s Jewellery → Handmade Necklace Sets",
-          "group": "Highlights"
-        },
-        {
           "feature": "Ideal For",
           "detail": "Festive occasions",
           "group": "Design & Usage"
@@ -1524,7 +1519,7 @@
         },
         {
           "feature": "Key Highlight",
-          "detail": "Festive Gifts",
+          "detail": "Eight gold-foil chocolates in a heart-shaped box, each with a hazelnut centre",
           "group": "Highlights"
         }
       ],
@@ -12120,9 +12115,14 @@
         "https://images.meesho.com/images/products/1090258917/xmtuz_512.webp?width=360",
         "https://images.meesho.com/images/products/1047809058/rkf4s_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12201,7 +12201,9 @@
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [],
+      "storyCreatedAt": 0,
+      "storyExpiresAt": 0
     }
   ]
 }
