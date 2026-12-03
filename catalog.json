@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796268822282,
+  "updatedAt": 1796268924986,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12271,9 +12271,14 @@
         "https://images.meesho.com/images/products/1057038435/b9d3e_512.webp?width=360",
         "https://images.meesho.com/images/products/327146718/qq50u_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12347,7 +12352,9 @@
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [],
+      "storyCreatedAt": 0,
+      "storyExpiresAt": 0
     },
     {
       "id": "item-49vm7z",
@@ -12356,7 +12363,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Home Decor",
-      "description": "SAF set of 3 flower pot UV textured self adeshive wall painting for home decoration 12 inch x 18 inch",
+      "description": "SAF set of 3 flower pot UV textured self adeshive wall painting for home decoration 12 inch x 18 inch\nName: SAF set of 3 flower pot UV textured self adeshive wall painting for home decoration 12 inch x 18 inch\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nNet Quantity (N): 3\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/258456383/0cjwv_512.avif?width=512",
         "https://images.meesho.com/images/products/258456383/keo79_512.avif?width=512",
@@ -12379,15 +12386,38 @@
         "https://images.meesho.com/images/products/971124192/a5snd_512.avif?width=360",
         "https://images.meesho.com/images/products/258456047/zoxy6_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "3",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ],
+      "storyCreatedAt": 0,
+      "storyExpiresAt": 0
     }
   ]
 }
