@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267977693,
+  "updatedAt": 1796268035703,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12235,6 +12235,46 @@
       ],
       "storyCreatedAt": 0,
       "storyExpiresAt": 0
+    },
+    {
+      "id": "item-h5r1e4",
+      "title": "AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift",
+      "price": 274,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Home Decor",
+      "description": "AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift",
+      "images": [
+        "https://images.meesho.com/images/products/1037584588/qvqqa_512.avif?width=512",
+        "https://images.meesho.com/images/products/1037584588/myvl1_512.avif?width=512",
+        "https://images.meesho.com/images/products/1037584588/4s61r_512.avif?width=512",
+        "https://images.meesho.com/images/products/1037584588/qvqqa_128.avif?width=128",
+        "https://images.meesho.com/images/products/632169864/mn1ok_512.avif?width=360",
+        "https://images.meesho.com/images/products/959798160/t52ce_512.avif?width=360",
+        "https://images.meesho.com/images/products/1154186754/fiwj0_512.webp?width=360",
+        "https://images.meesho.com/images/products/887152848/r9w8t_512.webp?width=360",
+        "https://images.meesho.com/images/products/467990153/zhbwm_512.webp?width=360",
+        "https://images.meesho.com/images/products/971124192/a5snd_512.webp?width=360",
+        "https://images.meesho.com/images/products/1041274832/ehwjf_512.webp?width=360",
+        "https://images.meesho.com/images/products/849448839/pns4y_512.webp?width=360",
+        "https://images.meesho.com/images/products/1038697271/clcz1_512.webp?width=360",
+        "https://images.meesho.com/images/products/607840724/cctcu_512.webp?width=360",
+        "https://images.meesho.com/images/products/1151513102/yzl36_512.webp?width=360",
+        "https://images.meesho.com/images/products/406520937/hut7a_512.webp?width=360",
+        "https://images.meesho.com/images/products/1153424808/sk1ee_512.webp?width=360",
+        "https://images.meesho.com/images/products/611858501/nypnx_512.webp?width=360",
+        "https://images.meesho.com/images/products/1057038435/b9d3e_512.webp?width=360",
+        "https://images.meesho.com/images/products/327146718/qq50u_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
