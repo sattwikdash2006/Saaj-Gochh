@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796268924986,
+  "updatedAt": 1796269683958,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12418,6 +12418,46 @@
       ],
       "storyCreatedAt": 0,
       "storyExpiresAt": 0
+    },
+    {
+      "id": "item-6vnha8",
+      "title": "Set Of 3 Wall Painting For Living Room Home Décor Gift Item Etc",
+      "price": 251,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "Set Of 3 Wall Painting For Living Room Home Décor Gift Item Etc",
+      "images": [
+        "https://images.meesho.com/images/products/415960640/yvwfo_512.avif?width=512",
+        "https://images.meesho.com/images/products/415960640/asybl_512.avif?width=512",
+        "https://images.meesho.com/images/products/415960640/57imv_512.avif?width=512",
+        "https://images.meesho.com/images/products/415960640/cipts_512.avif?width=512",
+        "https://images.meesho.com/images/products/415960640/yvwfo_128.avif?width=128",
+        "https://images.meesho.com/images/products/452467029/pamb6_512.avif?width=360",
+        "https://images.meesho.com/images/products/649778717/5ohff_512.avif?width=360",
+        "https://images.meesho.com/images/products/596234690/vrlna_512.webp?width=360",
+        "https://images.meesho.com/images/products/980266975/5bknp_512.webp?width=360",
+        "https://images.meesho.com/images/products/725922962/878kz_512.webp?width=360",
+        "https://images.meesho.com/images/products/632169864/mn1ok_512.webp?width=360",
+        "https://images.meesho.com/images/products/1055174465/96yuu_512.webp?width=360",
+        "https://images.meesho.com/images/products/569859247/ednpa_512.webp?width=360",
+        "https://images.meesho.com/images/products/979823557/awecy_512.webp?width=360",
+        "https://images.meesho.com/images/products/536672775/em89p_512.webp?width=360",
+        "https://images.meesho.com/images/products/1113940391/qbhf9_512.webp?width=360",
+        "https://images.meesho.com/images/products/849448839/pns4y_512.webp?width=360",
+        "https://images.meesho.com/images/products/575461905/qtvpj_512.webp?width=360",
+        "https://images.meesho.com/images/products/415960719/dfaaj_512.webp?width=360",
+        "https://images.meesho.com/images/products/1135328637/thctz_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
