@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796268171064,
+  "updatedAt": 1796268234606,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12308,6 +12308,46 @@
       ],
       "storyCreatedAt": 0,
       "storyExpiresAt": 0
+    },
+    {
+      "id": "item-hy6a4w",
+      "title": "wall hanging Beautifull girl and kitty wall decor item",
+      "price": 224,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Home Decor",
+      "description": "wall hanging Beautifull girl and kitty wall decor item",
+      "images": [
+        "https://images.meesho.com/images/products/1085325008/3cvif_512.avif?width=512",
+        "https://images.meesho.com/images/products/1085325008/5ojeb_512.avif?width=512",
+        "https://images.meesho.com/images/products/1085325008/3cvif_128.avif?width=128",
+        "https://images.meesho.com/images/products/632169864/mn1ok_512.avif?width=360",
+        "https://images.meesho.com/images/products/959798160/t52ce_512.avif?width=360",
+        "https://images.meesho.com/images/products/607840724/cctcu_512.avif?width=360",
+        "https://images.meesho.com/images/products/1037584588/qvqqa_512.webp?width=360",
+        "https://images.meesho.com/images/products/1061030708/m1e8h_512.webp?width=360",
+        "https://images.meesho.com/images/products/971124192/a5snd_512.avif?width=360",
+        "https://images.meesho.com/images/products/1057990465/0uni2_512.webp?width=360",
+        "https://images.meesho.com/images/products/1170025063/89fbd_512.webp?width=360",
+        "https://images.meesho.com/images/products/1095599715/vatpr_512.webp?width=360",
+        "https://images.meesho.com/images/products/849448839/pns4y_512.avif?width=360",
+        "https://images.meesho.com/images/products/1128688766/gykj8_512.webp?width=360",
+        "https://images.meesho.com/images/products/406520937/hut7a_512.avif?width=360",
+        "https://images.meesho.com/images/products/327146718/qq50u_512.avif?width=360",
+        "https://images.meesho.com/images/products/1095604659/k57qv_512.webp?width=360",
+        "https://images.meesho.com/images/products/1041271885/pt2zn_512.webp?width=360",
+        "https://images.meesho.com/images/products/1154186754/fiwj0_512.avif?width=360",
+        "https://images.meesho.com/images/products/1172690485/uqgxl_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
