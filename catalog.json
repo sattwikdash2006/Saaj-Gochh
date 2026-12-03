@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796268035703,
+  "updatedAt": 1796268171064,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12193,9 +12193,14 @@
         "https://images.meesho.com/images/products/1118253389/tw9mu_512.webp?width=360",
         "https://images.meesho.com/images/products/1128688766/gykj8_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12241,9 +12246,9 @@
       "title": "AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift",
       "price": 274,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Premium Quality",
       "category": "Home Decor",
-      "description": "AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift",
+      "description": "AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift\nName: AK DECOR Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift\nMaterial: Wooden\nIdeal For: All Purpose\nType: Festive Toran\nProduct Length: 7.5 cm\nProduct Height: 8.5 cm\nProduct Breadth: 1.5 cm\nNet Quantity (N): 1\nAk Decor Wall Decor & Wall hanging Wooden Wall Art Peace Room Wall Hanging Wooden Wall Decor, Line Drawing Sculpture Art Gift\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1037584588/qvqqa_512.avif?width=512",
         "https://images.meesho.com/images/products/1037584588/myvl1_512.avif?width=512",
@@ -12266,15 +12271,43 @@
         "https://images.meesho.com/images/products/1057038435/b9d3e_512.webp?width=360",
         "https://images.meesho.com/images/products/327146718/qq50u_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Wooden",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "All Purpose",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Type",
+          "detail": "Festive Toran",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 7.5 cm × Height: 8.5 cm × Breadth: 1.5 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ],
+      "storyCreatedAt": 0,
+      "storyExpiresAt": 0
     }
   ]
 }
