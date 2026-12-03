@@ -29859,6 +29859,9 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		const finalSpecs = cleanedSpecs.length > 0 ? cleanedSpecs : generateLocalFeatureSummary(cleanDesc, cleanTitle).rows;
 		const finalVariantMap = variantColors.length > 0 ? normalizeVariantMap({ colors: variantColors }) : void 0;
 		const productId = editingProduct ? editingProduct.id : "item-" + Date.now();
+		// Stamp first-time publications at the form submit point as well as in App,
+		// so the story metadata travels with the product through every save path.
+		const storyPublishedAt = editingProduct ? 0 : Date.now();
 		let finalVideoUrl = videoUrl;
 		if (videoFile) {
 			const gh = getStoredGitHubConfig();
@@ -29902,7 +29905,11 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 				whatsappNumber: normWa || void 0,
 				affiliateLink: cleanAff || void 0,
 				featureSummary: finalSpecs,
-				variantMap: finalVariantMap || void 0
+				variantMap: finalVariantMap || void 0,
+				...(!editingProduct ? {
+					storyCreatedAt: storyPublishedAt,
+					storyExpiresAt: storyPublishedAt + 24 * 60 * 60 * 1000
+				} : {})
 			}, Boolean(editingProduct));
 			if (saved === false) return;
 			if (!editingProduct) resetFormFields();
@@ -32182,17 +32189,26 @@ function App() {
 					showToast("Admin Console locked.");
 				},
 				onSaveProduct: async (product, isEdit) => {
+					// Determine whether this is a genuinely new item by its ID, not only by
+					// the editor's mode flag. This guarantees every newly published product
+					// receives a 24-hour story, including category/import publish flows.
+					const existingIndex = products.findIndex((p) => String(p.id) === String(product.id));
 					let next;
-					if (isEdit) {
-						const existing = products.find((p) => p.id === product.id);
-						const storyData = existing ? { storyCreatedAt: existing.storyCreatedAt || 0, storyExpiresAt: existing.storyExpiresAt || 0 } : {};
-						next = products.map((p) => p.id === product.id ? { ...product, ...storyData } : p);
+					if (existingIndex >= 0) {
+						const existing = products[existingIndex];
+						const storyCreatedAt = Math.max(0, Number(existing.storyCreatedAt) || 0);
+						const storyExpiresAt = Math.max(0, Number(existing.storyExpiresAt) || (storyCreatedAt ? storyCreatedAt + 24 * 60 * 60 * 1000 : 0));
+						next = products.map((p) => String(p.id) === String(product.id) ? { ...product, storyCreatedAt, storyExpiresAt } : p);
 					} else {
 						const publishedAt = Date.now();
-						const storyProduct = { ...product, storyCreatedAt: publishedAt, storyExpiresAt: publishedAt + 24 * 60 * 60 * 1000 };
+						const storyProduct = {
+							...product,
+							storyCreatedAt: publishedAt,
+							storyExpiresAt: publishedAt + 24 * 60 * 60 * 1000
+						};
 						next = [storyProduct, ...products];
 					}
-					return await saveAndSyncProducts(next, isEdit ? "Product updated!" : "New product published! It will appear in New Stories for 24 hours.");
+					return await saveAndSyncProducts(next, existingIndex >= 0 ? "Product updated!" : "New product published! It is now live in New Stories for 24 hours.");
 				},
 				onToggleStock: (id) => {
 					const next = products.map((p) => p.id === id ? {
