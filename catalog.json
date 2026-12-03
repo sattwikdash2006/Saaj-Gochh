@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796269793840,
+  "updatedAt": 1796302836508,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12094,6 +12094,46 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-hwztrh",
+      "title": "BUDDHA STATUE",
+      "price": 261,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Home Decor",
+      "description": "BUDDHA STATUE",
+      "images": [
+        "https://images.meesho.com/images/products/1083344237/vwhon_512.avif?width=512",
+        "https://images.meesho.com/images/products/1083344237/vwhon_128.avif?width=128",
+        "https://images.meesho.com/images/products/524598030/zmiu4_512.avif?width=360",
+        "https://images.meesho.com/images/products/87492690/iug4h_512.avif?width=360",
+        "https://images.meesho.com/images/products/1169517424/empze_512.webp?width=360",
+        "https://images.meesho.com/images/products/650522020/yn5wl_512.webp?width=360",
+        "https://images.meesho.com/images/products/1083257477/frm6t_512.webp?width=360",
+        "https://images.meesho.com/images/products/87478244/u4twi_512.webp?width=360",
+        "https://images.meesho.com/images/products/1158410099/uo2ed_512.webp?width=360",
+        "https://images.meesho.com/images/products/79663512/qs2tc_512.webp?width=360",
+        "https://images.meesho.com/images/products/1085420342/rfnk5_512.webp?width=360",
+        "https://images.meesho.com/images/products/1179669607/9mord_512.webp?width=360",
+        "https://images.meesho.com/images/products/1158186723/wuewm_512.webp?width=360",
+        "https://images.meesho.com/images/products/262323912/3rln7_512.webp?width=360",
+        "https://images.meesho.com/images/products/381317437/qgumw_512.webp?width=360",
+        "https://images.meesho.com/images/products/974989263/i5fai_512.webp?width=360",
+        "https://images.meesho.com/images/products/1152289818/szwtr_512.webp?width=360",
+        "https://images.meesho.com/images/products/1159005826/5u9la_512.webp?width=360",
+        "https://images.meesho.com/images/products/647039959/zxnfn_512.webp?width=360",
+        "https://images.meesho.com/images/products/533401170/wru59_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
