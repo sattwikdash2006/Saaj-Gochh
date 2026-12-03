@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796302836508,
+  "updatedAt": 1796302933951,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12054,9 +12054,14 @@
         "https://images.meesho.com/images/products/415960719/dfaaj_512.webp?width=360",
         "https://images.meesho.com/images/products/1135328637/thctz_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12102,7 +12107,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Home Decor",
-      "description": "BUDDHA STATUE",
+      "description": "BUDDHA STATUE \nName: BUDDHA STATUE \nMaterial: Resin\nType: Others\nNet Quantity (N): 1\nProduct Length: 5 Inch\nProduct Height: 8 Inch\nProduct Breadth: 3 Inch\nNew trending head buddha statue.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1083344237/vwhon_512.avif?width=512",
         "https://images.meesho.com/images/products/1083344237/vwhon_128.avif?width=128",
@@ -12125,15 +12130,41 @@
         "https://images.meesho.com/images/products/647039959/zxnfn_512.webp?width=360",
         "https://images.meesho.com/images/products/533401170/wru59_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Others",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 5 Inch × Height: 8 Inch × Breadth: 3 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "New trending head buddha statue",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
