@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796303173126,
+  "updatedAt": 1796303274641,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12201,9 +12201,14 @@
         "https://images.meesho.com/images/products/743761865/jxzlh_512.webp?width=360",
         "https://images.meesho.com/images/products/1172351584/xk4y8_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12249,7 +12254,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Home Decor",
-      "description": "Flying Vintagious Sculpture Eaggle Feng Shui Decorative ||| Home Office Showpiece, Figurine, Wooden Base , Tableware|| (Pack of 1)",
+      "description": "Material: Aluminium\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 10 cm\nProduct Height: 24 cm\nProduct Breadth: 10 cm\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1078638851/d2g98_512.avif?width=512",
         "https://images.meesho.com/images/products/1078638851/hf5rt_512.avif?width=512",
@@ -12272,15 +12277,36 @@
         "https://images.meesho.com/images/products/774846738/ypnlv_512.webp?width=360",
         "https://images.meesho.com/images/products/1066770996/a4l87_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Aluminium",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 10 cm × Height: 24 cm × Breadth: 10 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ]
     }
   ]
 }
