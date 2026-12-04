@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796392882016,
+  "updatedAt": 1796393007248,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12607,9 +12607,14 @@
         "https://images.meesho.com/images/products/1158410099/uo2ed_512.webp?width=360",
         "https://images.meesho.com/images/products/41722886/dyziw_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12655,7 +12660,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Others",
-      "description": "Water fountain  follow fast",
+      "description": "Water fountain  follow fast\nName: Water fountain  follow fast\nMaterial: Resin\nType: Indoor Water Fountain\nColor: Gray\nProduct Length: 20 cm\nProduct Height: 26 cm\nProduct Breadth: 17 cm\nNet Quantity (N): 1\nTransform your living space into a peaceful retreat with this  Decorative Tabletop Water Fountain. Designed with a modern stone-inspired finish and cascading water bowls, this fountain creates a soothing water flow that brings relaxation and tranquility to any room. The compact design makes it perfect for home décor, office desks, meditation spaces, living rooms, bedrooms, and reception areas. The gentle sound of flowing water helps reduce stress while enhancing the ambiance of your surroundings. Crafted from high-quality, durable material, this fountain combines beauty and functionality, making it  ideal gift for family.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1166792148/cagjy_512.avif?width=512",
         "https://images.meesho.com/images/products/1166792148/cagjy_128.avif?width=128",
@@ -12678,15 +12683,51 @@
         "https://images.meesho.com/images/products/1174900688/skjbr_512.webp?width=360",
         "https://images.meesho.com/images/products/1157326528/wxdqc_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Indoor Water Fountain",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Color",
+          "detail": "Gray",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 20 cm × Height: 26 cm × Breadth: 17 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Home décor",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Water fountain follow fast",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
