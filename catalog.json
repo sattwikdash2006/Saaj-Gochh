@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796399764350,
+  "updatedAt": 1796399894030,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12764,9 +12764,14 @@
         "https://images.meesho.com/images/products/1098499583/xc3nb_512.webp?width=360",
         "https://images.meesho.com/images/products/721868069/jbrj1_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12815,9 +12820,9 @@
       "title": "Golden 4-Tier Cascading Water Fountain | Premium Tabletop Indoor Waterfall for Home, Office & Living Room Décor pooja room decor, luxury home decor, decorative water feature, fountain for office, gift fountain, ornamental fountain, cascading water",
       "price": 1260,
       "priceDetails": [],
-      "specialTag": "",
-      "category": "Western Wear",
-      "description": "Golden 4-Tier Cascading Water Fountain | Premium Tabletop Indoor Waterfall for Home, Office & Living Room Décor pooja room decor, luxury home decor, decorative water feature, fountain for office, gift fountain, ornamental fountain, cascading water",
+      "specialTag": "New Arrival",
+      "category": "Home Decor",
+      "description": "Golden 4-Tier Cascading Water Fountain | Premium Tabletop Indoor Waterfall for Home, Office & Living Room Décor pooja room decor, luxury home decor, decorative water feature, fountain for office, gift fountain, ornamental fountain, cascading water\nName: Golden 4-Tier Cascading Water Fountain | Premium Tabletop Indoor Waterfall for Home, Office & Living Room Décor pooja room decor, luxury home decor, decorative water feature, fountain for office, gift fountain, ornamental fountain, cascading water\nMaterial: Poly Resin\nType: Indoor Water Fountain\nColor: Brown\nProduct Length: 6 Inch\nProduct Height: 11 Inch\nProduct Breadth: 4.5 Inch\nNet Quantity (N): 1\noffices, meditation spaces, and pooja areas. The warm golden finish creates a premium look while the continuous flowing-water design provides a relaxing ambience.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1085301195/9rhaa_512.avif?width=512",
         "https://images.meesho.com/images/products/1085301195/h6rde_512.avif?width=512",
@@ -12840,15 +12845,46 @@
         "https://images.meesho.com/images/products/463303963/xzizm_512.webp?width=360",
         "https://images.meesho.com/images/products/1169799633/kl5uy_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Poly Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Indoor Water Fountain",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Color",
+          "detail": "Brown",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 6 Inch × Height: 11 Inch × Breadth: 4.5 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "offices, meditation spaces, and pooja areas",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
