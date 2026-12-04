@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796303785539,
+  "updatedAt": 1796355701483,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -11588,9 +11588,14 @@
         "https://images.meesho.com/images/products/1117920007/codj1_512.avif?width=360",
         "https://images.meesho.com/images/products/1176476966/0n9eg_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12417,7 +12422,13 @@
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material / Craft",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        }
+      ]
     }
   ]
 }
