@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796392648713,
+  "updatedAt": 1796392787894,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12536,9 +12536,14 @@
         "https://images.meesho.com/images/products/415967651/cyeam_512.avif?width=360",
         "https://images.meesho.com/images/products/1172712647/kayie_512.avif?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12577,9 +12582,9 @@
       "title": "ARTBLITZ  Smoke Backflow Incense Burner with 10 Smoke Backflow Incense Cone for Home Decor, Gift & Puja. Statue | Incense Holder Home Decorative Showpiece Figurine",
       "price": 294,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Premium Quality",
       "category": "Home Decor",
-      "description": "ARTBLITZ  Smoke Backflow Incense Burner with 10 Smoke Backflow Incense Cone for Home Decor, Gift & Puja. Statue | Incense Holder Home Decorative Showpiece Figurine",
+      "description": "ARTBLITZ  Smoke Backflow Incense Burner with 10 Smoke Backflow Incense Cone for Home Decor, Gift & Puja. Statue | Incense Holder Home Decorative Showpiece Figurine\nName: ARTBLITZ  Smoke Backflow Incense Burner with 10 Smoke Backflow Incense Cone for Home Decor, Gift & Puja. Statue | Incense Holder Home Decorative Showpiece Figurine\nMaterial: Resin\nType: Figurines\nNet Quantity (N): 1\nProduct Length: 10 cm\nProduct Height: 10 cm\nProduct Breadth: 7 cm\nThis beautiful lord ganesha idols for home decor incense burner is beautifully handcrafted which is ideal for burning incense while providing a decorative accent to any space.  Incense burner creates  illusion of a Smokey Waterfall.  Simply place  incense cone at the top of the waterfall in the space provided.  Cone incense has special properties, so the smoke starts to flow in reverse direction that is from top to bottom and creates a beautiful smoke waterfall.  This Incense burner comes with 10 backflow incense cones. Gift this unique and spiritual Backflow incense holder to your friends, Family Member, Teacher, Colleague, Staff on His/Her Birthday, any occasion like Diwali, New year, Christmas, House warming Party, Grahpravesh.God Idols / Murti / Figurines / Idol Is Best Gift for Home, Marriage Anniversary, Parents, Mother's day, Father's Day. Wedding Gift, Birthday, House Warming, Office / Shop Inauguration, Festive Occasions Like Diwali, Rakhi, Grah Pravesh and Corporate Gifts.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/471820807/zsuqf_512.avif?width=512",
         "https://images.meesho.com/images/products/471820807/mlfwv_512.avif?width=512",
@@ -12602,15 +12607,46 @@
         "https://images.meesho.com/images/products/1158410099/uo2ed_512.webp?width=360",
         "https://images.meesho.com/images/products/41722886/dyziw_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Figurines",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 10 cm × Height: 10 cm × Breadth: 7 cm",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Burning incense while providing a decorative accent to any space",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "ARTBLITZ Smoke Backflow Incense Burner with 10 Smoke Backflow Incense Cone for Home Decor, Gift & Puja",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
