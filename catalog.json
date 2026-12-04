@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796392787894,
+  "updatedAt": 1796392882016,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12647,6 +12647,46 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-jaoel0",
+      "title": "Water fountain  follow fast",
+      "price": 963,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "Water fountain  follow fast",
+      "images": [
+        "https://images.meesho.com/images/products/1166792148/cagjy_512.avif?width=512",
+        "https://images.meesho.com/images/products/1166792148/cagjy_128.avif?width=128",
+        "https://images.meesho.com/images/products/560037492/indjx_512.avif?width=360",
+        "https://images.meesho.com/images/products/853425290/7b3ae_512.avif?width=360",
+        "https://images.meesho.com/images/products/936917199/qa3c9_512.avif?width=360",
+        "https://images.meesho.com/images/products/1167289817/ywxqf_512.avif?width=360",
+        "https://images.meesho.com/images/products/1027104808/vzimv_512.avif?width=360",
+        "https://images.meesho.com/images/products/1069655201/6qggl_512.avif?width=360",
+        "https://images.meesho.com/images/products/1181250815/ghexu_512.avif?width=360",
+        "https://images.meesho.com/images/products/629931328/ibzsj_512.avif?width=360",
+        "https://images.meesho.com/images/products/698116593/iwkme_512.avif?width=360",
+        "https://images.meesho.com/images/products/1039786927/s87vm_512.avif?width=360",
+        "https://images.meesho.com/images/products/1149930805/mrzvr_512.webp?width=360",
+        "https://images.meesho.com/images/products/1136097356/j5pet_512.webp?width=360",
+        "https://images.meesho.com/images/products/750637906/qp5f6_512.webp?width=360",
+        "https://images.meesho.com/images/products/1085301412/4nam3_512.webp?width=360",
+        "https://images.meesho.com/images/products/1160437915/9ihpp_512.webp?width=360",
+        "https://images.meesho.com/images/products/1162206498/ekcjx_512.webp?width=360",
+        "https://images.meesho.com/images/products/1174900688/skjbr_512.webp?width=360",
+        "https://images.meesho.com/images/products/1157326528/wxdqc_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
