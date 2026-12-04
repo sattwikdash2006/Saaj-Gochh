@@ -15761,6 +15761,7 @@ var OWNER_PIN = String.fromCharCode(57, 48, 53, 49, 50, 56);
 var STORAGE_KEYS = {
 	PRODUCTS: "saajGochhProducts_v1",
 	WHATSAPP: "saajGochhWhatsApp_v1",
+	WHATSAPP_UPDATED_AT: "saajGochhWhatsAppUpdatedAt_v1",
 	UPDATED_AT: "saajGochhUpdatedAt_v1",
 	GH_REPO: "saajGochhGitHubRepo_v1",
 	GH_TOKEN: "saajGochhGitHubToken_v1",
@@ -16291,7 +16292,7 @@ function readEmbeddedCatalog() {
 		const data = JSON.parse(raw);
 		if (data && typeof data === "object" && Array.isArray(data.products)) return {
 			products: normalizeProductList(data.products),
-			whatsapp: data.whatsapp ? normalizeWhatsAppNumber(data.whatsapp) : void 0,
+			whatsapp: data.whatsapp && /^\d{10,15}$/.test(normalizeWhatsAppNumber(data.whatsapp)) ? normalizeWhatsAppNumber(data.whatsapp) : void 0,
 			updatedAt: Number(data.updatedAt || 0)
 		};
 		return null;
@@ -16309,13 +16310,21 @@ function loadInitialCatalog() {
 	let updatedAt = 0;
 	const savedTs = Number(safeGetItem(STORAGE_KEYS.UPDATED_AT) || "0");
 	if (Number.isFinite(savedTs)) updatedAt = savedTs;
+	let whatsappUpdatedAt = Number(safeGetItem(STORAGE_KEYS.WHATSAPP_UPDATED_AT) || updatedAt || 0);
+	if (!Number.isFinite(whatsappUpdatedAt) || whatsappUpdatedAt < 0) whatsappUpdatedAt = 0;
 	const embedded = readEmbeddedCatalog();
+	if (embedded?.whatsapp && embedded.updatedAt >= whatsappUpdatedAt) {
+		whatsapp = embedded.whatsapp;
+		whatsappUpdatedAt = embedded.updatedAt || Date.now();
+		safeSetItem(STORAGE_KEYS.WHATSAPP, whatsapp);
+		safeSetItem(STORAGE_KEYS.WHATSAPP_UPDATED_AT, String(whatsappUpdatedAt));
+	}
 	const savedRaw = safeGetItem(STORAGE_KEYS.PRODUCTS);
 	if (savedRaw) try {
 		const parsed = JSON.parse(savedRaw);
 		const list = normalizeProductList(parsed);
 		if (embedded && embedded.products && embedded.updatedAt && embedded.updatedAt > updatedAt) {
-			const nextWa = embedded.whatsapp || whatsapp;
+			const nextWa = whatsapp;
 			safeSetItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(embedded.products));
 			safeSetItem(STORAGE_KEYS.WHATSAPP, nextWa);
 			safeSetItem(STORAGE_KEYS.UPDATED_AT, String(embedded.updatedAt));
@@ -16332,7 +16341,7 @@ function loadInitialCatalog() {
 		};
 	} catch {}
 	if (embedded && embedded.products && embedded.products.length > 0) {
-		const nextWa = embedded.whatsapp || whatsapp;
+		const nextWa = whatsapp;
 		const nextTs = embedded.updatedAt || Date.now();
 		safeSetItem(STORAGE_KEYS.PRODUCTS, JSON.stringify(embedded.products));
 		safeSetItem(STORAGE_KEYS.WHATSAPP, nextWa);
@@ -16375,7 +16384,8 @@ function getVariantImages(product, color) {
 function resolveOrderWhatsAppNumber(product, defaultWa) {
 	const prodNum = normalizeWhatsAppNumber(product.whatsappNumber || "");
 	if (/^\d{10,15}$/.test(prodNum)) return prodNum;
-	return normalizeWhatsAppNumber(defaultWa) || "918670234616";
+	const normalizedDefault = normalizeWhatsAppNumber(defaultWa);
+	return /^\d{10,15}$/.test(normalizedDefault) ? normalizedDefault : "918670234616";
 }
 function buildWhatsAppLink(product, defaultWa, selection = {}) {
 	const variantParts = [selection.color ? `Color: ${selection.color}` : "", selection.size ? `Size: ${selection.size}` : ""].filter(Boolean);
@@ -16453,7 +16463,7 @@ async function fetchRemoteCatalog() {
 		if (Array.isArray(data)) return { products: normalizeProductList(data) };
 		if (data && typeof data === "object" && Array.isArray(data.products)) return {
 			products: normalizeProductList(data.products),
-			whatsapp: data.whatsapp ? normalizeWhatsAppNumber(data.whatsapp) : void 0,
+			whatsapp: data.whatsapp && /^\d{10,15}$/.test(normalizeWhatsAppNumber(data.whatsapp)) ? normalizeWhatsAppNumber(data.whatsapp) : void 0,
 			updatedAt: Number(data.updatedAt || 0)
 		};
 		return null;
@@ -16493,7 +16503,9 @@ async function downloadSingleHtmlExport(products, whatsapp) {
 		}
 	} catch {}
 	if (!htmlSource) {
-		if (!Array.from(document.querySelectorAll("script[type=\"module\"]")).find((s) => !s.getAttribute("src") && (s.textContent || "").trim().length > 100)) return false;
+		const hasInlineAppBundle = Boolean(document.getElementById("sg-main-app-bundle"));
+		const hasInlineModule = Array.from(document.querySelectorAll("script[type=\"module\"]")).some((script) => !script.getAttribute("src") && (script.textContent || "").trim().length > 100);
+		if (!hasInlineAppBundle && !hasInlineModule) return false;
 		const clone = document.documentElement.cloneNode(true);
 		const rootEl = clone.querySelector("#root");
 		if (rootEl) rootEl.innerHTML = "";
@@ -31291,14 +31303,24 @@ function App() {
 	}, [recentIds]);
 	(0, import_react.useEffect)(() => {
 		fetchRemoteCatalog().then((remote) => {
-			if (!remote) return;
-			if (remote.products && remote.products.length > 0) {
-				setProducts(remote.products);
-				persistProductsLocally(remote.products, remote.updatedAt || Date.now());
-			}
-			if (remote.whatsapp) {
+			if (!remote || !Array.isArray(remote.products)) return;
+			const localCatalog = loadInitialCatalog();
+			const localUpdatedAt = Number(localCatalog.updatedAt) || 0;
+			const parsedRemoteUpdatedAt = Number(remote.updatedAt);
+			const remoteUpdatedAt = Number.isFinite(parsedRemoteUpdatedAt) && parsedRemoteUpdatedAt > 0
+				? parsedRemoteUpdatedAt
+				: 0;
+			// Never replace a newer local edit with an older or unversioned remote file.
+			if (localUpdatedAt > 0 && (!remoteUpdatedAt || remoteUpdatedAt < localUpdatedAt)) return;
+			const syncUpdatedAt = remoteUpdatedAt || Date.now();
+			// An empty array is a valid catalogue (for example, after deleting all items).
+			setProducts(remote.products);
+			persistProductsLocally(remote.products, syncUpdatedAt);
+			const localWhatsappUpdatedAt = Number(safeGetItem(STORAGE_KEYS.WHATSAPP_UPDATED_AT) || localUpdatedAt || 0) || 0;
+			if (remote.whatsapp && (!localWhatsappUpdatedAt || remoteUpdatedAt >= localWhatsappUpdatedAt)) {
 				setDefaultWhatsapp(remote.whatsapp);
 				safeSetItem(STORAGE_KEYS.WHATSAPP, remote.whatsapp);
+				safeSetItem(STORAGE_KEYS.WHATSAPP_UPDATED_AT, String(syncUpdatedAt));
 			}
 		});
 		const channel = typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("saajgochh_sync_v1") : null;
@@ -31939,8 +31961,10 @@ function App() {
 					showToast("Default WhatsApp locked.");
 				},
 				onSaveWhatsapp: (nextWa) => {
+					const whatsappUpdatedAt = Date.now();
 					setDefaultWhatsapp(nextWa);
 					safeSetItem(STORAGE_KEYS.WHATSAPP, nextWa);
+					safeSetItem(STORAGE_KEYS.WHATSAPP_UPDATED_AT, String(whatsappUpdatedAt));
 					setIsOwnerUnlocked(false);
 					showToast("Default WhatsApp saved & locked!");
 					const gh = getStoredGitHubConfig();
@@ -33915,224 +33939,4 @@ button,a,[role="button"],summary{touch-action:manipulation}
 @supports(padding:max(0px)){.sgc-brand{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}}
 </style>
 
-</body></html><style id="sg-noir-dark-theme">
-/* =====================================================================
-   NOIR THEME — black & dark shades with antique-gold accents + mobile polish
-   ===================================================================== */
-:root{
-  color-scheme:dark;
-  --sg-ivory:#0a0809;--sg-cream:#151011;--sg-ink:#f4ead6;--sg-ink-2:#b9ab94;
-  --sg-line:rgba(214,177,105,.22);
-  --n-bg:#0a0809;--n-1:#120e10;--n-2:#181214;--n-3:#211a1c;--n-4:#2a2124;
-  --n-text:#f4ead6;--n-mute:#b9ab94;--n-faint:#8a7d6b;--n-gold:#d9b872;--n-gold-2:#f1e0b4;
-  --n-edge:rgba(214,177,105,.2);
-  --sg-shadow-sm:0 2px 10px rgba(0,0,0,.45);--sg-shadow-md:0 18px 44px rgba(0,0,0,.55);
-}
-html{background:#0a0809}
-body{color:var(--n-text)!important;background-color:var(--n-bg)!important;
-  background-image:radial-gradient(1000px 520px at 10% -8%,rgba(182,141,64,.16),transparent 62%),radial-gradient(900px 520px at 100% 14%,rgba(125,26,54,.22),transparent 60%),
-  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .75 0 0 0 0 .5 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")!important;
-  -webkit-tap-highlight-color:rgba(214,177,105,.18);overflow-x:hidden}
-::selection{background:var(--n-gold);color:#1a0a10}
-
-/* ---- Tailwind utility remap (covers storefront, modals, admin) ---- */
-.bg-white,.bg-zinc-50,.bg-white\/95,.bg-white\/90,.bg-white\/80{background-color:var(--n-2)!important}
-.bg-\[\#F8F8F7\],.bg-\[\#FAF5EB\]\/50,.bg-\[\#FFF8E9\],.bg-\[\#F4F4F5\],.bg-zinc-100,.bg-zinc-50\/50{background-color:var(--n-3)!important}
-.hover\:bg-zinc-100:hover,.hover\:bg-zinc-50:hover,.hover\:bg-\[\#F8F8F7\]:hover,.hover\:bg-\[\#FAF5EB\]:hover{background-color:var(--n-4)!important}
-.text-zinc-950,.text-zinc-900,.text-zinc-800,.text-black{color:var(--n-text)!important}
-.text-zinc-700,.text-zinc-600{color:var(--n-mute)!important}
-.text-zinc-500,.text-zinc-400,.text-zinc-300{color:var(--n-faint)!important}
-.hover\:text-zinc-900:hover{color:var(--n-gold-2)!important}
-.border-zinc-100,.border-zinc-200,.border-zinc-300,.divide-zinc-100>*,.divide-zinc-200>*{border-color:var(--n-edge)!important}
-.bg-zinc-900,.bg-zinc-950{background-color:#050304!important;color:var(--n-gold-2)!important}
-.bg-zinc-900.text-white,.bg-zinc-950.text-white{color:var(--n-gold-2)!important;box-shadow:inset 0 0 0 1px rgba(214,177,105,.35)}
-.text-\[\#9A742E\]{color:var(--n-gold)!important}
-.shadow-sm,.shadow,.shadow-md,.shadow-lg,.shadow-xl,.shadow-2xl{--tw-shadow-color:rgba(0,0,0,.6)}
-input,select,textarea{background-color:var(--n-3)!important;color:var(--n-text)!important;border-color:var(--n-edge)!important}
-input::placeholder,textarea::placeholder{color:var(--n-faint)!important;opacity:1}
-select option{background:#181214;color:#f4ead6}
-hr{border-color:var(--n-edge)}
-table,th,td{border-color:var(--n-edge)!important}
-
-/* ---- Header & nav ---- */
-#root header.sticky{background:linear-gradient(180deg,rgba(14,10,12,.94),rgba(10,8,9,.84))!important;box-shadow:0 1px 0 rgba(214,177,105,.2),0 14px 34px rgba(0,0,0,.6)}
-#root header.sticky a img{box-shadow:0 4px 18px rgba(214,177,105,.3),inset 0 0 0 2px #fff8e9}
-#root header.sticky a .font-serif-display{background:linear-gradient(100deg,#fff4d6,#e9cf94 55%,#c9a257);-webkit-background-clip:text;background-clip:text;color:transparent!important}
-#root header.sticky a span.text-zinc-500{color:var(--n-gold)!important}
-#root header.sticky input{background:linear-gradient(180deg,#1a1315,#130e10)!important;color:var(--n-text)!important;border-color:rgba(214,177,105,.3)!important;box-shadow:inset 0 2px 8px rgba(0,0,0,.5)}
-#root header.sticky input:focus{background:#1d1517!important;box-shadow:0 0 0 4px rgba(214,177,105,.16),0 12px 30px rgba(0,0,0,.5)!important}
-#root header.sticky button[aria-label="Open Saved Items"]{background:linear-gradient(180deg,#1d1517,#140f11)!important;color:var(--n-gold-2)!important;border-color:rgba(214,177,105,.4)!important}
-#root header.sticky button[aria-label="Open Saved Items"]:hover{background:linear-gradient(180deg,#261c1f,#1a1315)!important;box-shadow:0 10px 26px rgba(0,0,0,.6)!important}
-#root header.sticky button[aria-label="Open Saved Items"] svg{color:var(--n-gold)}
-#root nav[aria-label="Quick Categories"]{background:rgba(14,10,12,.7)!important;border-bottom:1px solid rgba(214,177,105,.14)!important}
-#root nav[aria-label="Quick Categories"] button{background:rgba(255,255,255,.04)!important;color:var(--n-mute)!important;border-color:rgba(214,177,105,.26)!important}
-#root nav[aria-label="Quick Categories"] button:hover{color:var(--n-gold-2)!important;box-shadow:0 8px 20px rgba(0,0,0,.5)}
-#root nav[aria-label="Quick Categories"] button.bg-zinc-900{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important;border-color:transparent!important;box-shadow:0 8px 22px rgba(182,141,64,.35),inset 0 1px 0 rgba(255,255,255,.5)}
-.lg\:hidden.sticky{background:rgba(12,9,10,.95)!important}
-
-/* ---- Hero & strips ---- */
-section[aria-label="Featured Campaign Showcase"]>div:first-child{box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(214,177,105,.5),0 0 0 7px #0a0809,0 0 0 8px rgba(214,177,105,.28)!important}
-section[aria-label="Featured Campaign Showcase"]>div.bg-\[\#F8F8F7\]{background:linear-gradient(180deg,#171113,#110c0e)!important;border-color:var(--n-edge)!important}
-section[aria-label="Featured Campaign Showcase"] button.w-40{background:#1b1416!important;border-color:var(--n-edge)!important}
-section[aria-label="Featured Campaign Showcase"] button.w-40:hover{box-shadow:0 18px 34px rgba(0,0,0,.65)}
-.sg-video-nav-strip{background:radial-gradient(500px 160px at 0 0,rgba(182,141,64,.2),transparent 70%),linear-gradient(135deg,#1a1315,#120d0f)!important;border-color:var(--n-edge)!important}
-.sg-video-nav-title{color:var(--n-gold-2)!important}
-.sg-video-nav-text{color:var(--n-mute)!important}
-.sg-video-nav-link{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important}
-.sg-video-nav-empty,[class*="sg-video-nav-empty"]{background:rgba(255,255,255,.03)!important;color:var(--n-mute)!important;border-color:var(--n-edge)!important}
-
-/* ---- trust, chips, tools ---- */
-.sg-pro20-trust{background:rgba(255,255,255,.04)!important;border-color:var(--n-edge)!important;color:var(--n-mute)}
-.sg-pro20-trust-item,.sg-pro20-trust-item span{color:var(--n-mute)!important}
-.sg-pro20-trust-icon{color:var(--n-gold)!important;background:rgba(214,177,105,.1)!important}
-.sg-pro20-quickbar-head strong{color:var(--n-gold-2)!important}
-.sg-pro20-quickbar-head span,.sg-pro20-note,.sg-pro20-feature-copy{color:var(--n-faint)!important}
-.sg-pro20-chip,.sg-pro20-mini-btn{background:rgba(255,255,255,.045)!important;color:var(--n-gold-2)!important;border-color:rgba(214,177,105,.32)!important}
-.sg-pro20-chip:hover{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important;border-color:transparent!important;box-shadow:0 12px 26px rgba(0,0,0,.55)}
-.sg-pro20-mini-btn{color:var(--n-text)!important}
-.sg-pro20-mini-btn:hover{background:rgba(214,177,105,.2)!important;color:var(--n-gold-2)!important}
-.sg-pro20-card-action{background:rgba(255,255,255,.04)!important;color:var(--n-mute)!important;border-color:var(--n-edge)!important}
-.sgf-launch-card{background:radial-gradient(600px 260px at 100% 0,rgba(214,177,105,.26),transparent 65%),radial-gradient(500px 300px at 0 100%,rgba(125,26,54,.5),transparent 65%),linear-gradient(135deg,#0d0709,#1c0b12 55%,#2c1019)!important}
-
-/* ---- Explore ---- */
-#explore aside>div{background:rgba(20,15,17,.85)!important;border-color:var(--n-edge)!important}
-#explore aside .bg-\[\#F8F8F7\]{background:linear-gradient(180deg,#221a1c,#181214)!important}
-#explore aside button:hover{background:rgba(255,255,255,.04)!important}
-#explore aside input[type="checkbox"]{accent-color:var(--n-gold);background:#241c1e!important}
-#explore aside .bg-zinc-900{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important}
-#explore aside button.bg-\[\#F8F8F7\]{background:#201819!important;color:var(--n-mute)!important}
-#explore .min-w-0>div.bg-white.border{background:rgba(20,15,17,.85)!important}
-#explore .min-w-0>div.bg-white button.bg-zinc-900{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important;box-shadow:0 8px 20px rgba(0,0,0,.5)}
-#explore article[role="group"]{background:linear-gradient(180deg,#171113,#110c0e)!important;border-color:rgba(214,177,105,.2)!important;box-shadow:0 2px 4px rgba(0,0,0,.4),0 18px 34px -14px rgba(0,0,0,.8)}
-#explore article[role="group"]:hover{box-shadow:0 36px 64px -22px rgba(0,0,0,.95),0 0 0 1px rgba(214,177,105,.45),0 0 40px -10px rgba(214,177,105,.25)!important}
-#explore article[role="group"]>div.relative{background:linear-gradient(135deg,#1d1518,#140e10)!important}
-#explore article[role="group"] h3{color:var(--n-text)!important}
-#explore article[role="group"] h3:hover{color:var(--n-gold-2)!important}
-#explore article[role="group"] .font-mono-num.font-bold{color:var(--n-gold)!important}
-#explore article[role="group"] button[aria-label="Save item"]{background:rgba(10,8,9,.65)!important;color:var(--n-gold-2)!important}
-#explore article[role="group"] button[aria-label="Toggle compare"],
-#explore article[role="group"] button[aria-label="Share item"]{background:#241c1e!important;color:var(--n-gold-2)!important;border-color:rgba(214,177,105,.3)!important}
-#explore article[role="group"] button[aria-label="Toggle compare"]:hover,
-#explore article[role="group"] button[aria-label="Share item"]:hover{background:#34282b!important}
-#explore article[role="group"] a.bg-zinc-900{background:linear-gradient(135deg,#f1e0b4,#d9b872)!important;color:#1a0a10!important}
-
-/* ---- Ajio sections ---- */
-.sg-ajio-sections{background:radial-gradient(700px 300px at 0 0,rgba(182,141,64,.13),transparent 65%),linear-gradient(145deg,#130e10,#0d0a0b 60%,#140f11)!important;border-color:var(--n-edge)!important;box-shadow:0 30px 70px -30px rgba(0,0,0,.9)!important}
-.sg-ajio-section{background:rgba(255,255,255,.03)!important;border-color:var(--n-edge)!important}
-.sg-ajio-section-title{color:var(--n-gold-2)!important}
-.sg-ajio-section-kicker{color:var(--n-gold)!important}
-.sg-ajio-product-count,.sg-ajio-auto-label,.sg-ajio-slider-position{color:var(--n-mute)!important}
-.sg-ajio-banner{background:linear-gradient(115deg,#0c0608 0%,#2a0d17 55%,#5a4219 140%)!important}
-.sg-ajio-product-card,.sg-ajio-product-card-0,.sg-ajio-product-card-2{background:linear-gradient(135deg,#1a1315,#120d0f)!important;border-color:rgba(214,177,105,.26)!important}
-.sg-ajio-product-card-1{background:linear-gradient(135deg,#210b13,#150a0e)!important}
-.sg-ajio-card-title,.sg-ajio-product-card-0 .sg-ajio-card-title,.sg-ajio-product-card-2 .sg-ajio-card-title{color:var(--n-text)!important}
-.sg-ajio-card-description,.sg-ajio-product-card-0 .sg-ajio-card-description,.sg-ajio-product-card-2 .sg-ajio-card-description{color:var(--n-mute)!important}
-.sg-ajio-card-price,.sg-ajio-product-card-0 .sg-ajio-card-price,.sg-ajio-product-card-2 .sg-ajio-card-price{color:var(--n-gold)!important}
-.sg-ajio-card-image-wrap,.sg-ajio-product-card-0 .sg-ajio-card-image-wrap,.sg-ajio-product-card-1 .sg-ajio-card-image-wrap,.sg-ajio-product-card-2 .sg-ajio-card-image-wrap{background:#1a1315!important}
-.sg-ajio-card-cta,.sg-ajio-product-card-1 .sg-ajio-card-cta{background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important}
-.sg-ajio-view-all{color:var(--n-gold-2)!important;border-color:rgba(214,177,105,.45)!important}
-.sg-ajio-view-all:hover:not(:disabled){background:var(--n-gold)!important;color:#1a0a10!important}
-.sg-ajio-slider-nav button{background:#1d1517!important;color:var(--n-gold-2)!important;border-color:var(--n-edge)!important}
-
-/* ---- FAQ & footer ---- */
-#sg-pro20-faq{background:linear-gradient(160deg,#150f11,#0e0a0c)!important;border-color:var(--n-edge)!important}
-#sg-pro20-faq h2{color:var(--n-gold-2)!important}
-.sg-pro20-faq-sub{color:var(--n-mute)!important}
-.sg-pro20-faq-item{background:rgba(255,255,255,.035)!important;border-color:var(--n-edge)!important}
-.sg-pro20-faq-q{color:var(--n-text)!important;background:transparent!important}
-.sg-pro20-faq-a{color:var(--n-mute)!important}
-#root footer{background:radial-gradient(700px 260px at 50% 0,rgba(214,177,105,.16),transparent 70%),linear-gradient(180deg,#0c0709,#030203)!important}
-
-/* ---- Dock ---- */
-.sg-pro20-dock-top{background:linear-gradient(135deg,#1b1315,#0c0809)!important;color:var(--n-gold-2)!important}
-.sg-pro20-dock-menu{background:rgba(18,13,15,.96)!important;border-color:var(--n-edge)!important}
-.sg-pro20-dock-menu-item{color:var(--n-text)!important}
-.sg-pro20-dock-menu-item:hover{background:rgba(214,177,105,.16)!important;color:var(--n-gold-2)!important}
-
-/* ---- Modals / drawers / injected overlays ---- */
-[role="dialog"],[role="dialog"] *{border-color:var(--n-edge)}
-[role="dialog"]{background:#141012!important;color:var(--n-text)}
-.fixed.inset-0[class*="bg-zinc-950"],.fixed.inset-0[class*="bg-black"],.fixed.inset-0[class*="bg-zinc-900"]{background-color:rgba(0,0,0,.72)!important}
-[class*="sg-"] [class*="skeleton"]{background:#1d1517!important}
-img{color-scheme:light}
-
-
-/* ---- generic arbitrary-colour utilities ---- */
-[class*="bg-[#F8F8F7]"],[class*="bg-[#F4F4F5]"],[class*="bg-[#FAF5EB]"],[class*="bg-[#FFF8E9]"]{background-color:var(--n-3)!important}
-[class*="bg-white"]:not(.bg-white\/0){background-color:var(--n-2)!important}
-button.bg-white.text-zinc-900{color:var(--n-text)!important}
-[class*="hover:bg-[#FAF5EB]"]:hover{background-color:var(--n-4)!important}
-.bg-\[\#15803D\]{background-color:#15803D!important}.bg-\[\#15803D\]{color:#fff!important}
-/* ---- Smart Finder modal ---- */
-#sgf-modal{background:rgba(0,0,0,.78)!important}
-#sgf-modal .sgf-dialog{background:#110d0f!important;border-color:var(--n-edge)!important;color:var(--n-text)!important;box-shadow:0 30px 120px rgba(0,0,0,.8)!important}
-.sgf-head{background:rgba(17,13,15,.96)!important;border-bottom-color:var(--n-edge)!important}
-.sgf-head h2,.sgf-head h3{color:var(--n-gold-2)!important}
-.sgf-head p,.sgf-desc,.sgf-sub{color:var(--n-mute)!important}
-.sgf-close,.sg-pro20-close{background:#241c1e!important;color:var(--n-gold-2)!important;border-color:var(--n-edge)!important}
-.sgf-search-wrap input{background:#1a1315!important;color:var(--n-text)!important;border-color:rgba(214,177,105,.35)!important}
-.sgf-tool-btn,.sgf-budget,.sgf-history-chip,.sgf-sort{background:#1a1315!important;color:var(--n-gold-2)!important;border-color:var(--n-edge)!important}
-.sgf-tool-btn:hover{background:#261c1f!important;border-color:var(--n-gold)!important}
-.sgf-budget:hover,.sgf-budget.active{background:linear-gradient(135deg,#f1e0b4,#d9b872)!important;color:#1a0a10!important}
-.sgf-filter-grid{background:#17110f!important;border-color:var(--n-edge)!important}
-.sgf-filter input,.sgf-filter select{background:#211a1c!important;color:var(--n-text)!important;border-color:var(--n-edge)!important}
-.sgf-filter label,.sgf-filter span{color:var(--n-mute)!important}
-.sgf-result-card{background:#17110f!important;border-color:var(--n-edge)!important}
-.sgf-result-card:hover{border-color:var(--n-gold)!important;box-shadow:0 20px 40px rgba(0,0,0,.6)!important}
-.sgf-result-image{background:#211a1c!important}
-.sgf-result-card h3,.sgf-result-card h4,.sgf-result-card a,.sgf-result-card strong{color:var(--n-text)!important}
-.sgf-result-card [class*="price"]{color:var(--n-gold)!important}
-.sgf-result-actions button{background:#211a1c!important;color:var(--n-gold-2)!important;border-color:var(--n-edge)!important}
-.sgf-result-actions button:first-child{background:linear-gradient(135deg,#f1e0b4,#d9b872)!important;color:#1a0a10!important}
-.sgf-empty{background:#17110f!important;border-color:var(--n-edge)!important;color:var(--n-mute)!important}
-#sgf-modal label,#sgf-modal p,#sgf-modal small,#sgf-modal span{color:inherit}
-#sgf-modal [class*="kicker"],#sgf-modal h4{color:var(--n-gold)!important}
-/* ---- Pro20 modal / toast ---- */
-.sg-pro20-modal-backdrop{background:rgba(0,0,0,.75)!important}
-.sg-pro20-modal{background:#130e10!important;border-color:var(--n-edge)!important;color:var(--n-text)!important;box-shadow:0 30px 100px rgba(0,0,0,.8)!important}
-.sg-pro20-modal-head h3{color:var(--n-gold-2)!important}
-.sg-pro20-modal-head p{color:var(--n-mute)!important}
-.sg-pro20-modal label,.sg-pro20-modal span,.sg-pro20-modal p,.sg-pro20-modal li{color:var(--n-mute)}
-.sg-pro20-modal input,.sg-pro20-modal select,.sg-pro20-modal textarea{background:#211a1c!important;color:var(--n-text)!important;border-color:var(--n-edge)!important}
-.sg-pro20-modal button:not(.sg-pro20-close){background:linear-gradient(135deg,#f1e0b4,#d9b872 55%,#b68d40)!important;color:#1a0a10!important;border-color:transparent!important}
-.sg-pro20-modal button:not(.sg-pro20-close):hover{filter:brightness(1.08)}
-.sg-pro20-toast{background:#1b1315!important;color:var(--n-gold-2)!important;border-color:var(--n-gold)!important}
-/* ---- product detail table ---- */
-[role="dialog"] th{background:var(--n-3)!important;color:var(--n-mute)!important}
-[role="dialog"] td{color:var(--n-text)!important}
-[role="dialog"] .rounded-\[4px\].border{background:transparent}
-
-/* ================= MOBILE BROWSER FRIENDLINESS ================= */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior-y:none}
-body{min-height:100vh;min-height:100dvh;overscroll-behavior-y:none}
-img,svg,video{max-width:100%}
-button,a,[role="button"],summary{touch-action:manipulation}
-.no-scrollbar,.sg-pro20-chiprail,.sg-video-nav-rail{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
-@media(max-width:1023px){
-  #root header.sticky{padding-top:env(safe-area-inset-top)}
-  #root header.sticky input{font-size:16px!important}
-  #root nav[aria-label="Quick Categories"] button{min-height:40px}
-  #explore article[role="group"] button[aria-label="Toggle compare"],
-  #explore article[role="group"] button[aria-label="Share item"]{width:38px!important;height:38px!important}
-  #explore article[role="group"] button[aria-label="Save item"]{width:40px!important;height:40px!important}
-  #explore article[role="group"] a.bg-\[\#15803D\],#explore article[role="group"] a.bg-zinc-900{min-height:44px}
-  .sg-pro20-chip,.sg-pro20-mini-btn,.sg-pro20-faq-q{min-height:44px}
-  .sg-ajio-card-cta{min-height:40px!important;font-size:9px!important}
-}
-@media(max-width:640px){
-  input,select,textarea{font-size:16px!important}
-  #root{overflow-x:clip}
-  #sg-pro20-dock{right:max(10px,env(safe-area-inset-right))!important;bottom:max(10px,env(safe-area-inset-bottom))!important}
-  .sg-pro20-dock-btn{min-height:44px!important}
-  #explore{padding-bottom:96px!important}
-  #root footer{padding-bottom:calc(44px + env(safe-area-inset-bottom))!important}
-  .sg-pro20-quickbar,#sg-pro20-feature-strip,.sg-pro20-trust{margin-left:12px!important;margin-right:12px!important}
-  [role="dialog"]{max-height:calc(100dvh - 24px)!important}
-  #sgf-modal section{border-radius:22px 22px 0 0!important;max-height:100dvh}
-  .sgc-skip{bottom:calc(16px + env(safe-area-inset-bottom))}
-}
-.sgc-root{height:100vh;height:100dvh}
-.sgc-panel,.sgc-brand{min-height:100%}
-@supports(padding:max(0px)){.sgc-brand{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}}
-</style>
-
+</body></html>
