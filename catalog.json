@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796392088849,
+  "updatedAt": 1796392231974,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12435,9 +12435,9 @@
       "title": "Decor Bazar Elegant Table Top Indoor Outdoor Water Fountain of Buddha with Led Lights for Living Room, Table Decor, Bedroom, Office/Home Decoration Multicolour, Resin",
       "price": 974,
       "priceDetails": [],
-      "specialTag": "",
-      "category": "Western Wear",
-      "description": "Decor Bazar Elegant Table Top Indoor Outdoor Water Fountain of Buddha with Led Lights for Living Room, Table Decor, Bedroom, Office/Home Decoration Multicolour, Resin",
+      "specialTag": "Premium Quality",
+      "category": "Home Decor",
+      "description": "Decor Bazar Elegant Table Top Indoor Outdoor Water Fountain of Buddha with Led Lights for Living Room, Table Decor, Bedroom, Office/Home Decoration Multicolour, Resin \nName: Decor Bazar Elegant Table Top Indoor Outdoor Water Fountain of Buddha with Led Lights for Living Room, Table Decor, Bedroom, Office/Home Decoration Multicolour, Resin \nMaterial: Resin\nType: Indoor Water Fountain\nColor: Multi\nProduct Length: 0.5 Ft\nProduct Height: 0.5 Ft\nProduct Breadth: 0.5 Ft\nNet Quantity (N): 1\nSerene Buddha Design: The tabletop water fountain features a beautifully crafted Buddha figure in a meditative pose, creating a sense of tranquility and inner peace. High-Quality Construction: Made from durable materials, this water fountain showpiece is built to last, ensuring long-term enjoyment and durability. Compact and Versatile: The tabletop size makes it suitable for various spaces, including tabletops, desks, mantels, or any small area that needs a touch of serenity. Easy Setup: Setting up the fountain is hassle-free. Simply fill the basin with water, plug it in, and enjoy the calming effects of the flowing water. Perfect Gift: This tabletop water fountain showpiece makes an ideal gift for friends, family, or loved ones who appreciate the beauty of Buddha and seek a sense of tranquility in their surroundings.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/309067957/syitb_512.avif?width=512",
         "https://images.meesho.com/images/products/309067957/gpjxn_512.avif?width=512",
@@ -12460,15 +12460,46 @@
         "https://images.meesho.com/images/products/544552474/ofcja_512.webp?width=360",
         "https://images.meesho.com/images/products/1141430211/uxtsy_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Resin",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Indoor Water Fountain",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Color",
+          "detail": "Multi",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Serene Buddha Design",
+          "detail": "The tabletop water fountain features a beautifully crafted Buddha figure in a meditative pose, creating a sense of tranquility and inner peace. High-Quality Construction: Made from durable materials, this water fountain showpiece is built to last, ensuring long-term enjoyment and durability. Compact and Versatile: The tabletop size makes it suitable for various spaces, including tabletops, desks, mantels, or any small area that needs a touch of serenity. Easy Setup: Setting up the fountain is hassle-free. Simply fill the basin with water, plug it in, and enjoy the calming effects of the flowing water. Perfect Gift: This tabletop water fountain showpiece makes an ideal gift for friends, family, or loved ones who appreciate the beauty of Buddha and seek a sense of tranquility in their surroundings.",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Length: 0.5 Ft × Height: 0.5 Ft × Breadth: 0.5 Ft",
+          "group": "Dimensions & Sizing"
+        }
+      ]
     }
   ]
 }
