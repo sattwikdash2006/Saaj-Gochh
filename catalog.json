@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796471053587,
+  "updatedAt": 1796471165940,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12997,9 +12997,14 @@
         "https://images.meesho.com/images/products/1169005365/awzxg_512.webp?width=360",
         "https://images.meesho.com/images/products/900043010/pndcd_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -13063,9 +13068,9 @@
       "title": "Classic Bengali Pure Cotton Tant Saree | Stylish Woven Design Saree",
       "price": 622,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Made in Bengal",
       "category": "Sarees",
-      "description": "Classic Bengali Pure Cotton Tant Saree | Stylish Woven Design Saree",
+      "description": "Classic Bengali Pure Cotton Tant Saree | Stylish Woven Design Saree\nName: Classic Bengali Pure Cotton Tant Saree | Stylish Woven Design Saree\nSaree Fabric: Cotton\nBlouse: Without Blouse\nBlouse Fabric: No Blouse\nPattern: Woven Design\nNet Quantity (N): Single\nRefresh your traditional wardrobe with this Pure Cotton Woven Design Tant Saree. The woven pattern gives it a graceful ethnic appeal, while the soft and breathable cotton fabric ensures comfortable wear throughout the day.\n\nSearch Keywords:\ntraditional tant saree, pure cotton saree women, woven cotton saree, bengali traditional saree, cotton tant saree\nSizes: \nFree Size (Saree Length Size: 5.5 m, Blouse Length Size: 0.8 m) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1082261859/kyqvl_512.avif?width=512",
         "https://images.meesho.com/images/products/1082261859/1gtn8_512.avif?width=512",
@@ -13088,15 +13093,56 @@
         "https://images.meesho.com/images/products/579783430/ds3jy_512.webp?width=360",
         "https://images.meesho.com/images/products/1096327574/ryttr_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Saree Fabric",
+          "detail": "Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Without Blouse",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Blouse Fabric",
+          "detail": "No Blouse",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Woven Design",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Single",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Free Size (Saree Length Size",
+          "detail": "5.5 m, Blouse Length Size: 0.8 m)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Material / Craft",
+          "detail": "Pure Cotton, Tant, Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Refresh your traditional wardrobe with this Pure Cotton Woven Design Tant Saree",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
