@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796400106335,
+  "updatedAt": 1796470874031,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12961,6 +12961,46 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-6i69l4",
+      "title": "FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS",
+      "price": 475,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Others",
+      "description": "FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS",
+      "images": [
+        "https://images.meesho.com/images/products/393322504/pbdjm_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/jncvn_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/kxkwa_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/op7a5_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/lqsi0_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/bxnnq_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/er6a3_512.avif?width=512",
+        "https://images.meesho.com/images/products/393322504/pbdjm_128.avif?width=128",
+        "https://images.meesho.com/images/products/585441965/p2lln_512.avif?width=360",
+        "https://images.meesho.com/images/products/299414308/vcqpp_512.avif?width=360",
+        "https://images.meesho.com/images/products/933210159/k5ovc_512.webp?width=360",
+        "https://images.meesho.com/images/products/611059625/4hbeg_512.webp?width=360",
+        "https://images.meesho.com/images/products/553777699/b0h4d_512.webp?width=360",
+        "https://images.meesho.com/images/products/998454670/chsb2_512.webp?width=360",
+        "https://images.meesho.com/images/products/1183179756/hv1gh_512.webp?width=360",
+        "https://images.meesho.com/images/products/80784192/scgwr_512.webp?width=360",
+        "https://images.meesho.com/images/products/430849591/dkinx_512.webp?width=360",
+        "https://images.meesho.com/images/products/845376255/iupme_512.webp?width=360",
+        "https://images.meesho.com/images/products/1169005365/awzxg_512.webp?width=360",
+        "https://images.meesho.com/images/products/900043010/pndcd_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
