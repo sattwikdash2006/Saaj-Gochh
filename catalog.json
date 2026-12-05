@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796470874031,
+  "updatedAt": 1796471003019,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -12921,9 +12921,14 @@
         "https://images.meesho.com/images/products/448644299/ijzu9_512.webp?width=360",
         "https://images.meesho.com/images/products/1181250815/ghexu_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -12968,8 +12973,8 @@
       "price": 475,
       "priceDetails": [],
       "specialTag": "",
-      "category": "Others",
-      "description": "FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS",
+      "category": "Western Wear",
+      "description": "FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS\nName: FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS\nFabric: Rayon\nSleeve Length: Sleeveless\nPattern: Printed\nNet Quantity (N): 1\nSizes:\nS (Bust Size: 36 in, Length Size: 32 in) \nM (Bust Size: 38 in, Length Size: 45 in) \nL (Bust Size: 40 in, Length Size: 45 in) \nXL (Bust Size: 42 in, Length Size: 45 in) \nXXL (Bust Size: 44 in, Length Size: 45 in) \n\nMALIK TAXTILES - FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/393322504/pbdjm_512.avif?width=512",
         "https://images.meesho.com/images/products/393322504/jncvn_512.avif?width=512",
@@ -12992,15 +12997,66 @@
         "https://images.meesho.com/images/products/1169005365/awzxg_512.webp?width=360",
         "https://images.meesho.com/images/products/900043010/pndcd_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Rayon",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Sleeveless",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Printed",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "36 in, Length Size: 32 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "38 in, Length Size: 45 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "40 in, Length Size: 45 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "42 in, Length Size: 45 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXL (Bust Size",
+          "detail": "44 in, Length Size: 45 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "MALIK TAXTILES - FANCY ELEGANT WHITE RAYON BLUE TYR DYE WESTERN WEAR DRESS",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
