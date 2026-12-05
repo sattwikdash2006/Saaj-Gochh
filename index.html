@@ -29120,49 +29120,70 @@ function normalizeCategoryText(value) {
 	return String(value || "").normalize("NFKC").toLocaleLowerCase("en-IN").replace(/[_-]+/g, " ").replace(/[^\p{L}\p{M}\p{N}\s&]/gu, " ").replace(/\s+/g, " ").trim();
 }
 var CATEGORY_TEXT_AI_RULES = [
-	{ category: "Sarees", title: [[/\b(saree|sari|jamdani saree|tant saree|dhakai saree|tussar saree|silk saree|cotton saree)\b|শাড়ি|শাড়ি|সারি/u, 7]], description: [[/\b(saree|sari|jamdani|tant weave|dhakai weave|tussar saree)\b|শাড়ি|শাড়ি|সারি/u, 4]] },
-	{ category: "Men's Ethnic Wear", title: [[/(?=.*\b(men.?s?|male|menswear)\b)(?=.*\b(kurta|panjabi|ethnic wear|dhoti|sherwani)\b)|\b(kurta for men|panjabi for men|sherwani|dhoti)\b|পুরুষদের পাঞ্জাবি|ধুতি|শেরওয়ানি|শেরওয়ানি/u, 8]], description: [[/(?=.*\b(men.?s?|male|menswear)\b)(?=.*\b(kurta|panjabi|ethnic wear|dhoti|sherwani)\b)|\b(panjabi|kurta|sherwani|dhoti)\b.*\b(for men|men)\b|পুরুষদের পাঞ্জাবি|ধুতি/u, 4]] },
-	{ category: "Kurtis & Ethnic Wear", title: [[/\b(kurti|kurta|salwar|churidar|anarkali|ethnic suit|suit set|women.?s ethnic wear)\b|কুর্তি|কুরতা|সালোয়ার|সালওয়ার/u, 6]], description: [[/\b(kurti|kurta|salwar|churidar|anarkali|ethnic suit|dupatta)\b|কুর্তি|কুরতা|সালোয়ার|সালওয়ার/u, 3.5]] },
-	{ category: "Lehengas & Wedding Wear", title: [[/\b(lehenga|ghagra|bridal wear|bridal gown|wedding wear|bridesmaid dress)\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 7]], description: [[/\b(lehenga|ghagra|bridal|wedding wear|bridesmaid)\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 4]] },
-	{ category: "Western Wear", title: [[/\b(jeans|t\s?shirt|tee shirt|trouser|western dress|western wear|sweater|cardigan|jacket|coat|topwear)\b/, 6]], description: [[/\b(jeans|t\s?shirt|western wear|sweater|cardigan|jacket|trouser|western dress)\b/, 3]] },
-	{ category: "Sarees & Apparel", title: [[/\b(apparel|garment|clothing|dress|shirt|blouse|skirt|stole|shawl|dupatta|cotton kurta|cotton dress)\b/, 4]], description: [[/\b(apparel|garment|clothing|fabric|cotton wear|silk clothing|blouse|stole|shawl|dupatta)\b/, 2.5]] },
-	{ category: "Jewelry & Craft", title: [[/\b(necklace|chain|jhumka|earrings?|ring|bracelet|bangles?|pendant|brooch|choker|anklet|jewell?ery|jewellery|hairpin|tiara|medallion)\b|গয়না|গহনা|অলংকার|কানের দুল|চুড়ি|হার/u, 7]], description: [[/\b(necklace|jhumka|earrings?|ring|bracelet|bangles?|pendant|choker|oxidized jewellery|oxidised jewellery|jewell?ery|jewellery)\b|গয়না|গহনা|অলংকার|কানের দুল/u, 4]] },
-	{ category: "Bags & Wallets", title: [[/\b(handbag|sling bag|tote bag|backpack|wallet|purse|clutch|bag)\b|ব্যাগ|মানিব্যাগ/u, 7]], description: [[/\b(handbag|sling bag|tote|backpack|wallet|purse|clutch|bag)\b|ব্যাগ|মানিব্যাগ/u, 4]] },
-	{ category: "Footwear", title: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juti|mojari|sneakers?)\b|জুতো|জুতা|স্যান্ডেল|চটি/u, 7]], description: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juti|mojari|sneakers?)\b|জুতো|জুতা|স্যান্ডেল/u, 4]] },
-	{ category: "Fashion Accessories", title: [[/\b(bow tie|necktie|belt|scarf|sunglasses|hair accessory|watch|fashion accessory|accessories)\b/, 6]], description: [[/\b(bow tie|necktie|belt|scarf|sunglasses|hair accessory|watch|fashion accessories)\b/, 3]] },
-	{ category: "Home Textiles", title: [[/\b(bedsheets?|bed sheets?|bedspread|blanket|pillow covers?|cushion covers?|table runner|tablecloth|curtains?|kantha quilt|quilt|rug|doormat|home textile)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 7]], description: [[/\b(bedsheets?|bed sheets?|bedspread|blanket|pillow covers?|cushion covers?|table runner|tablecloth|curtains?|kantha quilt|quilt|home textile)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 4]] },
-	{ category: "Kitchen & Dining", title: [[/\b(kitchenware|cookware|dinnerware|tableware|cutlery|utensils?|mugs?|cups?|glassware|serving set|tea set|coffeepot|spoon|plate set)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 7]], description: [[/\b(kitchen|dining|cookware|dinnerware|tableware|cutlery|utensils?|serving tray|tea set|coffee set)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 4]] },
-	{ category: "Wall Art & Paintings", title: [[/\b(wall art|painting|canvas art|art print|framed art|wall hanging|wall plate|poster|mural|artwork)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|দেওয়াল সাজ|দেওয়াল সাজ|পেইন্টিং/u, 7]], description: [[/\b(wall art|painting|canvas|art print|framed art|wall hanging|poster|mural|artwork)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|পেইন্টিং/u, 4]] },
-	{ category: "Festive & Puja Items", title: [[/\b(diya|dhunuchi|puja thali|puja set|idol|incense holder|oil lamp|shankha|conch|puja bell|altar|shrine|prayer item)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|দিয়া|দিয়া|ধূপ|শঙ্খ/u, 7]], description: [[/\b(diya|dhunuchi|puja|idol|incense|oil lamp|shankha|conch|altar|shrine|prayer)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|ধূপ|শঙ্খ/u, 4]] },
-	{ category: "Festive Gifts", title: [[/\b(gift set|gift box|gift hamper|hamper|return gift|present|gift pack|combo gift|trophy|ornament)\b|উপহার|গিফট/u, 5.5]], description: [[/\b(gift set|gift box|gift hamper|hamper|return gift|gift pack|gift|present)\b|উপহার|গিফট/u, 2.5]] },
-	{ category: "Beauty & Personal Care", title: [[/\b(skincare|skin care|beauty|personal care|cosmetic|makeup|perfume|fragrance|soap|lotion|moisturizer|shampoo)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 7]], description: [[/\b(skincare|skin care|beauty|personal care|cosmetic|makeup|perfume|fragrance|soap|lotion|moisturizer|shampoo)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 4]] },
-	{ category: "Kids & Baby", title: [[/\b(kids? wear|baby wear|baby clothes|children.?s? wear|toddler|infant|kids? toy|baby toy|kids? product)\b|শিশু|বাচ্চাদের/u, 7]], description: [[/\b(kids?|baby|children|toddler|infant|newborn|baby wear|kids wear)\b|শিশু|বাচ্চাদের/u, 4]] },
-	{ category: "Home Decor", title: [[/\b(home decor|wall decor|showpiece|terracotta|pottery|vase|flower ?pot|planter|jug|urn|sculpture|figurine|decorative plate|decorative bowl|lamp|lampshade|wall clock|mirror|basket|tray|mosaic)\b|ঘর সাজানো|মাটির পাত্র/u, 6]], description: [[/\b(home decor|wall decor|showpiece|terracotta|pottery|vase|planter|sculpture|figurine|decorative|lampshade|wall clock|mirror|mosaic)\b|ঘর সাজানো|মাটির পাত্র/u, 3.5]] },
-	{ category: "Handicrafts & Art", title: [[/\b(handicraft|folk art|wood craft|clay craft|bamboo craft|jute craft|wood carving|hand ?carved|dokra art|artisan craft|handmade craft)\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ/u, 6]], description: [[/\b(handicraft|folk art|wood craft|clay craft|bamboo craft|jute craft|wood carving|dokra|artisan made|handmade craft)\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ/u, 3.5]] }
+	{ category: "Sarees", title: [[/\b(sarees?|saris?)\b|শাড়ি|শাড়ি|সারি/u, 14]], description: [[/\b(sarees?|saris?)\b|শাড়ি|শাড়ি|সারি/u, 10]] },
+	{ category: "Men's Ethnic Wear", title: [[/(?=.*\bmen(?:\s+s)?\b)(?=.*\b(?:kurta|panjabi|pajama|dhoti|sherwani)\b)|(?=.*\b(?:menswear|gents)\b)(?=.*\b(?:kurta|panjabi|pajama|dhoti|sherwani)\b)|\b(?:kurta|panjabi|pajama|dhoti|sherwani)\s+(?:for|of)\s+(?:men|gents?)\b|\b(sherwani|dhoti)\b|পুরুষদের\s*(?:পাঞ্জাবি|পোশাক|ধুতি)|শেরওয়ানি|শেরওয়ানি/u, 14], [/(?<!women.?s\s)\bpanjabi\b|পাঞ্জাবি/u, 8]], description: [[/(?=.*\bmen(?:\s+s)?\b)(?=.*\b(?:kurta|panjabi|pajama|dhoti|sherwani)\b)|(?=.*\b(?:menswear|gents)\b)(?=.*\b(?:kurta|panjabi|pajama|dhoti|sherwani)\b)|\b(?:kurta|panjabi|dhoti|sherwani)\s+for\s+men\b|পুরুষদের\s*(?:পাঞ্জাবি|পোশাক|ধুতি)/u, 8]] },
+	{ category: "Kurtis & Ethnic Wear", title: [[/\b(kurtis?|salwar(?:\s+kameez)?|churidar|anarkali|ethnic\s+suit|suit\s+set|kurta\s+set|dupatta\s+set|women'?s\s+kurta)\b|কুর্তি|সালোয়ার|সালওয়ার|চুড়িদার|আনারকলি/u, 13], [/\bkurta\b|কুরতা/u, 8]], description: [[/\b(kurtis?|salwar(?:\s+kameez)?|churidar|anarkali|ethnic\s+suit|suit\s+set|kurta\s+set)\b|কুর্তি|সালোয়ার|সালওয়ার|চুড়িদার/u, 8]] },
+	{ category: "Lehengas & Wedding Wear", title: [[/\b(lehengas?|ghagras?|bridal\s+(?:wear|gown|lehenga)|wedding\s+(?:wear|outfit)|bridesmaid\s+(?:dress|outfit))\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 14]], description: [[/\b(lehengas?|ghagras?|bridal\s+(?:wear|gown)|wedding\s+wear|bridesmaid\s+dress)\b|লেহেঙ্গা|বিয়ের পোশাক|বিয়ের পোশাক/u, 9]] },
+	{ category: "Western Wear", title: [[/\b(jeans?|denim\s+(?:pants?|jeans?)|t\s?-?shirts?|tee\s+shirts?|hoodies|trousers?|western\s+(?:dress|wear)|sweaters?|cardigans?|jackets?|coats?|tops?|leggings|joggers|shorts)\b/u, 13]], description: [[/\b(jeans?|t\s?-?shirts?|hoodies|trousers?|western\s+wear|sweaters?|jackets?|leggings|joggers)\b/u, 8]] },
+	{ category: "Sarees & Apparel", title: [[/\b(apparel|garments?|clothing|dresses?|shirts?|blouses?|skirts?|stoles?|shawls?|unstitched\s+suit|fabric\s+set)\b/u, 10]], description: [[/\b(apparel|garment|clothing|blouse|shirt|skirt|stole|shawl|dupatta|unstitched\s+suit)\b/u, 6]] },
+	{ category: "Jewelry & Craft", title: [[/\b(necklaces?|chains?|jhumkas?|earrings?|rings?|bracelets?|bangles?|pendants?|brooches?|chokers?|anklets?|jewell?ery|hairpins?|tiaras?|medallions?|nose\s+rings?|maang\s+tikka|mangalsutra)\b|গয়না|গহনা|অলংকার|কানের দুল|চুড়ি|হার|নাকছাবি/u, 14]], description: [[/\b(necklaces?|jhumkas?|earrings?|rings?|bracelets?|bangles?|pendants?|chokers?|anklets?|jewell?ery|oxidized\s+(?:silver\s+)?jewell?ery)\b|গয়না|গহনা|অলংকার|কানের দুল|চুড়ি/u, 9]] },
+	{ category: "Bags & Wallets", title: [[/\b(handbags?|sling\s+bags?|tote\s+bags?|backpacks?|wallets?|purses?|clutches|coin\s+purses?|laptop\s+bags?|travel\s+bags?|duffel\s+bags?)\b|\bbags?\b|ব্যাগ|মানিব্যাগ/u, 13]], description: [[/\b(handbag|sling\s+bag|tote\s+bag|backpack|wallet|purse|clutch|laptop\s+bag|travel\s+bag)\b|ব্যাগ|মানিব্যাগ/u, 8]] },
+	{ category: "Footwear", title: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juttis?|mojaris?|sneakers?|loafers?|boots?|flats?)\b|জুতো|জুতা|স্যান্ডেল|চটি|জুতি/u, 14]], description: [[/\b(shoes?|sandals?|slippers?|heels?|footwear|juttis?|mojaris?|sneakers?|loafers?|boots?)\b|জুতো|জুতা|স্যান্ডেল|চটি/u, 9]] },
+	{ category: "Fashion Accessories", title: [[/\b(bow\s+ties?|neckties?|belts?|scarves?|scarfs?|sunglasses|hair\s+(?:clips?|bands?|accessories)|headbands?|watches|fashion\s+accessories|keychains?)\b/u, 12]], description: [[/\b(bow\s+tie|necktie|belt|scarf|sunglasses|hair\s+clip|hair\s+band|headband|watch|fashion\s+accessor)\w*\b/u, 7]] },
+	{ category: "Home Textiles", title: [[/\b(bedsheets?|bed\s+sheets?|bedspreads?|blankets?|pillow\s+covers?|cushion\s+covers?|table\s+runners?|tablecloths?|curtains?|kantha\s+quilts?|quilts?|rugs?|doormats?|mats?|towels?|home\s+textiles?)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 14]], description: [[/\b(bedsheets?|bed\s+sheets?|bedspread|blanket|pillow\s+cover|cushion\s+cover|table\s+runner|tablecloth|curtain|kantha\s+quilt|quilt|rug|doormat|home\s+textile)\b|বিছানার চাদর|কুশন কভার|পর্দা|কাঁথা/u, 9]] },
+	{ category: "Kitchen & Dining", title: [[/\b(kitchenware|cookware|dinnerware|tableware|cutlery|utensils?|mugs?|cups?|glassware|serving\s+sets?|tea\s+sets?|coffeepots?|spoons?|plates?|bowls?|water\s+bottles?|lunch\s+boxes?|casseroles?|frying\s+pans?)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 14]], description: [[/\b(kitchenware|cookware|dinnerware|tableware|cutlery|utensils?|serving\s+tray|tea\s+set|coffee\s+set|mug|glassware|lunch\s+box)\b|রান্নাঘর|বাসন|থালা|বাটি/u, 9]] },
+	{ category: "Wall Art & Paintings", title: [[/\b(wall\s+art|paintings?|canvas\s+art|art\s+prints?|framed\s+art(?:work)?|wall\s+hangings?|posters?|murals?|artwork|wall\s+panels?)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|দেওয়াল সাজ|দেওয়াল সাজ|পেইন্টিং/u, 14]], description: [[/\b(wall\s+art|painting|canvas\s+art|art\s+print|framed\s+art|wall\s+hanging|poster|mural|wall\s+panel)\b|দেওয়াল চিত্র|দেওয়াল চিত্র|পেইন্টিং/u, 9]] },
+	{ category: "Festive & Puja Items", title: [[/\b(diyas?|dhunuchis?|puja\s+(?:thali|set|kit|bell)|idols?|incense\s+holders?|oil\s+lamps?|shankhas?|conch\s+shells?|altar\s+sets?|shrines?|prayer\s+items?)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|দিয়া|দিয়া|ধূপদান|শঙ্খ/u, 14]], description: [[/\b(diya|dhunuchi|puja\s+(?:thali|set|kit)|idol|incense\s+holder|oil\s+lamp|shankha|conch|altar|shrine|prayer\s+item)\b|পূজা|পুজো|ধুনুচি|প্রদীপ|ধূপদান|শঙ্খ/u, 9]] },
+	{ category: "Festive Gifts", title: [[/\b(gift\s+(?:sets?|boxes?|hampers?|packs?|combos?)|hampers?|return\s+gifts?|corporate\s+gifts?|gift\s+wrapping)\b|উপহার|গিফট/u, 12]], description: [[/\b(gift\s+(?:set|box|hamper|pack)|hamper|return\s+gift|corporate\s+gift|gift\s+combo)\b|উপহার|গিফট/u, 8]] },
+	{ category: "Beauty & Personal Care", title: [[/\b(skincare|skin\s+care|beauty\s+products?|personal\s+care|cosmetics?|makeup|perfumes?|fragrances?|soaps?|lotions?|moisturizers?|shampoos?|conditioners?|face\s+washes?|lip\s+balms?)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 14]], description: [[/\b(skincare|skin\s+care|beauty|personal\s+care|cosmetic|makeup|perfume|fragrance|soap|lotion|moisturizer|shampoo|conditioner|face\s+wash)\b|ত্বকের যত্ন|সৌন্দর্য|প্রসাধনী/u, 9]] },
+	{ category: "Kids & Baby", title: [[/(?=.*\b(?:baby|kids?|children|toddler|infant|newborn)\b)(?=.*\b(?:clothes?|wear|dresses?|rompers?|toys?|products?|blankets?|care|dolls?|sarees?|kurtas?|kurtis?)\b)/u, 14], [/\b(baby\s+(?:clothes?|wear|dress|romper|blanket|toy|care)|kids?\s+(?:wear|clothes?|dress|toys?|products?)|children'?s?\s+(?:wear|clothes?|toys?)|toddler\s+(?:wear|clothes?|toys?)|infant\s+(?:wear|clothes?|products?)|newborn\s+(?:set|wear)|dolls?|soft\s+toys?|educational\s+toys?)\b|শিশুদের পোশাক|বাচ্চাদের পোশাক|শিশু|বাচ্চাদের খেলনা/u, 14]], description: [[/\b(baby\s+(?:clothes?|wear|toy|care)|kids?\s+(?:wear|clothes?|toy)|children'?s?\s+(?:wear|toy)|toddler|infant|newborn|dolls?|soft\s+toys?)\b|শিশু|বাচ্চাদের/u, 9]] },
+	{ category: "Home Decor", title: [[/\b(home\s+decor|wall\s+decor|showpieces?|vases?|flower\s+pots?|planters?|decorative\s+(?:plates?|bowls?|trays?|objects?)|jug sets?|urns?|sculptures?|figurines?|lampshades?|table\s+lamps?|wall\s+clocks?|mirrors?|baskets?|decorative\s+baskets?|mosaics?|pottery\s+(?:vases?|items?)|terracotta\s+(?:pots?|showpieces?|decor))\b|ঘর সাজানো|মাটির পাত্র/u, 17]], description: [[/\b(home\s+decor|wall\s+decor|showpiece|vase|planter|sculpture|figurine|lampshade|table\s+lamp|wall\s+clock|mirror|decorative\s+object|terracotta\s+pottery)\b|ঘর সাজানো|মাটির পাত্র/u, 8]] },
+	{ category: "Handicrafts & Art", title: [[/\b(handicrafts?|folk\s+art|wood\s+craft|clay\s+craft|bamboo\s+craft|jute\s+craft|shola\s+craft|wood\s+carvings?|hand\s?carved\s+(?:art|figure|showpiece)|dokra\s+(?:art|craft|sculpture|horse|figure)|artisan\s+craft|kantha\s+stitch\s+(?:art|work))\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ|শোলার কাজ/u, 13]], description: [[/\b(handicraft|folk\s+art|wood\s+craft|clay\s+craft|bamboo\s+craft|jute\s+craft|shola\s+craft|wood\s+carving|dokra\s+(?:art|craft|sculpture)|artisan\s+craft)\b|হস্তশিল্প|কাঠের কাজ|বাঁশের কাজ|শোলার কাজ/u, 8]] }
 ];
-function detectCategoryFromText(titleHint = "", descriptionHint = "") {
+var CATEGORY_URL_HINTS = [
+	{ category: "Sarees", pattern: /(?:^|[-_/])(?:saree|sari)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Kurtis & Ethnic Wear", pattern: /(?:^|[-_/])(?:kurti|kurtis|salwar|churidar|anarkali)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Men's Ethnic Wear", pattern: /(?:^|[-_/])(?:menswear|men-kurta|mens-kurta|panjabi|sherwani|dhoti)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Lehengas & Wedding Wear", pattern: /(?:^|[-_/])(?:lehenga|ghagra|bridal-wear)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Jewelry & Craft", pattern: /(?:^|[-_/])(?:jewellery|jewelry|earrings|necklace|bangles)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Bags & Wallets", pattern: /(?:^|[-_/])(?:handbag|bags|wallet|purse|backpack)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Footwear", pattern: /(?:^|[-_/])(?:footwear|shoes|sandals|slippers)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Home Textiles", pattern: /(?:^|[-_/])(?:bedsheet|bed-cover|curtain|cushion-cover|rug|doormat)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Kitchen & Dining", pattern: /(?:^|[-_/])(?:kitchenware|cookware|dinnerware|utensils)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Wall Art & Paintings", pattern: /(?:^|[-_/])(?:wall-art|painting|poster|art-print)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Festive & Puja Items", pattern: /(?:^|[-_/])(?:puja|diya|dhunuchi|incense-holder)(?:[-_/]|$)/i, weight: 8 },
+	{ category: "Beauty & Personal Care", pattern: /(?:^|[-_/])(?:skincare|beauty|cosmetics|personal-care)(?:[-_/]|$)/i, weight: 8 }
+];
+function detectCategoryFromText(titleHint = "", descriptionHint = "", sourceHint = "") {
 	const title = normalizeCategoryText(titleHint);
 	const description = normalizeCategoryText(descriptionHint);
-	const scores = Object.fromEntries(CATEGORIES.map((category) => [category, 0]));
+	const source = String(sourceHint || "").split(/[?#]/, 1)[0].toLocaleLowerCase("en-IN");
+	const scores = Object.fromEntries(CATEGORIES.filter((category) => category !== "Others").map((category) => [category, 0]));
+	const evidence = Object.fromEntries(CATEGORIES.filter((category) => category !== "Others").map((category) => [category, { title: 0, description: 0, url: 0 }]));
 	for (const rule of CATEGORY_TEXT_AI_RULES) {
 		let titleScore = 0;
 		let descriptionScore = 0;
 		for (const [pattern, weight] of rule.title) if (pattern.test(title)) titleScore += weight;
 		for (const [pattern, weight] of rule.description) if (pattern.test(description)) descriptionScore += weight;
-		// The product name is the strongest signal; the description provides supporting context.
-		scores[rule.category] = Math.min(16, titleScore * 1.65 + descriptionScore);
+		const urlScore = CATEGORY_URL_HINTS.filter((hint) => hint.category === rule.category && hint.pattern.test(source)).reduce((sum, hint) => sum + hint.weight, 0);
+		evidence[rule.category] = { title: titleScore, description: descriptionScore, url: urlScore };
+		// Product type in the title dominates. Description and source URL only corroborate it.
+		scores[rule.category] = titleScore * 2.2 + descriptionScore * 0.9 + urlScore * 1.25;
 	}
-	const ranked = Object.entries(scores).filter(([category]) => category !== "Others").sort((a, b) => b[1] - a[1]);
+	const ranked = Object.entries(scores).sort((a, b) => b[1] - a[1]);
 	const best = ranked[0] || ["Others", 0];
 	const second = ranked[1] || ["Others", 0];
+	const bestEvidence = evidence[best[0]] || { title: 0, description: 0, url: 0 };
 	const margin = best[1] - second[1];
-	const confident = best[1] >= 4.2 && margin >= 1.5;
-	const confidence = best[1] > 0 ? Math.min(98, Math.round(best[1] / (best[1] + second[1] + 1) * 100)) : 0;
+	const hasSpecificEvidence = bestEvidence.title > 0 || bestEvidence.description >= 9 || bestEvidence.url >= 8;
+	const confident = best[1] >= 8.5 && margin >= 4 && hasSpecificEvidence;
+	const confidence = best[1] > 0 ? Math.min(98, Math.round(best[1] / (best[1] + second[1] + 3) * 100)) : 0;
 	return {
 		category: confident ? best[0] : "Others",
 		confidence,
 		confident,
-		suggestedCategory: best[1] > 0 ? best[0] : "Others"
+		suggestedCategory: best[1] > 0 ? best[0] : "Others",
+		evidence: bestEvidence
 	};
 }
 // src/utils/meeshoParser.ts
@@ -29296,6 +29317,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 	const [autoEnhance, setAutoEnhance] = (0, import_react.useState)(true);
 	const [isProcessingMedia, setIsProcessingMedia] = (0, import_react.useState)(false);
 	const [autoCatStatus, setAutoCatStatus] = (0, import_react.useState)("Smart Text Ready");
+	const [isCategoryManuallySet, setIsCategoryManuallySet] = (0, import_react.useState)(false);
+	const [autoCategoryContext, setAutoCategoryContext] = (0, import_react.useState)("");
 	const [meeshoInput, setMeeshoInput] = (0, import_react.useState)("");
 	const [smartPasteInput, setSmartPasteInput] = (0, import_react.useState)("");
 	const [smartParseStatus, setSmartParseStatus] = (0, import_react.useState)("");
@@ -29312,6 +29335,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 	}, [videoPreviewUrl]);
 	(0, import_react.useEffect)(() => {
 		if (editingProduct) {
+			setIsCategoryManuallySet(true);
+			setAutoCategoryContext("");
 			setTitle(editingProduct.title);
 			setPrice(String(editingProduct.price));
 			setPriceDetails(normalizePriceDetailRows(editingProduct.priceDetails));
@@ -29351,6 +29376,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		setSpecialTag("");
 		setCustomSpecialTag("");
 		setCategory(CATEGORIES[0]);
+		setIsCategoryManuallySet(false);
+		setAutoCategoryContext("");
 		setDescription("");
 		setVariantColors([]);
 		setFeatureRows([]);
@@ -29367,16 +29394,26 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		setImageUrlInput("");
 		setAutoCatStatus("Smart Text Ready");
 	};
-	const applyTextCategory = (titleValue = title, descriptionValue = description) => {
-		const detected = detectCategoryFromText(titleValue, descriptionValue);
-		if (detected.confident) {
+	const applyTextCategory = (titleValue = title, descriptionValue = description, sourceUrl = autoCategoryContext, force = false) => {
+		const detected = detectCategoryFromText(titleValue, descriptionValue, sourceUrl);
+		if (force) setIsCategoryManuallySet(false);
+		const canAutoApply = force || !isCategoryManuallySet;
+		if (detected.confident && canAutoApply) {
 			setCategory(detected.category);
-			setAutoCatStatus(`Text match: ${detected.category} · ${detected.confidence}%`);
-		} else {
-			setAutoCatStatus(detected.suggestedCategory !== "Others" ? `Review: ${detected.suggestedCategory}` : "Need a clearer title & description");
+			setAutoCatStatus(`Auto: ${detected.category} · ${detected.confidence}%`);
+		} else if (!detected.confident) {
+			if (canAutoApply) {
+				if (!editingProduct) setCategory("Others");
+				setAutoCatStatus(detected.suggestedCategory !== "Others" ? `Review suggestion: ${detected.suggestedCategory}` : "Need a clearer product title");
+			} else setAutoCatStatus("Manual · locked");
 		}
 		return detected;
 	};
+	(0, import_react.useEffect)(() => {
+		if (editingProduct || isCategoryManuallySet || (!title.trim() && !description.trim())) return;
+		const timer = window.setTimeout(() => applyTextCategory(title, description, autoCategoryContext), 320);
+		return () => window.clearTimeout(timer);
+	}, [title, description, editingProduct, isCategoryManuallySet, autoCategoryContext]);
 	(0, import_react.useEffect)(() => {
 		if (!pendingMeeshoPayload) return;
 		applyMeeshoPayload(pendingMeeshoPayload);
@@ -29393,7 +29430,8 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 			setDescription(nextDesc);
 			setFeatureRows(generateLocalFeatureSummary(nextDesc, nextTitle).rows);
 		}
-		const detectedCategory = applyTextCategory(nextTitle, nextDesc);
+		setAutoCategoryContext(String(payload.sourceUrl || ""));
+		const detectedCategory = applyTextCategory(nextTitle, nextDesc, String(payload.sourceUrl || ""), true);
 		const importedCategory = detectedCategory.confident ? detectedCategory.category : "Others";
 		if (!detectedCategory.confident) setCategory("Others");
 		const imgUrls = Array.isArray(payload.images) ? payload.images.slice(0, 10) : [];
@@ -29660,7 +29698,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 			if (detected.confident) matchedCategory = detected.category;
 			else setAutoCatStatus(detected.suggestedCategory !== "Others" ? `Review: ${detected.suggestedCategory}` : "Need a clearer title & description");
 		}
-		if (matchedCategory && CATEGORIES.includes(matchedCategory)) { setCategory(matchedCategory); setAutoCatStatus("Auto: " + matchedCategory); fields.push("Category"); }
+		if (matchedCategory && CATEGORIES.includes(matchedCategory)) { setCategory(matchedCategory); setIsCategoryManuallySet(true); setAutoCategoryContext(""); setAutoCatStatus("Imported category · locked"); fields.push("Category"); }
 		const waText = readLabel(/^(?:whatsapp|wa|mobile|phone|contact|মোবাইল|যোগাযোগ)\s*[:：=\-–]\s*(.+)$/i);
 		if (waText) {
 			const normalized = normalizeWhatsAppNumber(asciiDigits(waText));
@@ -29949,7 +29987,9 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 								value: category,
 								onChange: (e) => {
 									setCategory(e.target.value);
-									setAutoCatStatus("Manual");
+									setIsCategoryManuallySet(true);
+									setAutoCategoryContext("");
+									setAutoCatStatus("Manual · locked");
 								},
 								className: "flex-1 h-9 px-2.5 rounded-[4px] border border-zinc-200 bg-white text-xs text-zinc-900 focus:border-[#B68D40] focus:outline-none",
 								children: CATEGORIES.map((c) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
@@ -29958,7 +29998,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 								}, c))
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
-								onClick: () => applyTextCategory(title, description),
+								onClick: () => applyTextCategory(title, description, autoCategoryContext, true),
 								className: "h-9 px-2.5 rounded-[4px] border border-[#B68D40]/50 bg-[#FAF5EB] hover:border-[#B68D40] text-xs font-semibold text-[#6C5129] cursor-pointer",
 								children: "Smart"
 							})]
@@ -33682,5 +33722,218 @@ html { scrollbar-color: #51432c #101012; }
   #root *, #root *::before, #root *::after { scroll-behavior: auto !important; }
 }
 </style>
+
+<style id="sgcx-customer-experience-styles">
+#sgcx-recommendations{max-width:1380px;margin:18px auto 22px;padding:0 24px;color:#29231d}
+#sgcx-recommendations[hidden]{display:none!important}
+#sgcx-recommendations .sgcx-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:11px}
+#sgcx-recommendations .sgcx-kicker{display:block;margin-bottom:5px;color:#9a743c;font:800 8px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#sgcx-recommendations .sgcx-title{margin:0;color:#30251d;font:600 clamp(19px,2.5vw,25px)/1.15 'Playfair Display',Georgia,serif}
+#sgcx-recommendations .sgcx-subtitle{margin:5px 0 0;color:#877d71;font:500 9px/1.55 'Plus Jakarta Sans',sans-serif}
+#sgcx-recommendations .sgcx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#sgcx-recommendations .sgcx-card{min-width:0;overflow:hidden;border:1px solid #e9e1d5;border-radius:8px;background:#fff;box-shadow:0 4px 16px rgba(40,29,18,.045)}
+#sgcx-recommendations .sgcx-image{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#f3eee5}
+#sgcx-recommendations .sgcx-copy{padding:10px 11px 11px}
+#sgcx-recommendations .sgcx-category{color:#9a743c;font:800 7px/1.4 'Plus Jakarta Sans',sans-serif;letter-spacing:.13em;text-transform:uppercase}
+#sgcx-recommendations .sgcx-name{display:-webkit-box;min-height:34px;margin:5px 0;color:#302820;font:600 12px/1.35 'Playfair Display',Georgia,serif;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#sgcx-recommendations .sgcx-price{color:#2e261e;font:700 12px 'JetBrains Mono',monospace}
+#sgcx-recommendations .sgcx-view{display:block;width:100%;min-height:31px;margin-top:8px;border:1px solid #392c20;border-radius:4px;background:#392c20;color:#fff;font:800 8px 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+#sgcx-recommendations .sgcx-view:hover{background:#9a743c;border-color:#9a743c}
+#sgcx-recommendations .sgcx-empty{padding:18px;border:1px dashed #d9c9b0;border-radius:8px;color:#71685e;background:#fffdf9;font:500 10px/1.6 'Plus Jakarta Sans',sans-serif}
+.sgcx-card-add{display:block;width:100%;min-height:34px;margin-top:7px;border:1px solid #b68d40;border-radius:4px;background:#fbf6eb;color:#5c4423;font:800 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;cursor:pointer}
+.sgcx-card-add:hover{background:#f0e2c7}
+.sgcx-card-add:disabled{opacity:.55;cursor:not-allowed}
+.sgcx-modal-add{width:100%;min-height:38px;border:1px solid #b68d40;border-radius:4px;background:#fbf6eb;color:#5b4322;font:800 10px 'Plus Jakarta Sans',sans-serif;letter-spacing:.05em;cursor:pointer}
+.sgcx-modal-add:hover{background:#f0e2c7}
+#sgcx-bag-trigger{position:fixed;z-index:10016;left:16px;bottom:max(16px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:9px;min-height:47px;padding:0 16px;border:1px solid #d7bd8b;border-radius:999px;background:#30251d;color:#fff;box-shadow:0 10px 28px rgba(31,23,16,.24);font:700 10px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+#sgcx-bag-trigger:hover{background:#4a3828}
+#sgcx-bag-trigger .sgcx-bag-count{display:grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:50%;background:#e5c88f;color:#30251d;font:800 10px 'JetBrains Mono',monospace}
+#sgcx-bag-layer{position:fixed;inset:0;z-index:2147483100;display:none;background:rgba(12,10,8,.58);backdrop-filter:blur(2px)}
+#sgcx-bag-layer.is-open{display:block}
+#sgcx-bag-panel{position:absolute;top:0;right:0;display:flex;flex-direction:column;width:min(100%,510px);height:100%;background:#fbf8f2;color:#30251d;box-shadow:-18px 0 55px rgba(0,0,0,.22)}
+#sgcx-bag-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 20px;border-bottom:1px solid #e8dfd2;background:#fffdf9}
+#sgcx-bag-head h2{margin:0;font:600 23px 'Playfair Display',Georgia,serif}
+#sgcx-bag-head p{margin:4px 0 0;color:#8b8174;font:500 9px/1.5 'Plus Jakarta Sans',sans-serif}
+#sgcx-bag-close{width:32px;height:32px;border:1px solid #e4dacb;border-radius:50%;background:#fff;color:#3c3025;font:400 20px Georgia,serif;cursor:pointer}
+#sgcx-bag-items{flex:1;overflow:auto;padding:14px 18px}
+.sgcx-bag-row{display:grid;grid-template-columns:68px minmax(0,1fr) auto;gap:11px;padding:12px 0;border-bottom:1px solid #e9e0d4}
+.sgcx-bag-row img{width:68px;height:78px;object-fit:cover;border-radius:5px;background:#eee7dc}
+.sgcx-bag-name{margin:0;color:#342a21;font:600 13px/1.35 'Playfair Display',Georgia,serif}
+.sgcx-bag-meta{margin:5px 0 0;color:#84796d;font:500 8px/1.5 'Plus Jakarta Sans',sans-serif}
+.sgcx-bag-price{margin-top:6px;color:#30251d;font:700 11px 'JetBrains Mono',monospace}
+.sgcx-bag-controls{display:flex;align-items:center;gap:6px;margin-top:9px}
+.sgcx-bag-controls button{width:25px;height:25px;border:1px solid #ddcfb9;border-radius:4px;background:#fff;color:#493927;font:700 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.sgcx-bag-controls span{min-width:18px;text-align:center;color:#352a20;font:700 10px 'JetBrains Mono',monospace}
+.sgcx-bag-remove{align-self:start;border:0;background:transparent;color:#9b5546;font:700 8px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+#sgcx-bag-foot{padding:15px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid #e6dccd;background:#fffdf9}
+#sgcx-bag-total{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;color:#403327;font:700 11px 'Plus Jakarta Sans',sans-serif}
+#sgcx-bag-total strong{font:700 15px 'JetBrains Mono',monospace}
+#sgcx-bag-foot .sgcx-bag-note{display:block;margin-bottom:11px;color:#83796d;font:500 8px/1.6 'Plus Jakarta Sans',sans-serif}
+#sgcx-bag-order{width:100%;min-height:43px;border:1px solid #17643a;border-radius:5px;background:#15803d;color:#fff;font:800 10px 'Plus Jakarta Sans',sans-serif;letter-spacing:.06em;cursor:pointer}
+#sgcx-bag-order:disabled{opacity:.45;cursor:not-allowed}
+#sgcx-bag-clear{display:block;margin:10px auto 0;border:0;background:transparent;color:#867b6f;font:700 8px 'Plus Jakarta Sans',sans-serif;text-decoration:underline;cursor:pointer}
+#sgcx-bag-empty{padding:38px 18px;text-align:center;color:#7f7569;font:500 10px/1.7 'Plus Jakarta Sans',sans-serif}
+#sgcx-bag-empty strong{display:block;margin-bottom:7px;color:#3c3025;font:600 21px 'Playfair Display',Georgia,serif}
+#sgcx-bag-toast{position:fixed;z-index:2147483200;left:50%;bottom:82px;transform:translateX(-50%);max-width:90vw;padding:10px 15px;border:1px solid #d7bd8b;border-radius:8px;background:#30251d;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.2);font:600 10px/1.5 'Plus Jakarta Sans',sans-serif;display:none}
+@media(max-width:760px){
+ #sgcx-recommendations{padding:0 12px;margin:14px auto 18px}
+ #sgcx-recommendations .sgcx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #sgcx-recommendations .sgcx-copy{padding:8px}
+ #sgcx-recommendations .sgcx-name{font-size:11px}
+ #sgcx-bag-trigger{left:10px;bottom:max(10px,env(safe-area-inset-bottom));min-height:43px;padding:0 12px}
+ #sgcx-bag-panel{width:100%}
+ #sgcx-bag-head{padding:15px}
+ #sgcx-bag-items{padding:10px 14px}
+ #sgcx-bag-foot{padding-left:14px;padding-right:14px}
+}
+@media(prefers-reduced-motion:reduce){#sgcx-recommendations .sgcx-card,#sgcx-bag-trigger{transition:none!important}}
+</style>
+<script id="sgcx-customer-experience-engine">
+(function(){
+ 'use strict';
+ if(window.__SAAJ_GCX_INSTALLED__)return;
+ window.__SAAJ_GCX_INSTALLED__=true;
+ const KEYS={products:'saajGochhProducts_v1',embedded:'saaj-embedded-catalog',wishlist:'saajGochhWishlist_v1',recent:'saajGochhRecent_v1',bag:'saajGochhBag_v1',finderHistory:'saajGochhFinderHistory_v1'};
+ const $=(selector,root=document)=>root.querySelector(selector);
+ const $$=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
+ const read=(key,fallback)=>{try{const raw=localStorage.getItem(key);return raw===null?fallback:JSON.parse(raw)}catch{return fallback}};
+ const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}};
+ const text=(value)=>String(value??'').trim();
+ const money=(value)=>'₹'+Number(value||0).toLocaleString('en-IN');
+ const esc=(value)=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function catalog(){
+  const saved=read(KEYS.products,null);
+  if(Array.isArray(saved))return saved;
+  try{const embedded=JSON.parse($(('#'+KEYS.embedded))?.textContent||'{}');return Array.isArray(embedded.products)?embedded.products:[]}catch{return []}
+ }
+ function byTitle(title,list=catalog()){const key=text(title).toLocaleLowerCase();return list.find(p=>text(p.title).toLocaleLowerCase()===key)}
+ function imageOf(p){const images=Array.isArray(p.images)?p.images:[];return images.find(x=>typeof x==='string'&&x.trim())||p.image||'https://placehold.co/600x450/f3eee5/8b7657?text=Saaj+Gochh'}
+ function notify(message){let node=$('#sgcx-bag-toast');if(!node){node=document.createElement('div');node.id='sgcx-bag-toast';node.setAttribute('role','status');document.body.append(node)}node.textContent=message;node.style.display='block';clearTimeout(notify.timer);notify.timer=setTimeout(()=>{node.style.display='none'},2400)}
+ function getBag(){const raw=read(KEYS.bag,[]);if(!Array.isArray(raw))return[];return raw.map(x=>({id:text(x?.id),qty:Math.max(1,Math.min(99,Number(x?.qty)||1)),color:text(x?.color),size:text(x?.size)})).filter(x=>x.id)}
+ function setBag(items){if(!write(KEYS.bag,items)){notify('Browser storage is full. Your bag could not be updated.');return}renderBagTrigger();renderBag()}
+ function productForBag(line,list=catalog()){return list.find(p=>String(p.id)===String(line.id))}
+ function addToBag(product,variant={}){
+  if(!product||!product.id)return;
+  if(product.inStock===false){notify('This item is currently unavailable.');return}
+  if(product.affiliateLink){notify('Please use the partner-store button for this item.');return}
+  const color=text(variant.color),size=text(variant.size);
+  const bag=getBag();const existing=bag.find(x=>x.id===String(product.id)&&x.color===color&&x.size===size);
+  if(existing)existing.qty=Math.min(99,existing.qty+1);else bag.push({id:String(product.id),qty:1,color,size});
+  if(!write(KEYS.bag,bag)){notify('Browser storage is full. This item could not be saved.');return}
+  renderBagTrigger();renderBag();notify('Added to your bag. Your bag is saved on this device.');
+ }
+ function openBag(){const layer=$('#sgcx-bag-layer');if(!layer)return;layer.classList.add('is-open');layer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('#sgcx-bag-close')?.focus();renderBag()}
+ function closeBag(){const layer=$('#sgcx-bag-layer');if(!layer)return;layer.classList.remove('is-open');layer.setAttribute('aria-hidden','true');document.body.style.overflow='';$('#sgcx-bag-trigger')?.focus()}
+ function renderBagTrigger(){
+  let trigger=$('#sgcx-bag-trigger');if(!trigger){trigger=document.createElement('button');trigger.id='sgcx-bag-trigger';trigger.type='button';trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-controls','sgcx-bag-layer');trigger.addEventListener('click',openBag);document.body.append(trigger)}
+  const qty=getBag().reduce((sum,item)=>sum+item.qty,0);if(trigger.dataset.quantity!==String(qty)){trigger.dataset.quantity=String(qty);trigger.innerHTML='<span aria-hidden="true">▣</span><span>My Bag</span><span class="sgcx-bag-count">'+qty+'</span>'}
+ }
+ function renderBag(){
+  const listNode=$('#sgcx-bag-items');if(!listNode)return;
+  const items=getBag(),products=catalog();listNode.replaceChildren();
+  if(!items.length){const empty=document.createElement('div');empty.id='sgcx-bag-empty';empty.innerHTML='<strong>Your bag is ready</strong>Save products here while you explore. Add more than one item and send one combined order request to the store.';listNode.append(empty)}
+  let subtotal=0,hasUnavailable=false;
+  items.forEach(line=>{
+   const product=productForBag(line,products);const row=document.createElement('article');row.className='sgcx-bag-row';
+   if(!product){hasUnavailable=true;row.innerHTML='<div></div><div><p class="sgcx-bag-name">This product is no longer in the current catalogue.</p><p class="sgcx-bag-meta">Remove this saved bag item to continue.</p></div><button class="sgcx-bag-remove" data-sgcx-action="remove" data-sgcx-id="'+esc(line.id)+'" data-sgcx-color="'+esc(line.color)+'" data-sgcx-size="'+esc(line.size)+'">Remove</button>';listNode.append(row);return}
+   const image=document.createElement('img');image.src=imageOf(product);image.alt=text(product.title);image.loading='lazy';image.referrerPolicy='no-referrer';image.onerror=()=>{image.src='https://placehold.co/160x180/f3eee5/8b7657?text=Saaj'};
+   const copy=document.createElement('div');const name=document.createElement('p');name.className='sgcx-bag-name';name.textContent=text(product.title);const meta=document.createElement('p');meta.className='sgcx-bag-meta';meta.textContent=[text(product.category),line.color?'Colour: '+line.color:'',line.size?'Size: '+line.size:''].filter(Boolean).join(' · ');const price=document.createElement('div');price.className='sgcx-bag-price';price.textContent=money(product.price)+' each';
+   const controls=document.createElement('div');controls.className='sgcx-bag-controls';const dec=document.createElement('button');dec.type='button';dec.textContent='−';dec.setAttribute('aria-label','Decrease quantity');dec.dataset.sgcxAction='dec';const count=document.createElement('span');count.textContent=String(line.qty);const inc=document.createElement('button');inc.type='button';inc.textContent='+';inc.setAttribute('aria-label','Increase quantity');inc.dataset.sgcxAction='inc';[dec,count,inc].forEach(el=>{el.dataset.sgcxId=line.id;el.dataset.sgcxColor=line.color;el.dataset.sgcxSize=line.size});controls.append(dec,count,inc);copy.append(name,meta,price,controls);
+   const remove=document.createElement('button');remove.type='button';remove.className='sgcx-bag-remove';remove.textContent='Remove';remove.dataset.sgcxAction='remove';remove.dataset.sgcxId=line.id;remove.dataset.sgcxColor=line.color;remove.dataset.sgcxSize=line.size;
+   row.append(image,copy,remove);listNode.append(row);subtotal+=Number(product.price||0)*line.qty;if(product.inStock===false||product.affiliateLink)hasUnavailable=true;
+  });
+  const total=$('#sgcx-bag-total strong');if(total)total.textContent=money(subtotal);
+  const order=$('#sgcx-bag-order');if(order)order.disabled=!items.length||hasUnavailable;
+  const note=$('#sgcx-bag-foot .sgcx-bag-note');if(note)note.textContent=hasUnavailable?'Some items are unavailable or require partner-store checkout. Remove them or order them separately. Final availability, delivery charges and payment steps are confirmed by the store.':'This is an order request, not an online payment. The store will confirm availability, delivery charges, final total and payment steps.';
+ }
+ function lineMatches(line,button){return line.id===button.dataset.sgcxId&&line.color===text(button.dataset.sgcxColor)&&line.size===text(button.dataset.sgcxSize)}
+ function bagAction(event){const button=event.target.closest('button[data-sgcx-action]');if(!button)return;const action=button.dataset.sgcxAction;const bag=getBag();const line=bag.find(x=>lineMatches(x,button));if(!line)return;if(action==='remove'){setBag(bag.filter(x=>x!==line));return}if(action==='inc')line.qty=Math.min(99,line.qty+1);if(action==='dec')line.qty=Math.max(1,line.qty-1);setBag(bag)}
+ function whatsappNumber(){
+  let raw='';try{raw=localStorage.getItem('saajGochhWhatsApp_v1')||''}catch{}
+  if(!raw){try{raw=JSON.parse($(('#'+KEYS.embedded))?.textContent||'{}').whatsapp||''}catch{}}
+  return String(raw).replace(/\D/g,'');
+ }
+ function sendBagOrder(){
+  const items=getBag(),products=catalog();if(!items.length)return;
+  const lines=[];let subtotal=0;
+  for(const line of items){const p=productForBag(line,products);if(!p||p.inStock===false||p.affiliateLink){notify('Please remove unavailable or partner-store items before sending this order.');return}const price=Number(p.price||0);subtotal+=price*line.qty;lines.push(`• ${p.title} × ${line.qty} — ${money(price*line.qty)}${line.color?' | Colour: '+line.color:''}${line.size?' | Size: '+line.size:''}`)}
+  const message=['Hello Saaj Gochh! I would like to place an order request.','',...lines,'',`Product subtotal: ${money(subtotal)}`,'Please confirm stock, shipping charges, delivery estimate for my PIN code, applicable COD/return terms, final payable total and payment steps.','I understand this message is an order enquiry; no payment has been made.'].join('\n');
+  const number=whatsappNumber();if(!/^\d{10,15}$/.test(number)){notify('WhatsApp contact is not configured. Please use the product order option.');return}
+  const url='https://wa.me/'+number+'?text='+encodeURIComponent(message);const win=window.open(url,'_blank','noopener,noreferrer');if(!win)window.location.href=url;
+ }
+ function ensureBagUI(){
+  renderBagTrigger();
+  if($('#sgcx-bag-layer'))return;
+  const layer=document.createElement('div');layer.id='sgcx-bag-layer';layer.setAttribute('aria-hidden','true');layer.innerHTML='<aside id="sgcx-bag-panel" role="dialog" aria-modal="true" aria-labelledby="sgcx-bag-title"><header id="sgcx-bag-head"><div><h2 id="sgcx-bag-title">Your shopping bag</h2><p>Keep your favourites together before you contact the store.</p></div><button id="sgcx-bag-close" type="button" aria-label="Close bag">×</button></header><div id="sgcx-bag-items"></div><footer id="sgcx-bag-foot"><div id="sgcx-bag-total"><span>Product subtotal</span><strong>₹0</strong></div><span class="sgcx-bag-note">This is an order request, not an online payment.</span><button id="sgcx-bag-order" type="button">SEND COMBINED ORDER REQUEST ON WHATSAPP</button><button id="sgcx-bag-clear" type="button">Clear my bag</button></footer></aside>';
+  layer.addEventListener('click',e=>{if(e.target===layer)closeBag()});layer.addEventListener('click',bagAction);
+  $('#sgcx-bag-close',layer).addEventListener('click',closeBag);$('#sgcx-bag-order',layer).addEventListener('click',sendBagOrder);$('#sgcx-bag-clear',layer).addEventListener('click',()=>{if(getBag().length&&window.confirm('Clear all items from your bag?'))setBag([])});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sgcx-bag-layer.is-open'))closeBag()});document.body.append(layer);renderBag();
+ }
+ function decorateCards(){
+  const products=catalog();$$('#explore article.group').forEach(card=>{
+   const title=text($('h3',card)?.textContent);if(!title)return;const product=byTitle(title,products);if(!product||product.inStock===false||product.affiliateLink)return;
+   let button=$('[data-sgcx-card-add]',card);if(button)return;
+   button=document.createElement('button');button.type='button';button.className='sgcx-card-add';button.dataset.sgcxCardAdd='1';button.textContent='＋ ADD TO BAG';button.setAttribute('aria-label','Add '+title+' to shopping bag');
+   button.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();addToBag(product)});
+   const body=$('.p-2\\.5',card)||card.lastElementChild;if(body)body.append(button);
+  });
+ }
+ function selectedVariant(dialog){
+  const colorButton=$('button[aria-pressed="true"][aria-label^="Select "]',dialog);const color=text(colorButton?.title||'');
+  const sizeHeading=$$('div,span',dialog).find(el=>el.children.length===0&&text(el.textContent)==='Size');let size='';if(sizeHeading){const sizeArea=sizeHeading.parentElement;const chosen=$('button[aria-pressed="true"]',sizeArea);size=text(chosen?.textContent||'')}
+  return{color,size};
+ }
+ function decorateProductDialogs(){
+  const products=catalog();$$('body [role="dialog"][aria-label]').forEach(dialog=>{
+   const title=text($('h2',dialog)?.textContent||dialog.getAttribute('aria-label'));const product=byTitle(title,products);if(!product||product.inStock===false||product.affiliateLink)return;
+   const actionBox=$('.mt-auto.pt-2.space-y-2',dialog);if(!actionBox||$('[data-sgcx-modal-add]',actionBox))return;
+   const mainAction=actionBox.querySelector('button:disabled');if(mainAction)return;
+   const button=document.createElement('button');button.type='button';button.className='sgcx-modal-add';button.dataset.sgcxModalAdd='1';button.textContent='＋ ADD SELECTED OPTION TO BAG';
+   button.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const unavailable=actionBox.querySelector('button:disabled');if(unavailable){notify('Please select an available option first.');return}addToBag(product,selectedVariant(dialog))});
+   const compare=actionBox.querySelector('.grid.grid-cols-2');if(compare)actionBox.insertBefore(button,compare);else actionBox.append(button);
+  });
+ }
+ function behavior(){
+  const products=catalog();const rec=read(KEYS.recent,[]);const wish=read(KEYS.wishlist,[]);const bag=getBag();
+  const byId=new Map(products.map(p=>[String(p.id),p]));const affinity=new Map();const keywordWeights=new Map();let hasSignals=false;
+  function addSignal(id,weight){const p=byId.get(String(id));if(!p)return;hasSignals=true;const cat=text(p.category);affinity.set(cat,(affinity.get(cat)||0)+weight);const words=[p.title,p.description,p.category].join(' ').toLowerCase().split(/[^a-z0-9\u0980-\u09ff]+/).filter(w=>w.length>3);for(const word of new Set(words))keywordWeights.set(word,(keywordWeights.get(word)||0)+weight*.14)}
+  rec.slice(0,8).forEach((id,i)=>addSignal(id,Math.max(1.5,7-i)*1.35));wish.forEach(id=>addSignal(id,5));bag.forEach(item=>addSignal(item.id,Math.min(4,2+item.qty)));
+  const query=text($('input[aria-label="Search products"]')?.value).toLowerCase();if(query.length>2){hasSignals=true;for(const word of query.split(/\s+/).filter(w=>w.length>2))keywordWeights.set(word,(keywordWeights.get(word)||0)+2)}
+  const excluded=new Set([...rec.slice(0,2).map(String),...wish.map(String),...bag.map(x=>x.id)]);
+  const scored=products.filter(p=>p&&p.id&&p.inStock!==false&&!p.affiliateLink&&!excluded.has(String(p.id))).map((p,index)=>{
+   const category=text(p.category);const hay=[p.title,p.description,p.category].join(' ').toLowerCase();let score=(affinity.get(category)||0)*1.9;
+   for(const [word,weight] of keywordWeights){if(hay.includes(word))score+=weight}
+   if(p.inStock!==false)score+=1.7;if(p.codAvailable)score+=.3;if(p.return7Days)score+=.35;if(p.specialTag)score+=.15;
+   if(!hasSignals)score+=Math.max(0,1-index*.015);
+   return{product:p,score,index,category};
+  }).sort((a,b)=>b.score-a.score||a.index-b.index);
+  const chosen=[],categoryCounts=new Map();for(const item of scored){const penalty=(categoryCounts.get(item.category)||0)*2.4;const adjusted=item.score-penalty;const prior=chosen.find(x=>x.product.id===item.product.id);if(!prior){chosen.push({...item,adjusted});categoryCounts.set(item.category,(categoryCounts.get(item.category)||0)+1)}if(chosen.length>=4)break}
+  return{items:chosen.map(x=>x.product),personalized:hasSignals,anchorCategory:[...affinity.entries()].sort((a,b)=>b[1]-a[1])[0]?.[0]||''};
+ }
+ function openProduct(product){
+  const url=new URL(window.location.href);url.searchParams.delete('q');url.searchParams.delete('cat');url.searchParams.set('item',String(product.id));window.location.assign(url.toString());
+ }
+ function renderRecommendations(){
+  const root=$('#root'),explore=$('#explore');if(!root||!explore)return;
+  let section=$('#sgcx-recommendations');if(!section){section=document.createElement('section');section.id='sgcx-recommendations';section.setAttribute('aria-label','Recommended products');explore.parentNode.insertBefore(section,explore)}
+  const recommendation=behavior();const signature=recommendation.items.map(p=>String(p.id)).join('|')+';'+recommendation.personalized+';'+recommendation.anchorCategory;
+  if(section.dataset.signature===signature)return;section.dataset.signature=signature;section.replaceChildren();
+  if(!recommendation.items.length){section.hidden=true;return}section.hidden=false;
+  const head=document.createElement('div');head.className='sgcx-head';const textBox=document.createElement('div');const kicker=document.createElement('span');kicker.className='sgcx-kicker';kicker.textContent=recommendation.personalized?'YOUR PERSONALIZED EDIT':'DISCOVER THE COLLECTION';const title=document.createElement('h2');title.className='sgcx-title';title.textContent=recommendation.personalized?'Picked for your taste':'A few pieces to explore';const subtitle=document.createElement('p');subtitle.className='sgcx-subtitle';subtitle.textContent=recommendation.personalized?'Suggestions use your recently viewed and saved items on this device.':'A balanced selection across available collections. Your suggestions will adapt as you browse.';textBox.append(kicker,title,subtitle);head.append(textBox);section.append(head);
+  const grid=document.createElement('div');grid.className='sgcx-grid';recommendation.items.forEach(product=>{
+   const card=document.createElement('article');card.className='sgcx-card';const img=document.createElement('img');img.className='sgcx-image';img.loading='lazy';img.referrerPolicy='no-referrer';img.src=imageOf(product);img.alt=text(product.title);img.onerror=()=>{img.src='https://placehold.co/600x450/f3eee5/8b7657?text=Saaj+Gochh'};
+   const copy=document.createElement('div');copy.className='sgcx-copy';const cat=document.createElement('div');cat.className='sgcx-category';cat.textContent=text(product.category)||'Collection';const name=document.createElement('p');name.className='sgcx-name';name.textContent=text(product.title);const price=document.createElement('div');price.className='sgcx-price';price.textContent=money(product.price);const view=document.createElement('button');view.type='button';view.className='sgcx-view';view.textContent='VIEW DETAILS';view.addEventListener('click',()=>openProduct(product));copy.append(cat,name,price,view);if(!product.affiliateLink&&product.inStock!==false){const add=document.createElement('button');add.type='button';add.className='sgcx-card-add';add.textContent='＋ ADD TO BAG';add.addEventListener('click',()=>addToBag(product));copy.append(add)}card.append(img,copy);grid.append(card);
+  });section.append(grid);
+ }
+ function install(){ensureBagUI();decorateCards();decorateProductDialogs();renderRecommendations();}
+ function start(){
+  install();let queued=false;const observer=new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;install()})});observer.observe(document.body,{childList:true,subtree:true});
+  document.addEventListener('input',e=>{if(e.target.matches('input[aria-label="Search products"]')){const section=$('#sgcx-recommendations');if(section)section.dataset.signature='';renderRecommendations()}});
+  window.addEventListener('storage',e=>{if([KEYS.products,KEYS.wishlist,KEYS.recent,KEYS.bag].includes(e.key)){const section=$('#sgcx-recommendations');if(section)section.dataset.signature='';install()}});
+  window.addEventListener('pageshow',()=>{const section=$('#sgcx-recommendations');if(section)section.dataset.signature='';install()});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script>
 
 </body></html>
