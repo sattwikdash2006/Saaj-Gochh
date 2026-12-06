@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "title": "Christmas special offer",
+  "subtitle": "",
+  "badge": "SPECIAL EDIT",
+  "discountType": "percent",
+  "discountValue": 5,
+  "minSpend": 0,
+  "maxDiscount": 0,
+  "scope": "all",
+  "category": "",
+  "productIds": "",
+  "coupon": "",
+  "startAt": "",
+  "endAt": "",
+  "cta": "EXPLORE THE EDIT",
+  "finePrint": "Offer subject to availability. Terms apply.",
+  "showCalculator": true,
+  "updatedAt": "2026-12-06T14:21:49.967Z"
+}
