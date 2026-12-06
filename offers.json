@@ -1,7 +1,7 @@
 {
-  "enabled": false,
-  "title": "Christmas special offer",
-  "subtitle": "",
+  "enabled": true,
+  "title": "CHRISTMAS SPECIAL OFFER",
+  "subtitle": "GET 5% OFF...ALL PRODUCT",
   "badge": "SPECIAL EDIT",
   "discountType": "percent",
   "discountValue": 5,
@@ -15,9 +15,9 @@
   "endAt": "",
   "cta": "EXPLORE THE EDIT",
   "finePrint": "Offer subject to availability. Terms apply.",
-  "showCalculator": true,
-  "showCardBadges": false,
-  "showSavings": false,
+  "showCalculator": false,
+  "showCardBadges": true,
+  "showSavings": true,
   "minSpend": 0,
-  "updatedAt": "2026-12-06T14:43:00.322Z"
+  "updatedAt": "2026-12-06T15:01:21.332Z"
 }
