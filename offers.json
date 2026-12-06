@@ -16,8 +16,8 @@
   "cta": "EXPLORE THE EDIT",
   "finePrint": "Offer subject to availability. Terms apply.",
   "showCalculator": true,
-  "showCardBadges": true,
-  "showSavings": true,
+  "showCardBadges": false,
+  "showSavings": false,
   "minSpend": 0,
-  "updatedAt": "2026-12-06T14:41:39.963Z"
+  "updatedAt": "2026-12-06T14:43:00.322Z"
 }
