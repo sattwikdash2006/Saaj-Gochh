@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796471781048,
+  "updatedAt": 1796616471648,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -1900,14 +1900,9 @@
       "images": [
         "./images/products/item-1796017452433-1-mx2uf49s.jpg"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -13260,9 +13255,14 @@
         "https://images.meesho.com/images/products/1109977390/iv7cu_512.webp?width=360",
         "https://images.meesho.com/images/products/1177410907/aaroz_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
