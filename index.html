@@ -29694,7 +29694,6 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 	const [marginVal, setMarginVal] = (0, import_react.useState)(() => safeGetItem(STORAGE_KEYS.MEESHO_MARGIN_VAL) || "0");
 	const [marginType, setMarginType] = (0, import_react.useState)(() => safeGetItem(STORAGE_KEYS.MEESHO_MARGIN_TYPE) === "pct" ? "pct" : "flat");
 	const [autoPublish, setAutoPublish] = (0, import_react.useState)(() => safeGetItem(STORAGE_KEYS.MEESHO_AUTO_PUB) === "1");
-	const [promoteOnInsta, setPromoteOnInsta] = (0, import_react.useState)(false);
 	const [storeUrl, setStoreUrl] = (0, import_react.useState)(() => getDefaultStoreUrlForBookmarklet());
 	const [meeshoStatus, setMeeshoStatus] = (0, import_react.useState)("");
 	const [isImportingMeesho, setIsImportingMeesho] = (0, import_react.useState)(false);
@@ -29756,7 +29755,6 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 		setCodAvailable(true);
 		setReturn7Days(true);
 		setPhotos([]);
-		setPromoteOnInsta(false);
 		setVideoUrl("");
 		setYoutubeId("");
 		setVideoFile(null);
@@ -29839,7 +29837,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 				codAvailable: true,
 				return7Days: true,
 				featureSummary: generateLocalFeatureSummary(nextDesc, nextTitle).rows
-			}, false, promoteOnInsta);
+			}, false);
 			if (saved === false) {
 				setMeeshoStatus("Auto-publish failed. Check GitHub settings, then publish again.");
 				return;
@@ -30199,7 +30197,7 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 				affiliateLink: cleanAff || void 0,
 				featureSummary: finalSpecs,
 				variantMap: finalVariantMap || void 0
-			}, Boolean(editingProduct), promoteOnInsta);
+			}, Boolean(editingProduct));
 			if (saved === false) return;
 			if (!editingProduct) resetFormFields();
 		} catch (err) {
@@ -30621,19 +30619,6 @@ var AdminEditorTab = ({ editingProduct, pendingMeeshoPayload, onConsumeMeeshoPay
 									className: "w-3.5 h-3.5 accent-zinc-900 rounded-[3px]"
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "7-Day Return" })]
 							})
-						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
-						className: "mt-2 flex items-center gap-2.5 rounded-lg border border-pink-200 bg-pink-50 px-3 py-3 text-xs font-semibold text-zinc-800 cursor-pointer",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-								type: "checkbox",
-								checked: promoteOnInsta,
-								onChange: (e) => setPromoteOnInsta(e.target.checked),
-								className: "h-4 w-4 accent-pink-600"
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Promote on Insta" }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "ml-auto text-[10px] font-normal text-zinc-500", children: "Send product details to Instagram automation" })
 						]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -31439,8 +31424,8 @@ var AdminDashboard = ({ isOpen, products, defaultWhatsapp, isOwnerUnlocked, pend
 								editingProduct,
 								pendingMeeshoPayload,
 								onConsumeMeeshoPayload,
-								onSaveProduct: async (prod, isEdit, promoteForInsta) => {
-									const saved = await onSaveProduct(prod, isEdit, promoteForInsta);
+								onSaveProduct: async (prod, isEdit) => {
+									const saved = await onSaveProduct(prod, isEdit);
 									if (saved === false) return false;
 									setEditingProduct(null);
 									setActiveTab("products");
@@ -31840,46 +31825,7 @@ function App() {
 			stealthTapRef.current.count = 0;
 		}, 1600);
 	};
-	const sendInstaPromotionWebhook = async (product) => {
-		const rawImage = Array.isArray(product?.images) ? product.images[0] : (product?.image || "");
-		let publicImage = "";
-		if (typeof rawImage === "string" && rawImage.trim()) {
-			const imageValue = rawImage.trim();
-			if (/^https?:\/\//i.test(imageValue)) publicImage = imageValue;
-			else if (!/^(data:|blob:)/i.test(imageValue)) {
-				try {
-					const base = window.location.origin && window.location.origin !== "null"
-						? window.location.href
-						: "https://sattwikdash2006.github.io/Saaj-Gochh/";
-					publicImage = new URL(imageValue, base).href;
-				} catch {
-					publicImage = new URL(imageValue.replace(/^\.\//, ""), "https://sattwikdash2006.github.io/Saaj-Gochh/").href;
-				}
-			}
-		}
-		const payload = {
-			title: String(product?.title || ""),
-			price: Number(product?.price) || 0,
-			image: publicImage,
-			source: "Saaj-Gochh-Admin"
-		};
-		try {
-			// text/plain + no-cors avoids a browser preflight for this simple cross-origin webhook.
-			// Pabbly receives the JSON string; no response body is readable in no-cors mode.
-			await fetch("https://connect.pabbly.com/webhook-listener/webhook/IjU3NjMwNTZlMDYzMzA0MzE1MjY0NTUzZCI_3D_pc/IjU3NjcwNTZhMDYzNzA0M2Q1MjZlNTUzZDUxMzIi_pc", {
-				method: "POST",
-				mode: "no-cors",
-				headers: { "Content-Type": "text/plain;charset=UTF-8" },
-				body: JSON.stringify(payload),
-				keepalive: true
-			});
-			return true;
-		} catch (err) {
-			console.warn("Instagram promotion webhook could not be sent:", err);
-			return false;
-		}
-	};
-	const saveAndSyncProducts = async (nextProducts, toastText, promoteProductId = "") => {
+	const saveAndSyncProducts = async (nextProducts, toastText) => {
 		const gh = getStoredGitHubConfig();
 		const hasGitHub = Boolean(gh.token && gh.repo);
 		let productsToSave = nextProducts;
@@ -31900,13 +31846,6 @@ function App() {
 			return false;
 		}
 		setProducts(productsToSave);
-		if (promoteProductId) {
-			const promotedProduct = productsToSave.find((item) => String(item.id) === String(promoteProductId));
-			if (promotedProduct) {
-				const sent = await sendInstaPromotionWebhook(promotedProduct);
-				if (!sent) showToast("Product saved, but Instagram promotion webhook could not be sent.");
-			}
-		}
 		if (typeof BroadcastChannel !== "undefined") {
 			const ch = new BroadcastChannel("saajgochh_sync_v1");
 			ch.postMessage({ type: "SYNC_CATALOG", updatedAt: ts });
@@ -32398,9 +32337,9 @@ function App() {
 					setIsAdminOpen(false);
 					showToast("Admin Console locked.");
 				},
-				onSaveProduct: async (product, isEdit, promoteForInsta = false) => {
+				onSaveProduct: async (product, isEdit) => {
 					const next = isEdit ? products.map((p) => p.id === product.id ? product : p) : [product, ...products];
-					return await saveAndSyncProducts(next, isEdit ? "Product updated!" : "New product published!", promoteForInsta ? product.id : "");
+					return await saveAndSyncProducts(next, isEdit ? "Product updated!" : "New product published!");
 				},
 				onToggleStock: (id) => {
 					const next = products.map((p) => p.id === id ? {
