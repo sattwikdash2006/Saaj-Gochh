@@ -35086,20 +35086,35 @@ const style=document.createElement('style');style.textContent=styles;document.he
 })();
 </script>
 
-<script id="sg-bulk-price-manager-v1">
+<script id="sg-bulk-price-manager-v2">
 (function(){
  'use strict';
- if(window.__SG_BULK_PRICE_MANAGER__)return;window.__SG_BULK_PRICE_MANAGER__=true;
- const KEY='saajGochhProducts_v1';
+ if(window.__SG_BULK_PRICE_MANAGER_V2__)return;window.__SG_BULK_PRICE_MANAGER_V2__=true;
+ const KEY='saajGochhProducts_v1', TS='saajGochhUpdatedAt_v1';
+ const REPO_KEY='saajGochhGitHubRepo_v1',TOKEN_KEY='saajGochhGitHubToken_v1',BRANCH_KEY='saajGochhGitHubBranch_v1';
  const $=(s,r=document)=>r.querySelector(s);
- const money=n=>'₹'+Number(n||0).toLocaleString('en-IN');
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function getProducts(){
   try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(Array.isArray(x))return x;if(Array.isArray(x?.products))return x.products}catch(e){}
   try{const x=JSON.parse($('#saaj-embedded-catalog')?.textContent||'{}');return Array.isArray(x.products)?x.products:[]}catch(e){return []}
  }
- function save(products){
-  try{localStorage.setItem(KEY,JSON.stringify(products));localStorage.setItem('saajGochhUpdatedAt_v1',String(Date.now()));return true}catch(e){alert('Browser storage is full or unavailable.');return false}
+ function saveLocal(products){try{localStorage.setItem(KEY,JSON.stringify(products));localStorage.setItem(TS,String(Date.now()));return true}catch(e){alert('Browser storage is full or unavailable.');return false}}
+ function ghConfig(){return{repo:(localStorage.getItem(REPO_KEY)||'sattwikdash2006/Saaj-Gochh').trim(),token:(localStorage.getItem(TOKEN_KEY)||'').trim(),branch:(localStorage.getItem(BRANCH_KEY)||'').trim()}}
+ function b64(s){const bytes=new TextEncoder().encode(s);let bin='';for(let i=0;i<bytes.length;i+=32768)bin+=String.fromCharCode(...bytes.subarray(i,i+32768));return btoa(bin)}
+ async function publishCatalog(products){
+  const gh=ghConfig();if(!gh.token)throw new Error('GitHub token paoa jayni. Admin Dashboard → Settings-e giye GitHub connect koro.');
+  if(!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(gh.repo))throw new Error('GitHub repository format thik noy.');
+  const headers={Authorization:'Bearer '+gh.token,Accept:'application/vnd.github+json','Content-Type':'application/json','X-GitHub-Api-Version':'2022-11-28'};
+  let branch=gh.branch;
+  if(!branch){const r=await fetch('https://api.github.com/repos/'+gh.repo,{headers});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.message||'GitHub repository access kora jacche na.');branch=d.default_branch||'main';localStorage.setItem(BRANCH_KEY,branch)}
+  const url='https://api.github.com/repos/'+gh.repo+'/contents/catalog.json';
+  const current=await fetch(url+'?ref='+encodeURIComponent(branch),{headers});let sha='';
+  if(current.ok)sha=(await current.json()).sha||'';else if(current.status!==404){const d=await current.json().catch(()=>({}));throw new Error(d.message||'Existing catalog.json read kora jacche na.');}
+  const payload={updatedAt:Date.now(),whatsapp:localStorage.getItem('saajGochhWhatsApp_v1')||'918670234616',products};
+  const put=await fetch(url,{method:'PUT',headers,body:JSON.stringify({message:'Update Saaj Gochh product prices',content:b64(JSON.stringify(payload,null,2)),branch,...(sha?{sha}:{})})});
+  const result=await put.json().catch(()=>({}));if(!put.ok)throw new Error(result.message||'GitHub publish failed ('+put.status+').');
+  localStorage.setItem(TS,String(payload.updatedAt));
+  return payload;
  }
  function mount(){
   const admin=$('[aria-label="Admin Dashboard"]');if(!admin)return;
@@ -35109,49 +35124,42 @@ const style=document.createElement('style');style.textContent=styles;document.he
   admin.append(launch);launch.addEventListener('click',open);
  }
  function open(){
-  $('#sg-price-manager')?.remove();const products=getProducts();
+  $('#sg-price-manager')?.remove();let products=getProducts();
   const back=document.createElement('div');back.id='sg-price-manager';
   back.style.cssText='position:fixed;inset:0;z-index:10002;background:#09090bd9;display:flex;align-items:center;justify-content:center;padding:14px;font:13px system-ui;color:#18181b';
   back.innerHTML=`<section style="background:#fff;width:min(900px,100%);max-height:92vh;overflow:auto;border-radius:12px;padding:20px;box-shadow:0 20px 70px #0006">
-   <header style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #eee;padding-bottom:12px"><div><h2 style="font:700 21px Georgia;margin:0">Price Manager</h2><p style="margin:5px 0 0;color:#777">Increase/decrease every product at once or edit items individually.</p></div><button data-close style="font-size:25px;background:none;cursor:pointer">×</button></header>
-   <div style="background:#faf5eb;border:1px solid #ead9b8;padding:13px;border-radius:8px;margin:15px 0">
-    <b>Bulk price command</b><p style="color:#655;margin:5px 0 10px">Examples: <code>+10%</code> · <code>-5%</code> · <code>+100</code> · <code>-50</code> (applies to all items)</p>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><input id="sg-price-command" placeholder="e.g. +10% or -100" style="flex:1;min-width:180px;border:1px solid #ccc;border-radius:6px;padding:10px"><button data-apply style="background:#18181b;color:white;border-radius:6px;padding:10px 15px;font-weight:700;cursor:pointer">Apply to all</button></div>
-   </div>
+   <header style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #eee;padding-bottom:12px"><div><h2 style="font:700 21px Georgia;margin:0">Price Manager</h2><p style="margin:5px 0 0;color:#777">Bulk command or individual product price update.</p></div><button data-close style="font-size:25px;background:none;cursor:pointer">×</button></header>
+   <div style="background:#faf5eb;border:1px solid #ead9b8;padding:13px;border-radius:8px;margin:15px 0"><b>Bulk price command</b><p style="color:#655;margin:5px 0 10px">Examples: <code>+10%</code> · <code>-5%</code> · <code>+100</code> · <code>-50</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="sg-price-command" placeholder="e.g. +10% or -100" style="flex:1;min-width:180px;border:1px solid #ccc;border-radius:6px;padding:10px"><button data-apply style="background:#18181b;color:white;border-radius:6px;padding:10px 15px;font-weight:700;cursor:pointer">Apply to all</button></div></div>
    <div style="display:flex;gap:8px;align-items:center;justify-content:space-between;margin:10px 0"><b>Individual item prices</b><span style="color:#777">${products.length} products</span></div>
-   <div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><input id="sg-price-search" placeholder="Search product..." style="flex:1;min-width:180px;border:1px solid #ddd;border-radius:6px;padding:9px"><button data-save style="background:#15803d;color:white;padding:10px 16px;border-radius:6px;font-weight:700;cursor:pointer">Save all changes</button></div>
-   <div id="sg-price-rows" style="display:grid;gap:7px"></div>
-   <p style="font-size:11px;color:#888;margin-top:12px">Changes are saved in this browser and the storefront will reload to show updated prices. For a live hosted website, publish/sync the updated catalog using your existing admin backup or sync process.</p>
+   <div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><input id="sg-price-search" placeholder="Search product..." style="flex:1;min-width:180px;border:1px solid #ddd;border-radius:6px;padding:9px"><button data-save style="background:#15803d;color:white;padding:10px 16px;border-radius:6px;font-weight:700;cursor:pointer">Save & Publish for all customers</button></div>
+   <div id="sg-price-rows" style="display:grid;gap:7px"></div><p id="sg-price-status" style="font-size:12px;color:#555;margin-top:12px">Save & Publish writes catalog.json to the connected GitHub repository. Customer pages check for updates every 30 seconds.</p>
   </section>`;
-  document.body.append(back);
-  const rows=$('#sg-price-rows',back);
-  function render(filter=''){
-   rows.innerHTML='';
-   products.forEach((p,i)=>{if(!String(p.title||'').toLowerCase().includes(filter.toLowerCase()))return;
-    const row=document.createElement('div');row.dataset.index=i;row.style.cssText='display:grid;grid-template-columns:minmax(0,1fr) 125px 72px 72px;gap:7px;align-items:center;border:1px solid #eee;border-radius:7px;padding:8px';
-    row.innerHTML=`<div style="min-width:0"><b style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.title||'Untitled')}</b><small style="color:#888">${esc(p.category||'')}</small></div><label style="font-size:10px;color:#777">Price (₹)<input data-price type="number" min="0" step="1" value="${Number(p.price)||0}" style="display:block;width:100%;padding:8px;border:1px solid #ccc;border-radius:5px;color:#111;font-size:13px"></label><button data-change="+10%" style="padding:8px;background:#ecfdf5;border-radius:5px;color:#166534;cursor:pointer">+10%</button><button data-change="-10%" style="padding:8px;background:#fff1f2;border-radius:5px;color:#9f1239;cursor:pointer">−10%</button>`;
-    rows.append(row);
-   });
-  }
-  render();
-  $('#sg-price-search',back).addEventListener('input',e=>render(e.target.value));
-  back.addEventListener('click',e=>{
-   if(e.target===back||e.target.closest('[data-close]'))back.remove();
-   const change=e.target.closest('[data-change]');if(change){const row=change.closest('[data-index]'),i=Number(row.dataset.index),input=$('[data-price]',row);const v=Number(input.value)||0;input.value=Math.max(0,Math.round(v*(1+parseFloat(change.dataset.change)/100)));}
-   if(e.target.closest('[data-apply]')){
-    const raw=$('#sg-price-command',back).value.trim(),m=raw.match(/^([+-])\s*(\d+(?:\.\d+)?)\s*(%)?$/);
-    if(!m){alert('Use a command like +10%, -5%, +100 or -50.');return}
-    const amount=Number(m[2]),sign=m[1]==='+'?1:-1,isPct=!!m[3];
-    products=products.map(p=>({...p,price:Math.max(0,Math.round((Number(p.price)||0)+(isPct?(Number(p.price)||0)*amount/100:amount)*sign))}));
-    render($('#sg-price-search',back).value);$('#sg-price-command',back).value='';
-   }
+  document.body.append(back);const rows=$('#sg-price-rows',back),status=$('#sg-price-status',back);
+  function render(filter=''){rows.innerHTML='';products.forEach((p,i)=>{if(!String(p.title||'').toLowerCase().includes(filter.toLowerCase()))return;const row=document.createElement('div');row.dataset.index=i;row.style.cssText='display:grid;grid-template-columns:minmax(0,1fr) 125px 72px 72px;gap:7px;align-items:center;border:1px solid #eee;border-radius:7px;padding:8px';row.innerHTML=`<div style="min-width:0"><b style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(p.title||'Untitled')}</b><small style="color:#888">${esc(p.category||'')}</small></div><label style="font-size:10px;color:#777">Price (₹)<input data-price type="number" min="0" step="1" value="${Number(p.price)||0}" style="display:block;width:100%;padding:8px;border:1px solid #ccc;border-radius:5px;color:#111;font-size:13px"></label><button data-change="+10%" style="padding:8px;background:#ecfdf5;border-radius:5px;color:#166534;cursor:pointer">+10%</button><button data-change="-10%" style="padding:8px;background:#fff1f2;border-radius:5px;color:#9f1239;cursor:pointer">−10%</button>`;rows.append(row)})}
+  render();$('#sg-price-search',back).addEventListener('input',e=>render(e.target.value));
+  back.addEventListener('click',async e=>{
+   if(e.target===back||e.target.closest('[data-close]')){back.remove();return}
+   const change=e.target.closest('[data-change]');if(change){const row=change.closest('[data-index]'),input=$('[data-price]',row),v=Number(input.value)||0;input.value=Math.max(0,Math.round(v*(1+parseFloat(change.dataset.change)/100)))}
+   if(e.target.closest('[data-apply]')){const raw=$('#sg-price-command',back).value.trim(),m=raw.match(/^([+-])\s*(\d+(?:\.\d+)?)\s*(%)?$/);if(!m){alert('Use +10%, -5%, +100 or -50.');return}const amount=Number(m[2]),sign=m[1]==='+'?1:-1,isPct=!!m[3];products=products.map(p=>({...p,price:Math.max(0,Math.round((Number(p.price)||0)+(isPct?(Number(p.price)||0)*amount/100:amount)*sign))}));render($('#sg-price-search',back).value);$('#sg-price-command',back).value=''}
    if(e.target.closest('[data-save]')){
     rows.querySelectorAll('[data-index]').forEach(row=>{const i=Number(row.dataset.index),v=Number($('[data-price]',row).value);if(Number.isFinite(v)&&v>=0)products[i]={...products[i],price:Math.round(v)}});
-    if(save(products)){back.remove();alert('Prices saved. The page will reload to update the storefront.');location.reload()}
+    if(!saveLocal(products))return;const btn=$('[data-save]',back);btn.disabled=true;btn.textContent='Publishing…';status.textContent='Publishing shared catalog to GitHub…';
+    try{const payload=await publishCatalog(products);try{const bc=new BroadcastChannel('saajgochh_sync_v1');bc.postMessage({type:'SYNC_CATALOG'});bc.close()}catch{};status.textContent='Published successfully. All customers will receive the updated prices on refresh; already-open pages update within about 30 seconds.';back.remove();alert('Price update successful! All customer devices will receive the new prices within about 30 seconds or when they open/refresh the website.');location.reload()}
+    catch(err){btn.disabled=false;btn.textContent='Retry Publish';status.textContent='Local save hoyeche, kintu public publish hoyni: '+(err.message||'GitHub error');alert('Price browser-e save hoyeche, kintu customer-der jonno publish hoyni.\n\n'+(err.message||''))}
    }
   });
  }
  const observer=new MutationObserver(mount);observer.observe(document.documentElement,{childList:true,subtree:true});mount();
+})();
+</script>
+
+<script id="sg-shared-catalog-live-refresh-v1">
+(function(){
+ 'use strict';if(window.__SG_SHARED_CATALOG_REFRESH__)return;window.__SG_SHARED_CATALOG_REFRESH__=true;
+ if(location.protocol==='file:')return;
+ const KEY='saajGochhProducts_v1',TS='saajGochhUpdatedAt_v1';let busy=false;
+ async function refresh(){if(busy||document.visibilityState==='hidden')return;busy=true;try{const response=await fetch('./catalog.json?_sgv='+Date.now(),{cache:'no-store'});if(!response.ok)return;const data=await response.json();if(!data||!Array.isArray(data.products))return;const remoteTime=Number(data.updatedAt||0),localTime=Number(localStorage.getItem(TS)||0);if(remoteTime>0&&remoteTime!==localTime){localStorage.setItem(KEY,JSON.stringify(data.products));localStorage.setItem(TS,String(remoteTime));if(data.whatsapp)localStorage.setItem('saajGochhWhatsApp_v1',String(data.whatsapp));try{const channel=new BroadcastChannel('saajgochh_sync_v1');channel.postMessage({type:'SYNC_CATALOG'});channel.close()}catch{};window.dispatchEvent(new StorageEvent('storage',{key:KEY,newValue:JSON.stringify(data.products)}))}}catch(error){console.warn('Shared catalog refresh failed:',error)}finally{busy=false}}
+ refresh();window.setInterval(refresh,30000);window.addEventListener('focus',refresh);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refresh()});
 })();
 </script>
 
