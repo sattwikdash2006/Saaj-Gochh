@@ -6,10 +6,10 @@
       "id": "LEGACY-SG-MXCW0FYD-YQ0N",
       "name": "CHRISTMAS SPECIAL OFFER",
       "headline": "CHRISTMAS SPECIAL OFFER",
-      "description": "GET 5% OFF...ALL PRODUCT",
+      "description": "GET 5% OFF...ALL PRODUCT...WELCOME to SAAJ GOCHH",
       "badge": "FESTIVE DEAL",
       "enabled": true,
-      "scope": "category",
+      "scope": "all",
       "categories": [
         "Home Decor",
         "Western Wear"
@@ -49,5 +49,5 @@
   "showSavings": true,
   "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-07T07:34:56.853Z"
+  "updatedAt": "2026-12-07T07:38:49.037Z"
 }
