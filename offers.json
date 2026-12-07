@@ -1,5 +1,35 @@
 {
+  "version": 3,
   "enabled": true,
+  "offers": [
+    {
+      "id": "LEGACY-SG-MXCW0FYD-YQ0N",
+      "name": "CHRISTMAS SPECIAL OFFER",
+      "headline": "CHRISTMAS SPECIAL OFFER",
+      "description": "GET 5% OFF...ALL PRODUCT",
+      "badge": "FESTIVE DEAL",
+      "enabled": true,
+      "scope": "category",
+      "categories": [
+        "Home Decor",
+        "Western Wear"
+      ],
+      "productIds": [],
+      "excludeProductIds": [],
+      "discountType": "percent",
+      "discountValue": 5,
+      "maxDiscount": 0,
+      "minProductPrice": 0,
+      "startAt": "",
+      "endAt": "",
+      "priority": 10,
+      "stackable": false,
+      "showCardBadge": true,
+      "showSavings": true,
+      "cta": "GET NOW",
+      "finePrint": "Offer subject to availability. Terms apply."
+    }
+  ],
   "title": "CHRISTMAS SPECIAL OFFER",
   "subtitle": "GET 5% OFF...ALL PRODUCT",
   "badge": "SPECIAL EDIT",
@@ -10,7 +40,6 @@
   "scope": "all",
   "category": "",
   "productIds": "",
-  "coupon": "",
   "startAt": "",
   "endAt": "",
   "cta": "EXPLORE THE EDIT",
@@ -18,6 +47,7 @@
   "showCalculator": false,
   "showCardBadges": true,
   "showSavings": true,
+  "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-06T15:01:21.332Z"
+  "updatedAt": "2026-12-07T06:30:03.147Z"
 }
