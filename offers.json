@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "enabled": false,
+  "enabled": true,
   "offers": [
     {
       "id": "LEGACY-SG-MXCW0FYD-YQ0N",
@@ -8,7 +8,7 @@
       "headline": "CHRISTMAS SPECIAL OFFER",
       "description": "GET 5% OFF...ALL PRODUCT",
       "badge": "FESTIVE DEAL",
-      "enabled": false,
+      "enabled": true,
       "scope": "category",
       "categories": [
         "Home Decor",
@@ -49,5 +49,5 @@
   "showSavings": true,
   "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-07T07:33:21.824Z"
+  "updatedAt": "2026-12-07T07:34:56.853Z"
 }
