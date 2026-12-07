@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796652447126,
+  "updatedAt": 1796652586891,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13306,9 +13306,9 @@
       "title": "Mz Store Lotus motif  Urli Bowl Set with Floating Diya | Urli for Home Decor and Festival Decor for Floating Flowers Diya - 9 Pieces",
       "price": 1304,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "New Arrival",
       "category": "Home Decor",
-      "description": "Mz Store Lotus motif  Urli Bowl Set with Floating Diya | Urli for Home Decor and Festival Decor for Floating Flowers Diya - 9 Pieces",
+      "description": "Mz Store Lotus motif  Urli Bowl Set with Floating Diya | Urli for Home Decor and Festival Decor for Floating Flowers Diya - 9 Pieces\nName: Mz Store Lotus motif  Urli Bowl Set with Floating Diya | Urli for Home Decor and Festival Decor for Floating Flowers Diya - 9 Pieces\nMaterial: Metal\nProduct Breadth: 0.5 Inch\nProduct Height: 0.5 Inch\nProduct Length: 0.5 Inch\nNet Quantity (N): 1\nUrlis or Urlis as they are popularly known are used as a decorative bowls to float flowers and candles especially at the entrance of your home as a daily ritual, during festivals and special occasions.\nBeautify your home with this traditional Indian decorative design. Excellent unique for decoration in Diwali, No matter how you use the Handmade iron Urli, you're certain to be impressed with its quality!\nThe item is highly durable, elegant and a wonderful addition to your Home Decor. This can be placed in the area of interior designs as home decor.\nGreat for gifting during weddings, anniversaries, house warming ceremonies, new venture, award ceremonies etc\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/592704601/0tesu_512.avif?width=512",
         "https://images.meesho.com/images/products/592704601/1bpa9_512.avif?width=512",
@@ -13331,15 +13331,41 @@
         "https://images.meesho.com/images/products/1066597868/abkbo_512.webp?width=360",
         "https://images.meesho.com/images/products/1087760834/nanyw_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 0.5 Inch × Height: 0.5 Inch × Length: 0.5 Inch",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Gifting during weddings",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Mz Store Lotus motif Urli Bowl Set with Floating Diya | Urli for Home Decor and Festival Decor for Floating Flowers Diya - 9 Pieces",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
