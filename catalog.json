@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796652620294,
+  "updatedAt": 1796652706413,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13331,9 +13331,14 @@
         "https://images.meesho.com/images/products/1066597868/abkbo_512.webp?width=360",
         "https://images.meesho.com/images/products/1087760834/nanyw_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -13374,7 +13379,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Others",
-      "description": "Peacock Candle Holder Diya Stand for Home Temple Décor | Handcrafted Metal Tealight Holder for Pooja, Diwali & Festive Decoration",
+      "description": "Peacock Candle Holder Diya Stand for Home Temple Décor | Handcrafted Metal Tealight Holder for Pooja, Diwali & Festive Decoration\nName: Peacock Candle Holder Diya Stand for Home Temple Décor | Handcrafted Metal Tealight Holder for Pooja, Diwali & Festive Decoration\nMaterial: Metal\nType: Candlestick Holders\nProduct Breadth: 10 cm\nProduct Height: 21 cm\nProduct Length: 8 cm\nNet Quantity (N): 2\nProduct Highlights: ✔ Beautiful Peacock Design ✔ Elegant Golden Finish ✔ Decorative Diya / Tealight Holder ✔ Traditional Indian Home Décor ✔ Pooja Room & Home Temple Decoration ✔ Diwali & Festival Decoration ✔ Living Room & Table Décor ✔ Attractive Decorative Showpiece Meesho Search Keywords: Peacock Diya Stand, Peacock Candle Holder, Peacock Tealight Holder, Metal Diya Stand, Decorative Diya Stand, Diya Holder for Home, Pooja Room Decor, Home Temple Decor, Diwali Decoration Items, Festival Home Decor, Traditional Home Decor, Indian Traditional Decor, Peacock Home Decor, Decorative Candle Stand, Tealight Candle Holder, Pooja Decoration Items, Table Decor Showpiece, Living Room Decor, Festive Decoration, Housewarming Gift, Diwali Gift, Wedding Gift, Metal Home Decor, Peacock Showpiece, Traditional Diya Holder.\n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1044871729/vcthx_512.avif?width=512",
         "https://images.meesho.com/images/products/1044871729/qxutl_512.avif?width=512",
@@ -13397,15 +13402,41 @@
         "https://images.meesho.com/images/products/1171995715/hrjik_512.webp?width=360",
         "https://images.meesho.com/images/products/592704601/0tesu_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material",
+          "detail": "Metal",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Type",
+          "detail": "Candlestick Holders",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "2",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Product Highlights",
+          "detail": "✔ Beautiful Peacock Design ✔ Elegant Golden Finish ✔ Decorative Diya / Tealight Holder ✔ Traditional Indian Home Décor ✔ Pooja Room & Home Temple Decoration ✔ Diwali & Festival Decoration ✔ Living Room & Table Décor ✔ Attractive Decorative Showpiece Meesho Search Keywords: Peacock Diya Stand, Peacock Candle Holder, Peacock Tealight Holder, Metal Diya Stand, Decorative Diya Stand, Diya Holder for Home, Pooja Room Decor, Home Temple Decor, Diwali Decoration Items, Festival Home Decor, Traditional Home Decor, Indian Traditional Decor, Peacock Home Decor, Decorative Candle Stand, Tealight Candle Holder, Pooja Decoration Items, Table Decor Showpiece, Living Room Decor, Festive Decoration, Housewarming Gift, Diwali Gift, Wedding Gift, Metal Home Decor, Peacock Showpiece, Traditional Diya Holder.",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Dimensions (L × H × B)",
+          "detail": "Breadth: 10 cm × Height: 21 cm × Length: 8 cm",
+          "group": "Dimensions & Sizing"
+        }
+      ]
     }
   ]
 }
