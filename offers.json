@@ -20,9 +20,9 @@
       "discountValue": 5,
       "maxDiscount": 0,
       "minProductPrice": 0,
-      "startAt": "",
-      "endAt": "",
-      "timerEnabled": false,
+      "startAt": "2026-12-07T00:00",
+      "endAt": "2026-12-31T19:30",
+      "timerEnabled": true,
       "timerLabel": "OFFER ENDS IN",
       "timerStyle": "minimal",
       "timerBackground": "#000000",
@@ -55,5 +55,5 @@
   "showSavings": true,
   "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-08T10:07:39.444Z"
+  "updatedAt": "2026-12-08T10:13:11.593Z"
 }
