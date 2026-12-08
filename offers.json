@@ -27,7 +27,7 @@
       "timerStyle": "pill",
       "timerBackground": "#000000",
       "timerText": "#585550",
-      "timerAccent": "#fafafa",
+      "timerAccent": "#868740",
       "priority": 10,
       "stackable": false,
       "showCardBadge": true,
@@ -55,5 +55,5 @@
   "showSavings": true,
   "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-08T10:15:08.064Z"
+  "updatedAt": "2026-12-08T10:34:18.275Z"
 }
