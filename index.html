@@ -35214,4 +35214,168 @@ const style=document.createElement('style');style.textContent=styles;document.he
 })();
 </script>
 
+<style id="sg-countdown-10-spots-styles">
+.sg-countdown-spot{box-sizing:border-box;width:100%;max-width:1380px;margin:10px auto 16px;padding:0 22px;position:relative;z-index:2}
+.sg-countdown-spot-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0;padding:10px 14px;border:1px solid var(--sg-timer-accent,#a66f12);border-radius:9px;background:var(--sg-timer-bg,#fff4da);color:var(--sg-timer-text,#302719);box-shadow:0 5px 18px rgba(44,33,19,.07)}
+.sg-countdown-spot-copy{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.sg-countdown-spot-kicker{font:900 8px/1.2 'Plus Jakarta Sans',sans-serif;letter-spacing:.16em;color:var(--sg-timer-accent,#a66f12)}
+.sg-countdown-spot-copy strong{font:600 clamp(13px,1.6vw,17px)/1.25 'Playfair Display',Georgia,serif;color:var(--sg-timer-text,#302719);overflow-wrap:anywhere}
+.sg-countdown-spot .sg-offer-countdown{flex:none;margin:0!important;max-width:100%}
+.sg-countdown-spot .sg-offer-countdown-units{gap:clamp(3px,.6vw,7px)}
+.sg-countdown-spot .sg-offer-countdown-units>span{min-width:clamp(25px,3vw,34px)}
+.sg-countdown-spot .sg-offer-countdown-units b{font-size:clamp(15px,1.7vw,20px)}
+.sg-countdown-spot .sg-offer-countdown-units small{font-size:6px}
+#sgcx-bag-panel>.sg-countdown-spot{max-width:none;margin:8px 0 10px;padding:0 14px}
+#sgcx-bag-panel>.sg-countdown-spot .sg-countdown-spot-inner{padding:9px 10px;gap:8px}
+#sgcx-bag-panel>.sg-countdown-spot .sg-countdown-spot-copy strong{font-size:13px}
+#sgcx-bag-panel>.sg-countdown-spot .sg-offer-countdown-units>span{min-width:25px}
+@media(max-width:700px){
+ .sg-countdown-spot{margin:8px auto 12px;padding:0 12px}
+ .sg-countdown-spot-inner{align-items:flex-start;flex-direction:column;gap:7px;padding:9px 10px}
+ .sg-countdown-spot-copy strong{font-size:14px}
+ .sg-countdown-spot .sg-offer-countdown{align-self:flex-start;padding:6px 8px}
+ .sg-countdown-spot .sg-offer-countdown-units b{font-size:15px}
+ #sgcx-bag-panel>.sg-countdown-spot .sg-countdown-spot-inner{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){.sg-countdown-spot-inner{scroll-behavior:auto}}
+</style>
+<script id="sg-customer-countdown-10-spots-v1">
+(function(){
+ 'use strict';
+ if(window.__SG_COUNTDOWN_10_SPOTS_V1__)return;
+ window.__SG_COUNTDOWN_10_SPOTS_V1__=true;
+ const $=(selector,root=document)=>root.querySelector(selector);
+ const $$=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
+ const KEY='saajGochhOffers_v1';
+ const SPOTS=[
+  {key:'header',mode:'after',find:()=> $('header.sticky')},
+  {key:'hero-campaign',mode:'after',find:()=> $('section[aria-label="Featured Campaign Showcase"]')},
+  {key:'feature-shortcuts',mode:'after',find:()=> $('#sg-pro20-feature-strip')},
+  {key:'trust-benefits',mode:'after',find:()=> $('#sg-pro20-trust')},
+  {key:'smart-finder',mode:'after',find:()=> $('#sg-smart-finder-launcher')},
+  {key:'video-stories',mode:'after',find:()=> $('#sg-video-nav-strip')},
+  {key:'product-catalogue',mode:'before',find:()=> $('#explore')},
+  {key:'recommendations',mode:'before',find:()=> $('#sgcx-recommendations')},
+  {key:'help-faq',mode:'before',find:()=> $('#sg-pro20-faq')},
+  {key:'shopping-bag',mode:'bag',find:()=> $('#sgcx-bag-panel')}
+ ];
+ let activeSignature='';
+ let mutationQueued=false;
+ function esc(value){return String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
+ function safeColor(value,fallback){return /^#[0-9a-f]{6}$/i.test(String(value||''))?value:fallback}
+ function activeTimerOffer(){
+  const api=window.SaajGochhPricing;
+  if(!api||typeof api.getOffers!=='function')return null;
+  let offers=[];
+  try{offers=api.getOffers()}catch{return null}
+  const now=Date.now();
+  return (Array.isArray(offers)?offers:[]).filter(offer=>{
+   if(!offer||offer.enabled!==true||offer.timerEnabled!==true||!offer.endAt)return false;
+   const end=Date.parse(offer.endAt);
+   if(!Number.isFinite(end)||end<=now)return false;
+   if(offer.startAt){const start=Date.parse(offer.startAt);if(!Number.isFinite(start)||start>now)return false}
+   return true;
+  }).sort((a,b)=>(Number(b.priority)||0)-(Number(a.priority)||0))[0]||null;
+ }
+ function signatureFor(offer){
+  return JSON.stringify([offer.id,offer.endAt,offer.timerLabel,offer.timerStyle,offer.timerBackground,offer.timerText,offer.timerAccent,offer.headline,offer.name]);
+ }
+ function timerHtml(offer){
+  const style=['boxed','pill','minimal'].includes(offer.timerStyle)?offer.timerStyle:'boxed';
+  const background=safeColor(offer.timerBackground,'#fff4da');
+  const color=safeColor(offer.timerText,'#302719');
+  const accent=safeColor(offer.timerAccent,'#a66f12');
+  const title=offer.headline||offer.name||'Limited-time offer';
+  const cssVars=`--sg-timer-bg:${background};--sg-timer-text:${color};--sg-timer-accent:${accent}`;
+  return `<div class="sg-countdown-spot-inner" style="${cssVars}">
+   <div class="sg-countdown-spot-copy"><span class="sg-countdown-spot-kicker">LIMITED-TIME OFFER</span><strong>${esc(title)}</strong></div>
+   <div class="sg-offer-countdown sg-countdown-${style}" data-sg-mirror-timer="1" data-sg-end-at="${esc(offer.endAt)}" role="timer" aria-live="off" style="${cssVars}">
+    <div class="sg-offer-countdown-label">${esc(offer.timerLabel||'OFFER ENDS IN')}</div>
+    <div class="sg-offer-countdown-units"><span><b data-sg-mirror-unit="days">00</b><small>DAYS</small></span><i>:</i><span><b data-sg-mirror-unit="hours">00</b><small>HRS</small></span><i>:</i><span><b data-sg-mirror-unit="minutes">00</b><small>MIN</small></span><i>:</i><span><b data-sg-mirror-unit="seconds">00</b><small>SEC</small></span></div>
+   </div>
+  </div>`;
+ }
+ function attachSpot(placement,offer,signature){
+  const target=placement.find();
+  if(!target||!target.isConnected)return;
+  const spotId='sg-customer-countdown-'+placement.key;
+  let spot=document.getElementById(spotId);
+  if(spot&&spot.dataset.signature!==signature){spot.innerHTML=timerHtml(offer);spot.dataset.signature=signature;spot.dataset.offerId=String(offer.id||'')}
+  if(!spot){
+   spot=document.createElement('aside');
+   spot.id=spotId;spot.className='sg-countdown-spot';
+   spot.setAttribute('aria-label','Customer offer countdown');
+   spot.dataset.signature=signature;spot.dataset.offerId=String(offer.id||'');
+   spot.innerHTML=timerHtml(offer);
+  }
+  if(placement.mode==='bag'){
+   const head=$('#sgcx-bag-head',target);
+   const reference=head||target.firstElementChild;
+   if(spot.parentElement!==target||spot.previousElementSibling!==reference){
+    if(reference)reference.insertAdjacentElement('afterend',spot);else target.prepend(spot);
+   }
+   return;
+  }
+  const expectedParent=target.parentElement;
+  if(!expectedParent)return;
+  const alreadyPlaced=spot.parentElement===expectedParent&&(
+   placement.mode==='before'?spot.nextElementSibling===target:spot.previousElementSibling===target
+  );
+  if(!alreadyPlaced){
+   if(placement.mode==='before')target.insertAdjacentElement('beforebegin',spot);
+   else target.insertAdjacentElement('afterend',spot);
+  }
+ }
+ function refreshSpots(){
+  const offer=activeTimerOffer();
+  if(!offer){
+   $$('[id^="sg-customer-countdown-"]').forEach(node=>node.remove());
+   activeSignature='';return;
+  }
+  const signature=signatureFor(offer);
+  activeSignature=signature;
+  SPOTS.forEach(placement=>{
+   try{attachSpot(placement,offer,signature)}catch(error){console.warn('Countdown placement skipped:',placement.key,error)}
+  });
+  updateMirroredClocks();
+ }
+ function updateMirroredClocks(){
+  let expired=false;const now=Date.now();
+  $$('[data-sg-mirror-timer]').forEach(timer=>{
+   const end=Date.parse(timer.dataset.sgEndAt||'');
+   const remaining=end-now;
+   if(!Number.isFinite(end)||remaining<=0){expired=true;return}
+   const values={
+    days:Math.floor(remaining/86400000),
+    hours:Math.floor(remaining%86400000/3600000),
+    minutes:Math.floor(remaining%3600000/60000),
+    seconds:Math.floor(remaining%60000/1000)
+   };
+   Object.entries(values).forEach(([unit,value])=>{
+    const node=$(`[data-sg-mirror-unit="${unit}"]`,timer);
+    if(node)node.textContent=String(value).padStart(2,'0');
+   });
+  });
+  if(expired)refreshSpots();
+ }
+ function queueRefresh(){
+  if(mutationQueued)return;mutationQueued=true;
+  requestAnimationFrame(()=>{mutationQueued=false;refreshSpots()});
+ }
+ function start(){
+  refreshSpots();
+  const observer=new MutationObserver(queueRefresh);
+  if(document.body)observer.observe(document.body,{childList:true,subtree:true});
+  window.addEventListener('saaj:offers-updated',refreshSpots);
+  window.addEventListener('storage',event=>{if(!event.key||event.key===KEY)refreshSpots()});
+  window.addEventListener('pageshow',refreshSpots);
+  window.addEventListener('focus',refreshSpots);
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshSpots()});
+  window.setInterval(updateMirroredClocks,1000);
+  window.setInterval(()=>{if(signatureFor(activeTimerOffer()||{})!==activeSignature)refreshSpots();else refreshSpots()},5000);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script>
+
 </body></html>
