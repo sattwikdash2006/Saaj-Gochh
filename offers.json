@@ -22,6 +22,12 @@
       "minProductPrice": 0,
       "startAt": "",
       "endAt": "",
+      "timerEnabled": false,
+      "timerLabel": "OFFER ENDS IN",
+      "timerStyle": "minimal",
+      "timerBackground": "#000000",
+      "timerText": "#585550",
+      "timerAccent": "#3a12a5",
       "priority": 10,
       "stackable": false,
       "showCardBadge": true,
@@ -49,5 +55,5 @@
   "showSavings": true,
   "coupon": "",
   "minSpend": 0,
-  "updatedAt": "2026-12-07T07:38:49.037Z"
+  "updatedAt": "2026-12-08T10:07:39.444Z"
 }
