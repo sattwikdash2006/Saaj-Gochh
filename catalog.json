@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796788835417,
+  "updatedAt": 1796788886031,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13634,6 +13634,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-8j0o75",
+      "title": "Contrast Neck Full Sleeve Top",
+      "price": 337,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Western Wear",
+      "description": "Contrast Neck Full Sleeve Top",
+      "images": [
+        "https://images.meesho.com/images/products/515673473/t7yfz_512.avif?width=512",
+        "https://images.meesho.com/images/products/515673473/uncyn_512.avif?width=512",
+        "https://images.meesho.com/images/products/515673473/tdbb4_512.avif?width=512",
+        "https://images.meesho.com/images/products/515673473/lsc8d_512.avif?width=512",
+        "https://images.meesho.com/images/products/515673473/t7yfz_128.avif?width=128",
+        "https://images.meesho.com/images/products/515673472/emv76_128.avif?width=128",
+        "https://images.meesho.com/images/products/515673475/x7gy7_128.avif?width=128",
+        "https://images.meesho.com/images/products/515673474/nznze_128.avif?width=128",
+        "https://images.meesho.com/images/products/381325344/w9bz8_512.avif?width=360",
+        "https://images.meesho.com/images/products/529221481/icujz_512.avif?width=360",
+        "https://images.meesho.com/images/products/671357675/q4cqw_512.webp?width=360",
+        "https://images.meesho.com/images/products/748285745/gaz2h_512.webp?width=360",
+        "https://images.meesho.com/images/products/124041543/3h0to_512.webp?width=360",
+        "https://images.meesho.com/images/products/671305368/r81ej_512.webp?width=360",
+        "https://images.meesho.com/images/products/1189166689/ee4b0_512.webp?width=360",
+        "https://images.meesho.com/images/products/1155283072/9mlr6_512.webp?width=360",
+        "https://images.meesho.com/images/products/378249402/bkoh0_512.webp?width=360",
+        "https://images.meesho.com/images/products/425940709/hzwuh_512.webp?width=360",
+        "https://images.meesho.com/images/products/1187786565/8oiga_512.webp?width=360",
+        "https://images.meesho.com/images/products/671181869/y5grl_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
