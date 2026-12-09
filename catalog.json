@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796788573862,
+  "updatedAt": 1796788672179,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13402,9 +13402,14 @@
         "https://images.meesho.com/images/products/1171995715/hrjik_512.webp?width=360",
         "https://images.meesho.com/images/products/592704601/0tesu_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Material",
@@ -13445,7 +13450,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Others",
-      "description": "3pcsSet Casual Minimalist Retro American Style English Text Graphic Cropped Bodysuit, Women Summer",
+      "description": "3pcsSet Casual Minimalist Retro American Style English Text Graphic Cropped Bodysuit, Women Summer\nName: 3pcsSet Casual Minimalist Retro American Style English Text Graphic Cropped Bodysuit, Women Summer\nFabric: Cotton\nSleeve Length: Short Sleeves\nPattern: Printed\nNet Quantity (N): 3\nSizes:\nXS (Bust Size: 34 in, Length Size: 28 in) \nS (Bust Size: 36 in, Length Size: 28 in) \nM (Bust Size: 38 in, Length Size: 28 in) \nL (Bust Size: 40 in, Length Size: 29 in) \nXL (Bust Size: 42 in, Length Size: 29 in) \nXXL (Bust Size: 44 in, Length Size: 29 in) \n\nUpgrade your summer wardrobe with this 3-Piece Casual Minimalist Retro American-Style Cropped Bodysuit Set. Designed for a trendy and effortless look, these bodysuits feature stylish English text graphics, adding a unique vintage charm. Made from soft, breathable, and stretchable fabric, they provide a comfortable and flattering fit. The cropped design enhances your silhouette, making them perfect for pairing with high-waisted jeans, shorts, or skirts. Ideal for casual outings, lounging, or street-style fashion, these bodysuits offer versatility and all-day comfort. Elevate your everyday style with this must-have retro-inspired summer set, combining minimalism with a classic American aesthetic.\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/507286436/mdfyc_512.avif?width=512",
         "https://images.meesho.com/images/products/507286436/tr4pi_512.avif?width=512",
@@ -13468,15 +13473,76 @@
         "https://images.meesho.com/images/products/247109511/hi3ku_512.webp?width=360",
         "https://images.meesho.com/images/products/1189414819/mkdpm_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Short Sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Printed",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "3",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "XS (Bust Size",
+          "detail": "34 in, Length Size: 28 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "36 in, Length Size: 28 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "38 in, Length Size: 28 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "40 in, Length Size: 29 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "42 in, Length Size: 29 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XXL (Bust Size",
+          "detail": "44 in, Length Size: 29 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Ideal For",
+          "detail": "Pairing with high-waisted jeans",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Upgrade your summer wardrobe with this 3-Piece Casual Minimalist Retro American-Style Cropped Bodysuit Set",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
