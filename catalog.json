@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796788886031,
+  "updatedAt": 1796788982497,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13579,9 +13579,14 @@
         "https://images.meesho.com/images/products/563558977/ivowb_512.webp?width=360",
         "https://images.meesho.com/images/products/1187428311/s4uvy_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
@@ -13642,7 +13647,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Western Wear",
-      "description": "Contrast Neck Full Sleeve Top",
+      "description": "Contrast Neck Full Sleeve Top\nName: Contrast Neck Full Sleeve Top\nFabric: Lycra\nSleeve Length: Long Sleeves\nPattern: Solid\nNet Quantity (N): 1\nSizes:\nS (Bust Size: 34 in, Length Size: 20 in) \nM (Bust Size: 36 in, Length Size: 20 in) \nL (Bust Size: 38 in, Length Size: 20 in) \nXL (Bust Size: 40 in, Length Size: 20 in) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/515673473/t7yfz_512.avif?width=512",
         "https://images.meesho.com/images/products/515673473/uncyn_512.avif?width=512",
@@ -13665,15 +13670,56 @@
         "https://images.meesho.com/images/products/1187786565/8oiga_512.webp?width=360",
         "https://images.meesho.com/images/products/671181869/y5grl_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Fabric",
+          "detail": "Lycra",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Sleeve Length",
+          "detail": "Long Sleeves",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "S (Bust Size",
+          "detail": "34 in, Length Size: 20 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "M (Bust Size",
+          "detail": "36 in, Length Size: 20 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "L (Bust Size",
+          "detail": "38 in, Length Size: 20 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "XL (Bust Size",
+          "detail": "40 in, Length Size: 20 in)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
     }
   ]
 }
