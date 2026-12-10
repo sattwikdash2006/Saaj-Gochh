@@ -1,21 +1,20 @@
 {
-  "updatedAt": 1796913453041,
+  "updatedAt": 1796913631004,
   "whatsapp": "918670234616",
   "products": [
     {
-      "id": "item-1796913434392",
+      "id": "item-1796913617460",
       "title": "18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set N...",
       "price": 329,
       "priceDetails": [],
-      "specialTag": "Limited Edition",
-      "category": "Others",
+      "specialTag": "",
+      "category": "Beauty & Personal Care",
       "description": "18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set Nail Cutter - Remover Needle [ Green ]\nName: 18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set Nail Cutter - Remover Needle [ Green ]\n\nFlavour: Almond\nSkin Type: Normal\nNet Quantity (N): 1\nCountry of Origin: India",
       "images": [
-        "./images/products/item-1796913434392-1-mxhnv4ka.jpg",
-        "./images/products/item-1796913434392-2-mxhnv7f8.jpg",
-        "./images/products/item-1796913434392-3-mxhnva4l.jpg",
-        "./images/products/item-1796913434392-4-mxhnvcmf.jpg",
-        "./images/products/item-1796913434392-5-mxhnvfed.jpg"
+        "./images/products/item-1796913617460-1-mxhnz1gk.jpg",
+        "./images/products/item-1796913617460-2-mxhnz42k.jpg",
+        "./images/products/item-1796913617460-3-mxhnz6i8.jpg",
+        "./images/products/item-1796913617460-4-mxhnz8xs.jpg"
       ],
       "inStock": true,
       "codAvailable": true,
