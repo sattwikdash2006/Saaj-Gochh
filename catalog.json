@@ -1,7 +1,54 @@
 {
-  "updatedAt": 1796789010430,
+  "updatedAt": 1796913453041,
   "whatsapp": "918670234616",
   "products": [
+    {
+      "id": "item-1796913434392",
+      "title": "18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set N...",
+      "price": 329,
+      "priceDetails": [],
+      "specialTag": "Limited Edition",
+      "category": "Others",
+      "description": "18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set Nail Cutter - Remover Needle [ Green ]\nName: 18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set Nail Cutter - Remover Needle [ Green ]\n\nFlavour: Almond\nSkin Type: Normal\nNet Quantity (N): 1\nCountry of Origin: India",
+      "images": [
+        "./images/products/item-1796913434392-1-mxhnv4ka.jpg",
+        "./images/products/item-1796913434392-2-mxhnv7f8.jpg",
+        "./images/products/item-1796913434392-3-mxhnva4l.jpg",
+        "./images/products/item-1796913434392-4-mxhnvcmf.jpg",
+        "./images/products/item-1796913434392-5-mxhnvfed.jpg"
+      ],
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "917908741893",
+      "featureSummary": [
+        {
+          "feature": "Flavour",
+          "detail": "Almond",
+          "group": "Highlights"
+        },
+        {
+          "feature": "Skin Type",
+          "detail": "Normal",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "1",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "18 In 1 Manicure Kit - Nail Clipper Manicure Set 18 Pcs - Travel Kit Steel Professional Manicure Set Nail Cutter - Remover Needle [ Green ]",
+          "group": "Highlights"
+        }
+      ]
+    },
     {
       "id": "item-1796188628172",
       "title": "Women’s Royal Blue Ribbed Half-Zip Long Sleeve Top",
@@ -13670,9 +13717,14 @@
         "https://images.meesho.com/images/products/1187786565/8oiga_512.webp?width=360",
         "https://images.meesho.com/images/products/671181869/y5grl_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Fabric",
