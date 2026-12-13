@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137118140,
+  "updatedAt": 1797137236424,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14012,6 +14012,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-6sk6vz",
+      "title": "COTTON SILK ELEPHANT SAREE",
+      "price": 580,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "COTTON SILK ELEPHANT SAREE",
+      "images": [
+        "https://images.meesho.com/images/products/410768351/jvamt_512.avif?width=512",
+        "https://images.meesho.com/images/products/410768351/xgofm_512.avif?width=512",
+        "https://images.meesho.com/images/products/410768351/8lfxi_512.avif?width=512",
+        "https://images.meesho.com/images/products/410768351/jvamt_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768354/gfqp3_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768357/dib9n_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768352/wrrmb_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768355/gp3uo_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768356/r5ghm_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768358/j6qy7_128.avif?width=128",
+        "https://images.meesho.com/images/products/410768359/xutdb_128.avif?width=128",
+        "https://images.meesho.com/images/products/409209563/broxr_512.avif?width=360",
+        "https://images.meesho.com/images/products/2064238/xt2tz_512.avif?width=360",
+        "https://images.meesho.com/images/products/598855706/6rpni_512.webp?width=360",
+        "https://images.meesho.com/images/products/56076512/h0tth_512.webp?width=360",
+        "https://images.meesho.com/images/products/648613532/khvea_512.webp?width=360",
+        "https://images.meesho.com/images/products/414217043/oybwi_512.webp?width=360",
+        "https://images.meesho.com/images/products/1163144397/xhigv_512.webp?width=360",
+        "https://images.meesho.com/images/products/437825048/ldrmf_512.webp?width=360",
+        "https://images.meesho.com/images/products/1160460363/yltgb_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
