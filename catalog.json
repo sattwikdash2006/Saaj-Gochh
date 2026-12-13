@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797136780587,
+  "updatedAt": 1797136872929,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13863,7 +13863,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Sarees",
-      "description": "BFM Grey Tissue Woven Jari Border & Striped With Red Piping Saree For Women",
+      "description": "BFM Grey Tissue Woven Jari Border & Striped With Red Piping Saree For Women\nName: BFM Grey Tissue Woven Jari Border & Striped With Red Piping Saree For Women\nSaree Fabric: Tissue\nBlouse: Running Blouse\nBlouse Fabric: Tissue\nPattern: Zari Woven\nBlouse Pattern: Printed\nNet Quantity (N): Single\nBFM Grey Tissue Woven Jari Border & Striped With Red Piping Saree For Women\n\nSizes: \nFree Size (Saree Length Size: 5.5 m, Blouse Length Size: 0.8 m) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/591618732/gncbv_512.avif?width=512",
         "https://images.meesho.com/images/products/591618732/nkq9x_512.avif?width=512",
@@ -13886,15 +13886,51 @@
         "https://images.meesho.com/images/products/1189853653/e601l_512.webp?width=360",
         "https://images.meesho.com/images/products/581037114/xvixq_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Saree Fabric",
+          "detail": "Tissue",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Running Blouse",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Blouse Fabric",
+          "detail": "Tissue",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Zari Woven",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Blouse Pattern",
+          "detail": "Printed",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Single",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Free Size (Saree Length Size",
+          "detail": "5.5 m, Blouse Length Size: 0.8 m)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
     }
   ]
 }
