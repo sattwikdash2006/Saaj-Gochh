@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137016293,
+  "updatedAt": 1797137118140,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13886,9 +13886,14 @@
         "https://images.meesho.com/images/products/1189853653/e601l_512.webp?width=360",
         "https://images.meesho.com/images/products/581037114/xvixq_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Saree Fabric",
@@ -13937,9 +13942,9 @@
       "title": "BANARSI SOFT SILK SARI",
       "price": 1027,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Premium Quality",
       "category": "Sarees",
-      "description": "BANARSI SOFT SILK SARI",
+      "description": "BANARSI SOFT SILK SARI\nName: BANARSI SOFT SILK SARI\nSaree Fabric: Banarasi Silk\nBlouse: Running Blouse\nBlouse Fabric: Banarasi Silk\nPattern: Zari Woven\nBlouse Pattern: Same as Border\nNet Quantity (N): Single\nSizes: \nFree Size (Saree Length Size: 5.4 m, Blouse Length Size: 0.8 m) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/506522220/hs95i_512.avif?width=512",
         "https://images.meesho.com/images/products/506522220/juoau_512.avif?width=512",
@@ -13962,15 +13967,51 @@
         "https://images.meesho.com/images/products/1028645176/att6o_512.webp?width=360",
         "https://images.meesho.com/images/products/1190329422/iwuib_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Saree Fabric",
+          "detail": "Banarasi Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Running Blouse",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Blouse Fabric",
+          "detail": "Banarasi Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Zari Woven",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Blouse Pattern",
+          "detail": "Same as Border",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Single",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Free Size (Saree Length Size",
+          "detail": "5.4 m, Blouse Length Size: 0.8 m)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
     }
   ]
 }
