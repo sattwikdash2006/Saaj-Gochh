@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137310888,
+  "updatedAt": 1797137374611,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14093,6 +14093,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-aq61ek",
+      "title": "Hathi Design Silk Saree (Hathi Saree)",
+      "price": 559,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "Hathi Design Silk Saree (Hathi Saree)",
+      "images": [
+        "https://images.meesho.com/images/products/648613532/khvea_512.avif?width=512",
+        "https://images.meesho.com/images/products/648613532/zfes1_512.avif?width=512",
+        "https://images.meesho.com/images/products/648613532/cb4kh_512.avif?width=512",
+        "https://images.meesho.com/images/products/648613532/xp3r6_512.avif?width=512",
+        "https://images.meesho.com/images/products/648613532/khvea_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613531/g6vyn_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613529/16stm_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613535/wjbm3_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613527/uzovc_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613536/pr7gy_128.avif?width=128",
+        "https://images.meesho.com/images/products/648613538/arsos_128.avif?width=128",
+        "https://images.meesho.com/images/products/409209563/broxr_512.avif?width=360",
+        "https://images.meesho.com/images/products/2064238/xt2tz_512.avif?width=360",
+        "https://images.meesho.com/images/products/56076512/h0tth_512.avif?width=360",
+        "https://images.meesho.com/images/products/410768351/jvamt_512.webp?width=360",
+        "https://images.meesho.com/images/products/1023249358/g9mqc_512.avif?width=360",
+        "https://images.meesho.com/images/products/1160460363/yltgb_512.avif?width=360",
+        "https://images.meesho.com/images/products/1181991617/bgcpk_512.webp?width=360",
+        "https://images.meesho.com/images/products/414217043/oybwi_512.avif?width=360",
+        "https://images.meesho.com/images/products/1168051442/x2fyc_512.avif?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
