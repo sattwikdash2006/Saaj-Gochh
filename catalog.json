@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137463592,
+  "updatedAt": 1797137572871,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14184,6 +14184,46 @@
           "group": "Highlights"
         }
       ]
+    },
+    {
+      "id": "item-j2ap3z",
+      "title": "bengal handloom saree",
+      "price": 554,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "bengal handloom saree",
+      "images": [
+        "https://images.meesho.com/images/products/1152715679/rvixu_512.avif?width=512",
+        "https://images.meesho.com/images/products/1152715679/rvixu_128.avif?width=128",
+        "https://images.meesho.com/images/products/1115989282/texhu_512.avif?width=360",
+        "https://images.meesho.com/images/products/408959408/lw8xj_512.avif?width=360",
+        "https://images.meesho.com/images/products/215816620/0jqjs_512.avif?width=360",
+        "https://images.meesho.com/images/products/429543650/mvkij_512.avif?width=360",
+        "https://images.meesho.com/images/products/1153493518/btulb_512.avif?width=360",
+        "https://images.meesho.com/images/products/630444001/9dctm_512.avif?width=360",
+        "https://images.meesho.com/images/products/1187046826/ltwyj_512.avif?width=360",
+        "https://images.meesho.com/images/products/894052738/vblf4_512.avif?width=360",
+        "https://images.meesho.com/images/products/598312470/txopl_512.avif?width=360",
+        "https://images.meesho.com/images/products/325824843/pditv_512.avif?width=360",
+        "https://images.meesho.com/images/products/1185347406/c0qqx_512.webp?width=360",
+        "https://images.meesho.com/images/products/258279511/hlefg_512.webp?width=360",
+        "https://images.meesho.com/images/products/313114062/riy2x_512.webp?width=360",
+        "https://images.meesho.com/images/products/975617197/ufwgg_512.webp?width=360",
+        "https://images.meesho.com/images/products/1179864761/dwlot_512.webp?width=360",
+        "https://images.meesho.com/images/products/1053063703/ucklh_512.webp?width=360",
+        "https://images.meesho.com/images/products/1087564893/fcga1_512.webp?width=360",
+        "https://images.meesho.com/images/products/1006052840/tjcrg_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
