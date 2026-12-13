@@ -3273,6 +3273,31 @@
       }
       #root form.grid.grid-cols-1.xl\:grid-cols-12 > section.xl\:col-span-12 { min-width: 0; }
       #root form.grid.grid-cols-1.xl\:grid-cols-12 textarea { max-width: 100%; }
+
+      /* Admin navigation has its own scroll area; the footer remains pinned. */
+      #root [aria-label="Admin Dashboard"] > aside {
+        height: 100%; min-height: 0; overflow: hidden;
+      }
+      #root [aria-label="Admin Dashboard"] > aside > nav {
+        display: flex; flex: 1 1 auto; flex-direction: column;
+        min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+        scrollbar-width: thin;
+      }
+      #root [aria-label="Admin Dashboard"] > aside > nav > button { flex: 0 0 auto; }
+      #root [aria-label="Admin Dashboard"] > aside > div:last-child { flex: 0 0 auto; }
+      #root [aria-label="Admin Dashboard"] > div.flex-1.flex.flex-col.min-w-0.overflow-hidden { min-height: 0; }
+
+      /* The injected pricing entry must stay compact in the mobile tab rail. */
+      #root [aria-label="Admin Dashboard"] [class~="md:hidden"] .sg-offer-admin-btn {
+        width: auto !important; min-width: max-content; flex: 0 0 auto;
+        margin: 0 0 0 4px !important; white-space: nowrap;
+      }
+
+      /* Storefront floating controls must not cover Admin Console controls. */
+      body:has(#root [aria-label="Admin Dashboard"]) #sg-pro20-dock,
+      body:has(#root [aria-label="Admin Dashboard"]) #sgcx-bag-trigger {
+        display: none !important;
+      }
     </style>
 </head>
   <body>
@@ -31288,7 +31313,7 @@ var AdminDashboard = ({ isOpen, products, defaultWhatsapp, isOwnerUnlocked, pend
 		"aria-label": "Admin Dashboard",
 		className: "fixed inset-0 z-50 bg-[#F8F8F7] flex flex-col md:flex-row overflow-hidden",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("aside", {
-			className: "hidden md:flex w-60 bg-white border-r border-zinc-200 flex-col shrink-0",
+			className: "hidden md:flex w-60 h-full min-h-0 overflow-hidden bg-white border-r border-zinc-200 flex-col shrink-0",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "h-14 px-4 border-b border-zinc-200 flex items-center gap-2.5",
@@ -31301,7 +31326,7 @@ var AdminDashboard = ({ isOpen, products, defaultWhatsapp, isOwnerUnlocked, pend
 					})]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {
-					className: "flex-1 p-3 space-y-1",
+					className: "flex-1 min-h-0 overflow-y-auto overscroll-contain p-3 flex flex-col gap-1",
 					children: navItems.map((item) => {
 						const active = activeTab === item.id;
 						return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
@@ -31319,7 +31344,7 @@ var AdminDashboard = ({ isOpen, products, defaultWhatsapp, isOwnerUnlocked, pend
 					})
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "p-3 border-t border-zinc-200 space-y-1.5",
+					className: "shrink-0 bg-white p-3 border-t border-zinc-200 space-y-1.5",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 						type: "button",
 						onClick: onClose,
@@ -31386,7 +31411,7 @@ var AdminDashboard = ({ isOpen, products, defaultWhatsapp, isOwnerUnlocked, pend
 					})
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "flex-1 overflow-y-auto p-4 sm:p-6",
+					className: "flex-1 min-h-0 overflow-y-auto p-4 sm:p-6",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "max-w-6xl mx-auto",
 						children: [
