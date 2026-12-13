@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137374611,
+  "updatedAt": 1797137463592,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14048,9 +14048,14 @@
         "https://images.meesho.com/images/products/437825048/ldrmf_512.webp?width=360",
         "https://images.meesho.com/images/products/1160460363/yltgb_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Saree Fabric",
@@ -14099,9 +14104,9 @@
       "title": "Hathi Design Silk Saree (Hathi Saree)",
       "price": 559,
       "priceDetails": [],
-      "specialTag": "",
+      "specialTag": "Premium Quality",
       "category": "Sarees",
-      "description": "Hathi Design Silk Saree (Hathi Saree)",
+      "description": "Hathi Design Silk Saree (Hathi Saree)\nName: Hathi Design Silk Saree (Hathi Saree)\nSaree Fabric: Cotton Silk\nBlouse: Running Blouse\nBlouse Fabric: Cotton Silk\nPattern: Zari Woven\nBlouse Pattern: Woven Design\nNet Quantity (N): Single\nHathi Design Cotton Silk Saree.Hathi Saree.Elephant Design Saree.Cotton Silk Saree.Amazing Rajawadi Elegant ElephantDesign Cotton Silk Saree Hathi patta sareehathi bana hua sareehathi wala saree[[Cut Blouse piece From Saree-Running]]\nSizes: \nFree Size (Saree Length Size: 6.1 m, Blouse Length Size: 0.9 m) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/648613532/khvea_512.avif?width=512",
         "https://images.meesho.com/images/products/648613532/zfes1_512.avif?width=512",
@@ -14124,15 +14129,61 @@
         "https://images.meesho.com/images/products/414217043/oybwi_512.avif?width=360",
         "https://images.meesho.com/images/products/1168051442/x2fyc_512.avif?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Saree Fabric",
+          "detail": "Cotton Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Running Blouse",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Blouse Fabric",
+          "detail": "Cotton Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Zari Woven",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Blouse Pattern",
+          "detail": "Woven Design",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Single",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Free Size (Saree Length Size",
+          "detail": "6.1 m, Blouse Length Size: 0.9 m)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Material / Craft",
+          "detail": "Cotton, Silk",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Hathi Design Cotton Silk Saree.Hathi Saree.Elephant Design Saree.Cotton Silk Saree.Amazing Rajawadi Elegant ElephantDesign Cotton Silk Sa…",
+          "group": "Highlights"
+        }
+      ]
     }
   ]
 }
