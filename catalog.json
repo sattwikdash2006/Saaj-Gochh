@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137638780,
+  "updatedAt": 1797137677813,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14265,6 +14265,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-j2rdam",
+      "title": "HANDLOOM SAREES WITH RUNNING BLOUSE PICS AND GOLDEN BUTI DESIGN",
+      "price": 563,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "HANDLOOM SAREES WITH RUNNING BLOUSE PICS AND GOLDEN BUTI DESIGN",
+      "images": [
+        "https://images.meesho.com/images/products/1153493518/btulb_512.avif?width=512",
+        "https://images.meesho.com/images/products/1153493518/r2lta_512.avif?width=512",
+        "https://images.meesho.com/images/products/1153493518/jvjid_512.avif?width=512",
+        "https://images.meesho.com/images/products/1153493518/4bsak_512.avif?width=512",
+        "https://images.meesho.com/images/products/1153493518/btulb_128.avif?width=128",
+        "https://images.meesho.com/images/products/1153493521/vvy1d_128.avif?width=128",
+        "https://images.meesho.com/images/products/1153493520/anifb_128.avif?width=128",
+        "https://images.meesho.com/images/products/1153493519/vehhh_128.avif?width=128",
+        "https://images.meesho.com/images/products/215816620/0jqjs_512.avif?width=360",
+        "https://images.meesho.com/images/products/1109383421/aarqb_512.avif?width=360",
+        "https://images.meesho.com/images/products/449467476/sarcq_512.webp?width=360",
+        "https://images.meesho.com/images/products/1076370629/op47s_512.webp?width=360",
+        "https://images.meesho.com/images/products/1166637069/aiimd_512.webp?width=360",
+        "https://images.meesho.com/images/products/429543650/mvkij_512.avif?width=360",
+        "https://images.meesho.com/images/products/1155814838/qvmva_512.webp?width=360",
+        "https://images.meesho.com/images/products/520076754/w8tyi_512.webp?width=360",
+        "https://images.meesho.com/images/products/328992598/23tqq_512.webp?width=360",
+        "https://images.meesho.com/images/products/581829097/fg43c_512.webp?width=360",
+        "https://images.meesho.com/images/products/1155812048/flnxj_512.webp?width=360",
+        "https://images.meesho.com/images/products/383314555/os1uu_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
