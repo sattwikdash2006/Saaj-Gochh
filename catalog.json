@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137761947,
+  "updatedAt": 1797137794080,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14346,6 +14346,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-j454fq",
+      "title": "TRENDING DOPBOX HANDLOOM COTTON SAREE",
+      "price": 563,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "TRENDING DOPBOX HANDLOOM COTTON SAREE",
+      "images": [
+        "https://images.meesho.com/images/products/1155814838/qvmva_512.avif?width=512",
+        "https://images.meesho.com/images/products/1155814838/9k30e_512.avif?width=512",
+        "https://images.meesho.com/images/products/1155814838/mnpvn_512.avif?width=512",
+        "https://images.meesho.com/images/products/1155814838/xlany_512.avif?width=512",
+        "https://images.meesho.com/images/products/1155814838/qvmva_128.avif?width=128",
+        "https://images.meesho.com/images/products/630444001/9dctm_512.avif?width=360",
+        "https://images.meesho.com/images/products/1165471925/0zemd_512.avif?width=360",
+        "https://images.meesho.com/images/products/1073413175/ayyjt_512.avif?width=360",
+        "https://images.meesho.com/images/products/1115989282/texhu_512.avif?width=360",
+        "https://images.meesho.com/images/products/1165441921/7aps6_512.avif?width=360",
+        "https://images.meesho.com/images/products/429543650/mvkij_512.avif?width=360",
+        "https://images.meesho.com/images/products/1155812048/flnxj_512.avif?width=360",
+        "https://images.meesho.com/images/products/325824843/pditv_512.webp?width=360",
+        "https://images.meesho.com/images/products/551865434/uwqoc_512.webp?width=360",
+        "https://images.meesho.com/images/products/505759826/poanz_512.webp?width=360",
+        "https://images.meesho.com/images/products/1155813152/ci5wf_512.avif?width=360",
+        "https://images.meesho.com/images/products/1006052840/tjcrg_512.avif?width=360",
+        "https://images.meesho.com/images/products/1188791125/yubzt_512.avif?width=360",
+        "https://images.meesho.com/images/products/1152715679/rvixu_512.webp?width=360",
+        "https://images.meesho.com/images/products/1155814232/rrxan_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
