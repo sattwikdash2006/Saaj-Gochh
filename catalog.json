@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137572871,
+  "updatedAt": 1797137638780,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -14129,9 +14129,14 @@
         "https://images.meesho.com/images/products/414217043/oybwi_512.avif?width=360",
         "https://images.meesho.com/images/products/1168051442/x2fyc_512.avif?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Saree Fabric",
@@ -14192,7 +14197,7 @@
       "priceDetails": [],
       "specialTag": "",
       "category": "Sarees",
-      "description": "bengal handloom saree",
+      "description": "bengal handloom saree \nName: bengal handloom saree \nSaree Fabric: Cotton\nBlouse: Running Blouse\nBlouse Fabric: Cotton\nPattern: Striped\nBlouse Pattern: Solid\nNet Quantity (N): Single\nSizes: \nFree Size (Saree Length Size: 5.5 m, Blouse Length Size: 0.8 m) \n\nCountry of Origin: India",
       "images": [
         "https://images.meesho.com/images/products/1152715679/rvixu_512.avif?width=512",
         "https://images.meesho.com/images/products/1152715679/rvixu_128.avif?width=128",
@@ -14215,15 +14220,51 @@
         "https://images.meesho.com/images/products/1087564893/fcga1_512.webp?width=360",
         "https://images.meesho.com/images/products/1006052840/tjcrg_512.webp?width=360"
       ],
-      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
-      "whatsappNumber": "",
-      "affiliateLink": "",
-      "video": "",
-      "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Saree Fabric",
+          "detail": "Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Blouse",
+          "detail": "Running Blouse",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Blouse Fabric",
+          "detail": "Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Pattern",
+          "detail": "Striped",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Blouse Pattern",
+          "detail": "Solid",
+          "group": "Design & Usage"
+        },
+        {
+          "feature": "Net Quantity",
+          "detail": "Single",
+          "group": "Package & Origin"
+        },
+        {
+          "feature": "Free Size (Saree Length Size",
+          "detail": "5.5 m, Blouse Length Size: 0.8 m)",
+          "group": "Dimensions & Sizing"
+        },
+        {
+          "feature": "Country of Origin",
+          "detail": "India",
+          "group": "Package & Origin"
+        }
+      ]
     }
   ]
 }
