@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797137935681,
+  "updatedAt": 1797138847388,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13814,7 +13814,18 @@
       "affiliateLink": "",
       "video": "",
       "youtubeId": "",
-      "featureSummary": []
+      "featureSummary": [
+        {
+          "feature": "Material / Craft",
+          "detail": "Cotton",
+          "group": "Material & Craft"
+        },
+        {
+          "feature": "Key Highlight",
+          "detail": "Shop for a Long Sleeve Black Cotton Top for Women | Meesho",
+          "group": "Highlights"
+        }
+      ]
     },
     {
       "id": "item-ey7qiw",
@@ -14382,9 +14393,14 @@
         "https://images.meesho.com/images/products/1152715679/rvixu_512.webp?width=360",
         "https://images.meesho.com/images/products/1155814232/rrxan_512.webp?width=360"
       ],
+      "variantMap": null,
       "inStock": true,
       "codAvailable": true,
       "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
       "featureSummary": [
         {
           "feature": "Saree Fabric",
