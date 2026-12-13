@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797136872929,
+  "updatedAt": 1797137016293,
   "whatsapp": "918670234616",
   "products": [
     {
@@ -13931,6 +13931,46 @@
           "group": "Package & Origin"
         }
       ]
+    },
+    {
+      "id": "item-8dkj1o",
+      "title": "BANARSI SOFT SILK SARI",
+      "price": 1027,
+      "priceDetails": [],
+      "specialTag": "",
+      "category": "Sarees",
+      "description": "BANARSI SOFT SILK SARI",
+      "images": [
+        "https://images.meesho.com/images/products/506522220/hs95i_512.avif?width=512",
+        "https://images.meesho.com/images/products/506522220/juoau_512.avif?width=512",
+        "https://images.meesho.com/images/products/506522220/axkdz_512.avif?width=512",
+        "https://images.meesho.com/images/products/506522220/skhwl_512.avif?width=512",
+        "https://images.meesho.com/images/products/506522220/hs95i_128.avif?width=128",
+        "https://images.meesho.com/images/products/1055482701/j2xqa_512.avif?width=360",
+        "https://images.meesho.com/images/products/520071475/ptsh6_512.avif?width=360",
+        "https://images.meesho.com/images/products/1052895874/aqre6_512.webp?width=360",
+        "https://images.meesho.com/images/products/1061105344/zh3a4_512.webp?width=360",
+        "https://images.meesho.com/images/products/532563771/tujqn_512.webp?width=360",
+        "https://images.meesho.com/images/products/579504817/6i6xt_512.webp?width=360",
+        "https://images.meesho.com/images/products/1164028460/uhshd_512.webp?width=360",
+        "https://images.meesho.com/images/products/1195709215/jsy4i_512.webp?width=360",
+        "https://images.meesho.com/images/products/686169964/kmtwo_512.webp?width=360",
+        "https://images.meesho.com/images/products/463246244/ozydh_512.webp?width=360",
+        "https://images.meesho.com/images/products/1185314850/lndiy_512.webp?width=360",
+        "https://images.meesho.com/images/products/410768351/jvamt_512.webp?width=360",
+        "https://images.meesho.com/images/products/467927295/ghdo0_512.webp?width=360",
+        "https://images.meesho.com/images/products/1028645176/att6o_512.webp?width=360",
+        "https://images.meesho.com/images/products/1190329422/iwuib_512.webp?width=360"
+      ],
+      "variantMap": null,
+      "inStock": true,
+      "codAvailable": true,
+      "return7Days": true,
+      "whatsappNumber": "",
+      "affiliateLink": "",
+      "video": "",
+      "youtubeId": "",
+      "featureSummary": []
     }
   ]
 }
