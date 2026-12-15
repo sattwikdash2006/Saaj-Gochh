@@ -26768,7 +26768,7 @@ var motion = /* @__PURE__ */ createMotionProxy({
 	...layout
 }, createDomVisualElement);
 // src/components/storefront/ArchitecturalIntro.tsx
-var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v7";
+var INTRO_SESSION_KEY = "saajGochhIntroPlayed_v8";
 var ArchitecturalIntro = ({ onComplete }) => {
 	const [stage, setStage] = (0, import_react.useState)(() => {
 		try {
@@ -26791,10 +26791,8 @@ var ArchitecturalIntro = ({ onComplete }) => {
 			window.sessionStorage.setItem(INTRO_SESSION_KEY, "1");
 		} catch {}
 		const reduceMotion = Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-		const openDelay = reduceMotion ? 120 : 800;
-		const finishDelay = reduceMotion ? 1400 : 4300;
-		const openTimer = window.setTimeout(() => setStage("opening"), openDelay);
-		const finishTimer = window.setTimeout(() => setStage("done"), finishDelay);
+		const openTimer = window.setTimeout(() => setStage("opening"), reduceMotion ? 40 : 320);
+		const finishTimer = window.setTimeout(() => setStage("done"), reduceMotion ? 900 : 3700);
 		return () => {
 			window.clearTimeout(openTimer);
 			window.clearTimeout(finishTimer);
@@ -26807,66 +26805,78 @@ var ArchitecturalIntro = ({ onComplete }) => {
 		setStage("done");
 	};
 	const opening = stage === "opening";
-	const curtainDuration = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? .48 : 2.15;
-	const curtainEase = [ .76, 0, .24, 1 ];
-	const foldOverlay = "repeating-linear-gradient(90deg, rgba(15,2,7,.56) 0%, rgba(15,2,7,.12) 4%, rgba(250,220,170,.12) 8%, rgba(35,3,12,.18) 13%, rgba(15,2,7,.48) 18%, rgba(250,220,170,.10) 23%, rgba(18,2,8,.35) 29%, rgba(15,2,7,.08) 35%, rgba(15,2,7,.56) 42%)";
+	const reduceMotion = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const revealEase = [ .16, 1, .3, 1 ];
+	const revealDuration = reduceMotion ? .35 : 1.25;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: stage !== "done" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
 		initial: { opacity: 1 },
-		exit: { opacity: 0, transition: { duration: .5, ease: [ .16, 1, .3, 1 ] } },
-		"aria-label": "Saaj Gochh Royal Curtain Intro",
+		exit: { opacity: 0, scale: 1.025, transition: { duration: reduceMotion ? .18 : .52, ease: revealEase } },
+		"aria-label": "Saaj Gochh Opening Reveal",
 		className: "fixed inset-0 z-[100] overflow-hidden select-none pointer-events-auto",
-		style: { width: "100vw", minHeight: "100vh", height: "100dvh", maxHeight: "100dvh", background: "radial-gradient(ellipse at 50% 45%,rgba(197,145,70,.20),transparent 40%),linear-gradient(145deg,#0c090b 0%,#1b0c11 48%,#090709 100%)" },
+		style: {
+			width: "100vw", minHeight: "100vh", height: "100dvh", maxHeight: "100dvh",
+			background: "radial-gradient(ellipse at 50% 48%, rgba(129,76,44,.30) 0%, rgba(58,23,26,.18) 34%, transparent 66%), linear-gradient(135deg,#10090b 0%,#241117 48%,#0c090b 100%)"
+		},
 		children: [
-			(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-0 pointer-events-none", style: { background: "radial-gradient(ellipse at center,rgba(214,181,115,.12),transparent 56%)" } }),
+			/* Subtle woven-paper texture and soft ambient light. */
+			(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-0 pointer-events-none", style: { opacity: .22, backgroundImage: "repeating-linear-gradient(0deg,rgba(255,235,197,.035) 0px,rgba(255,235,197,.035) 1px,transparent 1px,transparent 5px),repeating-linear-gradient(90deg,rgba(255,235,197,.025) 0px,rgba(255,235,197,.025) 1px,transparent 1px,transparent 7px)" } }),
+			(0, import_jsx_runtime.jsx)(motion.div, { className: "absolute left-1/2 top-1/2 rounded-full pointer-events-none", initial: { opacity: 0, scale: .65, x: "-50%", y: "-50%" }, animate: { opacity: opening ? .7 : 0, scale: opening ? 1.35 : .65, x: "-50%", y: "-50%" }, transition: { duration: reduceMotion ? .3 : 2.1, ease: revealEase }, style: { width: "min(92vw, 760px)", aspectRatio: "1 / 1", transform: "translate(-50%,-50%)", background: "radial-gradient(circle,rgba(190,139,78,.15) 0%,rgba(122,66,45,.07) 38%,transparent 70%)", filter: "blur(2px)" } }),
+			/* Fine-line Bengal-inspired floral seal, kept behind the brand mark. */
+			(0, import_jsx_runtime.jsx)(motion.div, {
+				className: "absolute left-1/2 top-1/2 pointer-events-none",
+				initial: { opacity: 0, scale: .72, rotate: -24, x: "-50%", y: "-50%" },
+				animate: { opacity: opening ? .62 : 0, scale: opening ? 1 : .72, rotate: opening ? 0 : -24, x: "-50%", y: "-50%" },
+				transition: { duration: reduceMotion ? .3 : 1.8, ease: revealEase },
+				style: { width: "min(72vw, 470px)", aspectRatio: "1 / 1", transform: "translate(-50%,-50%)", zIndex: 1 },
+				children: (0, import_jsx_runtime.jsx)("svg", { viewBox: "0 0 240 240", width: "100%", height: "100%", fill: "none", children: [
+					(0, import_jsx_runtime.jsx)("circle", { cx: "120", cy: "120", r: "107", stroke: "#d7b477", strokeWidth: "0.8", opacity: ".7" }),
+					(0, import_jsx_runtime.jsx)("circle", { cx: "120", cy: "120", r: "94", stroke: "#d7b477", strokeWidth: "0.65", strokeDasharray: "1.5 5.5", opacity: ".8" }),
+					(0, import_jsx_runtime.jsx)("path", { d: "M120 82 C91 59 87 31 120 12 C153 31 149 59 120 82Z M158 120 C181 91 209 87 228 120 C209 153 181 149 158 120Z M120 158 C149 181 153 209 120 228 C87 209 91 181 120 158Z M82 120 C59 149 31 153 12 120 C31 87 59 91 82 120Z", stroke: "#e0c18b", strokeWidth: "1.1", strokeLinejoin: "round" }),
+					(0, import_jsx_runtime.jsx)("path", { d: "M120 87 L153 120 L120 153 L87 120Z M120 101 L139 120 L120 139 L101 120Z", stroke: "#e0c18b", strokeWidth: ".8", opacity: ".9" }),
+					(0, import_jsx_runtime.jsx)("circle", { cx: "120", cy: "120", r: "4", fill: "#e6c98f" })
+				] })
+			}),
+			/* Fine horizontal light sweep gives the mark a deliberate entrance. */
+			(0, import_jsx_runtime.jsx)(motion.div, { className: "absolute left-1/2 top-1/2 pointer-events-none", initial: { opacity: 0, scaleX: 0, x: "-50%", y: "-50%" }, animate: { opacity: opening ? .58 : 0, scaleX: opening ? 1 : 0, x: "-50%", y: "-50%" }, transition: { duration: reduceMotion ? .25 : 1.05, delay: reduceMotion ? 0 : .12, ease: revealEase }, style: { width: "min(90vw, 850px)", height: "1px", transform: "translate(-50%,-50%)", transformOrigin: "center", background: "linear-gradient(90deg,transparent,rgba(226,190,126,.75) 22%,rgba(255,235,192,.95) 50%,rgba(226,190,126,.75) 78%,transparent)", boxShadow: "0 0 16px rgba(226,190,126,.22)" } }),
+			/* Four restrained corner details frame the composition. */
+			...[
+				{ top: "26px", left: "26px", borderTop: "1px solid rgba(218,184,126,.55)", borderLeft: "1px solid rgba(218,184,126,.55)" },
+				{ top: "26px", right: "26px", borderTop: "1px solid rgba(218,184,126,.55)", borderRight: "1px solid rgba(218,184,126,.55)" },
+				{ bottom: "26px", left: "26px", borderBottom: "1px solid rgba(218,184,126,.55)", borderLeft: "1px solid rgba(218,184,126,.55)" },
+				{ bottom: "26px", right: "26px", borderBottom: "1px solid rgba(218,184,126,.55)", borderRight: "1px solid rgba(218,184,126,.55)" }
+			].map((corner, index) => (0, import_jsx_runtime.jsx)(motion.div, { initial: { opacity: 0, scale: .7 }, animate: { opacity: opening ? .8 : 0, scale: opening ? 1 : .7 }, transition: { duration: revealDuration, delay: reduceMotion ? 0 : .35 + index * .06, ease: revealEase }, className: "absolute pointer-events-none", style: { width: "34px", height: "34px", ...corner } }, `corner-${index}`)),
+			/* Main identity: the original logo artwork remains untouched. */
 			(0, import_jsx_runtime.jsxs)(motion.div, {
-				initial: { opacity: 0, y: 18, scale: .96 },
-				animate: { opacity: opening ? 1 : 0, y: opening ? 0 : 18, scale: opening ? 1 : .96 },
-				transition: { duration: .95, delay: .38, ease: [ .16, 1, .3, 1 ] },
-				className: "absolute inset-0 flex flex-col items-center justify-center px-6 text-center pointer-events-none", style: { zIndex: 2 },
+				initial: { opacity: 0, y: 24, scale: .94 },
+				animate: { opacity: opening ? 1 : 0, y: opening ? 0 : 24, scale: opening ? 1 : .94 },
+				transition: { duration: reduceMotion ? .3 : 1.05, delay: reduceMotion ? 0 : .18, ease: revealEase },
+				className: "absolute inset-0 flex flex-col items-center justify-center px-6 text-center pointer-events-none",
+				style: { zIndex: 3 },
 				children: [
-					(0, import_jsx_runtime.jsx)("div", { className: "flex items-center gap-3", style: { marginBottom: "17px", color: "rgba(231,202,146,.94)" }, children: [ (0, import_jsx_runtime.jsx)("span", { className: "w-10", style: { height: "1px", background: "linear-gradient(90deg,transparent,#e2c17f)" } }), (0, import_jsx_runtime.jsx)("span", { className: "text-[9px] uppercase", style: { letterSpacing: ".42em", textShadow: "0 2px 12px rgba(0,0,0,.45)" }, children: "ROOTED IN BENGAL" }), (0, import_jsx_runtime.jsx)("span", { className: "w-10", style: { height: "1px", background: "linear-gradient(90deg,#e2c17f,transparent)" } }) ] }),
-					(0, import_jsx_runtime.jsx)("div", { style: { width: "min(84vw, 410px)", padding: "clamp(8px, 1.35vw, 14px)", background: "linear-gradient(145deg,#fffdf6 0%,#fbf3e4 54%,#f1e2c6 100%)", border: "1px solid rgba(225,193,128,.98)", borderRadius: "10px", boxShadow: "0 28px 84px rgba(0,0,0,.52), 0 0 0 5px rgba(210,174,105,.13), 0 0 42px rgba(230,194,126,.16), inset 0 0 0 1px rgba(255,255,255,.9)", overflow: "hidden" }, children: (0, import_jsx_runtime.jsx)("img", { src: SAAJ_GOCHH_BRAND_LOGO, alt: "Saaj Gochh — Your Style. Our Passion.", draggable: false, decoding: "async", className: "block w-full h-auto", style: { width: "100%", height: "auto", objectFit: "contain", borderRadius: "4px", filter: "drop-shadow(0 5px 10px rgba(82,25,25,.08))" } }) }),
-					(0, import_jsx_runtime.jsx)("div", { className: "flex items-center gap-3", style: { margin: "17px 0 9px", color: "rgba(222,190,129,.8)" }, children: [ (0, import_jsx_runtime.jsx)("span", { className: "w-12", style: { height: "1px", background: "linear-gradient(90deg,transparent,rgba(222,190,129,.85))" } }), (0, import_jsx_runtime.jsx)("span", { className: "h-2 w-2 border", style: { borderColor: "#e5c98f", transform: "rotate(45deg)", boxShadow: "0 0 10px rgba(229,201,143,.45)" } }), (0, import_jsx_runtime.jsx)("span", { className: "w-12", style: { height: "1px", background: "linear-gradient(90deg,rgba(222,190,129,.85),transparent)" } }) ] }),
-					(0, import_jsx_runtime.jsx)("p", { className: "mt-1 text-[11px]", style: { color: "rgba(238,220,187,.86)", letterSpacing: ".13em", textShadow: "0 2px 16px rgba(0,0,0,.55)" }, children: "A celebration of Bengal's artistry" })
+					(0, import_jsx_runtime.jsxs)(motion.div, { initial: { opacity: 0, y: 10 }, animate: { opacity: opening ? 1 : 0, y: opening ? 0 : 10 }, transition: { duration: revealDuration, delay: reduceMotion ? 0 : .48, ease: revealEase }, className: "flex items-center gap-3", style: { marginBottom: "19px", color: "rgba(231,202,146,.94)" }, children: [
+						(0, import_jsx_runtime.jsx)("span", { style: { width: "34px", height: "1px", background: "linear-gradient(90deg,transparent,#d9b77b)" } }),
+						(0, import_jsx_runtime.jsx)("span", { className: "text-[9px] uppercase", style: { letterSpacing: ".38em", textShadow: "0 2px 12px rgba(0,0,0,.45)" }, children: "ROOTED IN BENGAL" }),
+						(0, import_jsx_runtime.jsx)("span", { style: { width: "34px", height: "1px", background: "linear-gradient(90deg,#d9b77b,transparent)" } })
+					] }),
+					(0, import_jsx_runtime.jsx)("div", { style: { width: "min(82vw, 390px)", padding: "clamp(10px, 1.5vw, 15px)", background: "linear-gradient(145deg,#fffdf7 0%,#f8f0df 58%,#eee0c4 100%)", border: "1px solid rgba(225,193,128,.96)", borderRadius: "5px", boxShadow: "0 24px 76px rgba(0,0,0,.48),0 0 0 5px rgba(210,174,105,.10),0 0 34px rgba(230,194,126,.12),inset 0 0 0 1px rgba(255,255,255,.9)", overflow: "hidden" }, children: (0, import_jsx_runtime.jsx)("img", { src: SAAJ_GOCHH_BRAND_LOGO, alt: "Saaj Gochh — Your Style. Our Passion.", draggable: false, decoding: "async", className: "block w-full h-auto", style: { width: "100%", height: "auto", objectFit: "contain", borderRadius: "2px", filter: "drop-shadow(0 5px 10px rgba(82,25,25,.08))" } }) }),
+					(0, import_jsx_runtime.jsxs)(motion.div, { initial: { opacity: 0, scaleX: .45 }, animate: { opacity: opening ? 1 : 0, scaleX: opening ? 1 : .45 }, transition: { duration: revealDuration, delay: reduceMotion ? 0 : .62, ease: revealEase }, className: "flex items-center gap-3", style: { margin: "19px 0 10px", color: "rgba(222,190,129,.85)" }, children: [
+						(0, import_jsx_runtime.jsx)("span", { style: { width: "48px", height: "1px", background: "linear-gradient(90deg,transparent,rgba(222,190,129,.9))" } }),
+						(0, import_jsx_runtime.jsx)("span", { className: "h-2 w-2 border", style: { borderColor: "#e5c98f", transform: "rotate(45deg)", boxShadow: "0 0 10px rgba(229,201,143,.45)" } }),
+						(0, import_jsx_runtime.jsx)("span", { style: { width: "48px", height: "1px", background: "linear-gradient(90deg,rgba(222,190,129,.9),transparent)" } })
+					] }),
+					(0, import_jsx_runtime.jsx)(motion.p, { initial: { opacity: 0, y: 8 }, animate: { opacity: opening ? 1 : 0, y: opening ? 0 : 8 }, transition: { duration: revealDuration, delay: reduceMotion ? 0 : .78, ease: revealEase }, className: "mt-1 text-[11px]", style: { color: "rgba(238,220,187,.9)", letterSpacing: ".13em", textShadow: "0 2px 16px rgba(0,0,0,.55)" }, children: "A celebration of Bengal's artistry" })
 				]
 			}),
-			/* Left velvet panel: deep pleats, gold piping and a gathered valance. */
-			(0, import_jsx_runtime.jsxs)(motion.div, {
-				initial: { x: "0%" }, animate: { x: opening ? "-103%" : "0%" },
-				transition: { duration: curtainDuration, ease: curtainEase },
-				className: "absolute inset-y-0 left-0 z-10 w-1/2 overflow-hidden",
-				style: { backgroundColor: "#4b0b1b", backgroundImage: "linear-gradient(90deg,#21050c 0%,#70162a 9%,#390813 18%,#841f32 29%,#3d0816 41%,#76172b 53%,#2d0610 66%,#661326 78%,#26050d 100%)," + foldOverlay, boxShadow: "inset -24px 0 38px rgba(0,0,0,.48),inset 12px 0 22px rgba(0,0,0,.25),12px 0 35px rgba(0,0,0,.35)", borderRight: "2px solid rgba(220,184,111,.78)" },
-				children: [
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 top-0", style: { height: "17vh", minHeight: "96px", background: "linear-gradient(180deg,#8b263a 0%,#5b0e20 62%,#350713 100%)", clipPath: "polygon(0 0,100% 0,100% 70%,94% 86%,88% 72%,82% 86%,76% 72%,70% 86%,64% 72%,58% 86%,52% 72%,46% 86%,40% 72%,34% 86%,28% 72%,22% 86%,16% 72%,10% 86%,4% 72%,0 86%)", borderBottom: "1px solid rgba(230,195,126,.78)" } }),
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-y-0 right-2", style: { width: "1px", background: "linear-gradient(180deg,transparent,#f0d59a 14%,#a8793e 50%,#f0d59a 86%,transparent)", opacity: .85 } }),
-					(0, import_jsx_runtime.jsxs)("div", { className: "absolute right-5 flex flex-col items-center", style: { top: "54%" }, children: [ (0, import_jsx_runtime.jsx)("div", { className: "h-20", style: { width: "2px", background: "linear-gradient(180deg,transparent,#e2c17f)" } }), (0, import_jsx_runtime.jsx)("div", { className: "h-5 w-5 rounded-full border", style: { borderWidth: "2px", borderColor: "#f0d59a", background: "radial-gradient(circle at 35% 30%,#fff0c3,#b88740 70%,#69421c)", boxShadow: "0 0 16px rgba(224,188,116,.35)" } }), (0, import_jsx_runtime.jsx)("div", { className: "h-10 w-2", style: { borderRadius: "0 0 12px 12px", background: "linear-gradient(90deg,#7e4d22,#edcf8e,#7e4d22)" } }) ] }),
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 bottom-0", style: { height: "96px", background: "linear-gradient(0deg,rgba(10,1,5,.62),transparent)" } })
-				]
-			}),
-			/* Right velvet panel mirrors the left panel for a symmetrical reveal. */
-			(0, import_jsx_runtime.jsxs)(motion.div, {
-				initial: { x: "0%" }, animate: { x: opening ? "103%" : "0%" },
-				transition: { duration: curtainDuration, ease: curtainEase },
-				className: "absolute inset-y-0 right-0 z-10 w-1/2 overflow-hidden",
-				style: { backgroundColor: "#4b0b1b", backgroundImage: "linear-gradient(90deg,#26050d 0%,#661326 12%,#2d0610 25%,#76172b 39%,#3d0816 51%,#841f32 63%,#390813 74%,#70162a 89%,#21050c 100%)," + foldOverlay, boxShadow: "inset 24px 0 38px rgba(0,0,0,.48),inset -12px 0 22px rgba(0,0,0,.25),-12px 0 35px rgba(0,0,0,.35)", borderLeft: "2px solid rgba(220,184,111,.78)" },
-				children: [
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 top-0", style: { height: "17vh", minHeight: "96px", background: "linear-gradient(180deg,#8b263a 0%,#5b0e20 62%,#350713 100%)", clipPath: "polygon(0 0,100% 0,100% 86%,96% 72%,90% 86%,84% 72%,78% 86%,72% 72%,66% 86%,60% 72%,54% 86%,48% 72%,42% 86%,36% 72%,30% 86%,24% 72%,18% 86%,12% 72%,6% 86%,0 70%)", borderBottom: "1px solid rgba(230,195,126,.78)" } }),
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-y-0 left-2", style: { width: "1px", background: "linear-gradient(180deg,transparent,#f0d59a 14%,#a8793e 50%,#f0d59a 86%,transparent)", opacity: .85 } }),
-					(0, import_jsx_runtime.jsxs)("div", { className: "absolute left-5 flex flex-col items-center", style: { top: "54%" }, children: [ (0, import_jsx_runtime.jsx)("div", { className: "h-20", style: { width: "2px", background: "linear-gradient(180deg,transparent,#e2c17f)" } }), (0, import_jsx_runtime.jsx)("div", { className: "h-5 w-5 rounded-full border", style: { borderWidth: "2px", borderColor: "#f0d59a", background: "radial-gradient(circle at 35% 30%,#fff0c3,#b88740 70%,#69421c)", boxShadow: "0 0 16px rgba(224,188,116,.35)" } }), (0, import_jsx_runtime.jsx)("div", { className: "h-10 w-2", style: { borderRadius: "0 0 12px 12px", background: "linear-gradient(90deg,#7e4d22,#edcf8e,#7e4d22)" } }) ] }),
-					(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 bottom-0", style: { height: "96px", background: "linear-gradient(0deg,rgba(10,1,5,.62),transparent)" } })
-				]
-			}),
-			/* Ornate stage rail stays visible while both curtains travel outward. */
-			(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 top-0 z-20 h-3", style: { background: "linear-gradient(180deg,#f2d99f 0%,#9e7036 42%,#4d2d15 100%)", boxShadow: "0 3px 15px rgba(0,0,0,.55)" } }),
-			(0, import_jsx_runtime.jsx)("div", { className: "absolute inset-x-0 z-20", style: { top: "12px", height: "1px", background: "rgba(255,231,180,.8)" } }),
-			(0, import_jsx_runtime.jsx)(motion.div, { className: "absolute left-1/2 z-20 h-5 w-5 -translate-x-1/2 border", initial: { opacity: 1, scale: 1 }, animate: { opacity: opening ? 0 : 1, scale: opening ? .5 : 1 }, transition: { duration: .35 }, style: { top: "12px", borderColor: "#f1d99e", transform: "rotate(45deg)", background: "linear-gradient(135deg,#a8793e,#f2d99f 50%,#815322)", boxShadow: "0 0 18px rgba(231,196,124,.45)" } }),
+			/* Quiet progress line anchors the final transition into the storefront. */
+			(0, import_jsx_runtime.jsx)("div", { className: "absolute left-1/2 bottom-10 pointer-events-none", style: { width: "min(180px, 42vw)", height: "2px", transform: "translateX(-50%)", background: "rgba(225,196,145,.18)", zIndex: 4 }, children: (0, import_jsx_runtime.jsx)(motion.div, { initial: { scaleX: 0 }, animate: { scaleX: opening ? 1 : 0 }, transition: { duration: reduceMotion ? .2 : 2.65, delay: reduceMotion ? 0 : .2, ease: [ .4, 0, .2, 1 ] }, style: { width: "100%", height: "100%", transformOrigin: "left center", background: "linear-gradient(90deg,#a8793e,#f2d99f,#a8793e)", boxShadow: "0 0 10px rgba(230,194,126,.35)" } }) }),
 			(0, import_jsx_runtime.jsxs)("button", {
 				type: "button", onClick: handleSkip,
-				className: "absolute bottom-6 right-6 z-30 h-9 px-3.5 rounded-[4px] border text-xs font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer", style: { borderColor: "rgba(214,181,115,.55)", background: "rgba(23,16,18,.92)", color: "#f0dbad" },
+				className: "absolute bottom-6 right-6 z-30 h-9 px-3.5 rounded-[4px] border text-xs font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer",
+				style: { borderColor: "rgba(214,181,115,.55)", background: "rgba(23,16,18,.72)", color: "#f3dfb7", backdropFilter: "blur(8px)" },
 				children: [ (0, import_jsx_runtime.jsx)("span", { children: "Skip Intro" }), (0, import_jsx_runtime.jsx)(ArrowRight, { className: "w-3.5 h-3.5" }) ]
 			})
 		]
-	}, "sg-royal-curtain-intro") });
+	}, "sg-bengal-atelier-intro") });
 };
 // src/components/storefront/CampaignShowcase.tsx
 var CAMPAIGN_SLIDES = [
